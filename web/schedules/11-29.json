@@ -3,14 +3,14 @@
   "target": "web",
   "date": "11-29",
   "title": "This Day in History — November 29",
-  "publishedAt": "2026-11-28T09:10:13.282Z",
+  "publishedAt": "2026-11-29T09:08:54.947Z",
   "channels": [
     {
       "number": 2,
       "name": "WTDI",
       "tagline": "Your window to yesterday",
       "year": 1961,
-      "totalDuration": 713.35,
+      "totalDuration": 1188.26,
       "items": [
         {
           "kind": "card",
@@ -66,6 +66,45 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/sugar-rice-krinkles-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Televisi1961/Televisi1961.mp4",
+          "start": 0,
+          "duration": 346.68,
+          "title": "Television Remote Control (Tuner)",
+          "year": 1961,
+          "airDate": "1961-11-29",
+          "category": "program",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Televisi1961"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1961CommercialForInfrarub/infrarub1961.mp4",
+          "start": 0,
+          "duration": 62.8,
+          "title": "1961 commercial for Infrarub",
+          "year": 1961,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1961CommercialForInfrarub"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/AlmondJoyCommercialFrom1961/Almond_joy1961_512kb.mp4",
+          "start": 0,
+          "duration": 65.43,
+          "title": "Almond Joy commercial from 1961",
+          "year": 1961,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/AlmondJoyCommercialFrom1961"
         },
         {
           "kind": "card",
@@ -210,7 +249,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1977,
-      "totalDuration": 4136.722,
+      "totalDuration": 4297.422,
       "items": [
         {
           "kind": "card",
@@ -256,16 +295,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CuprinolTVAdDucksBack/Cuprinol%20TV%20ad%20%20Hourglass.mp4",
+          "src": "https://archive.org/download/copshop-1977/08%20-%20Cop%20Shop%20ads%20(4th%20break).mp4",
           "start": 0,
-          "duration": 10.05,
-          "title": "Cuprinol Man TV Ads",
+          "duration": 90.28,
+          "title": "Cop Shop (incomplete episode - 1977)",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CuprinolTVAdDucksBack"
+          "credit": "archive.org/details/copshop-1977"
         },
         {
           "kind": "video",
@@ -303,16 +342,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 31.27,
+          "title": "US Savings Bonds: The Ant & The Grasshopper",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
         },
         {
           "kind": "video",
@@ -397,16 +436,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CuprinolTVAdDucksBack/Cuprinol%20TV%20ad%20%20Hourglass.mp4",
+          "src": "https://archive.org/download/copshop-1977/08%20-%20Cop%20Shop%20ads%20(4th%20break).mp4",
           "start": 0,
-          "duration": 10.05,
-          "title": "Cuprinol Man TV Ads",
+          "duration": 90.28,
+          "title": "Cop Shop (incomplete episode - 1977)",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CuprinolTVAdDucksBack"
+          "credit": "archive.org/details/copshop-1977"
         },
         {
           "kind": "video",
@@ -444,16 +483,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 31.27,
+          "title": "US Savings Bonds: The Ant & The Grasshopper",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
         },
         {
           "kind": "video",
@@ -509,7 +548,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1984,
-      "totalDuration": 5319.45,
+      "totalDuration": 5300.38,
       "items": [
         {
           "kind": "card",
@@ -563,16 +602,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.2,
+          "title": "Commercials from mid-1980s VHS tape",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "video",
@@ -597,6 +636,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
           "start": 0,
           "duration": 29.28,
@@ -607,19 +659,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
-          "start": 0,
-          "duration": 30.2,
-          "title": "Commercials from mid-1980s VHS tape",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "video",
@@ -696,16 +735,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.2,
+          "title": "Commercials from mid-1980s VHS tape",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "video",
@@ -730,6 +769,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
           "start": 0,
           "duration": 29.28,
@@ -740,19 +792,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
-          "start": 0,
-          "duration": 30.2,
-          "title": "Commercials from mid-1980s VHS tape",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "video",
@@ -829,16 +868,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.2,
+          "title": "Commercials from mid-1980s VHS tape",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "card",
@@ -855,7 +894,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1987,
-      "totalDuration": 1238.57,
+      "totalDuration": 1287.19,
       "items": [
         {
           "kind": "card",
@@ -896,19 +935,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987-a-nightmare-on-elm-street-4-the-dream-master-commercial/1987%20A%20Nightmare%20on%20Elm%20Street%204%20The%20Dream%20Master%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.19,
-          "title": "1987 A Nightmare On Elm Street 4 The Dream Master Commercial",
-          "year": 1987,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1987-a-nightmare-on-elm-street-4-the-dream-master-commercial"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/flintstones_commercials/1985%20-%20Post%20Fruity%20Pebbles%20with%20Grape%20-%20Bedrock%20Jones.mp4",
           "start": 0,
           "duration": 15.16,
@@ -919,6 +945,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/flintstones_commercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
+          "start": 0,
+          "duration": 30.26,
+          "title": "Conair Hot Sticks Curlers",
+          "year": 1987,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1987ConairHotStickCurlers"
         },
         {
           "kind": "video",
@@ -935,29 +974,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
+          "src": "https://archive.org/download/CUSA19870321/CUSA-1987-03-211.mp4",
           "start": 0,
-          "duration": 29.9,
-          "title": "Southern Comfort",
+          "duration": 63.77,
+          "title": "Commander USA - 1987-03-21 - I Walked With A Zombie (DVD) WOC",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SouthernComfort_6-1-87"
+          "credit": "archive.org/details/CUSA19870321"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
+          "src": "https://archive.org/download/1987AftaAfterShave/1987%20Afta%20After-Shave.mp4",
           "start": 0,
-          "duration": 15.58,
-          "title": "Flintstones Commercials (1987-2022)",
+          "duration": 30.26,
+          "title": "1987 Afta After Shave",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/flintstones_commercials_1987-2002"
+          "credit": "archive.org/details/1987AftaAfterShave"
         },
         {
           "kind": "card",
@@ -990,7 +1029,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1988,
-      "totalDuration": 4996.41,
+      "totalDuration": 4999.55,
       "items": [
         {
           "kind": "card",
@@ -1023,6 +1062,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
+          "start": 0,
+          "duration": 30.72,
+          "title": "Carlsberg 'Complaints Department' Advert",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
           "start": 0,
           "duration": 30.02,
@@ -1033,19 +1085,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1988-colors-movie-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801/1988_01_VS_Japan_512kb.mp4",
-          "start": 0,
-          "duration": 29.56,
-          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1988 / 01",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801"
         },
         {
           "kind": "video",
@@ -1070,19 +1109,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
-          "start": 0,
-          "duration": 30.72,
-          "title": "Carlsberg 'Complaints Department' Advert",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/JPCM_55_JOCX-TV_04-27-88/JPCM_55_JOCX-TV_04-27-88.mp4",
           "start": 0,
           "duration": 164.78,
@@ -1093,19 +1119,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/JPCM_55_JOCX-TV_04-27-88"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/kgw-11pm-news-november-29-1988/KGW%2011pm%20News-%20November%2029-%201988.mp4",
-          "start": 1166.54,
-          "duration": 583.27,
-          "title": "KGW 11pm News, November 29, 1988",
-          "year": 1988,
-          "airDate": "1988-11-29",
-          "category": "news",
-          "part": 3,
-          "parts": 3,
-          "credit": "archive.org/details/kgw-11pm-news-november-29-1988"
         },
         {
           "kind": "video",
@@ -1122,6 +1135,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/kgw-11pm-news-november-29-1988/KGW%2011pm%20News-%20November%2029-%201988.mp4",
+          "start": 1166.54,
+          "duration": 583.27,
+          "title": "KGW 11pm News, November 29, 1988",
+          "year": 1988,
+          "airDate": "1988-11-29",
+          "category": "news",
+          "part": 3,
+          "parts": 3,
+          "credit": "archive.org/details/kgw-11pm-news-november-29-1988"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/the-land-before-time-promo/stream%20(1).mp4",
           "start": 0,
           "duration": 52.48,
@@ -1132,6 +1158,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/the-land-before-time-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.55,
+          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
         },
         {
           "kind": "video",
@@ -1156,6 +1195,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
+          "start": 0,
+          "duration": 30.72,
+          "title": "Carlsberg 'Complaints Department' Advert",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
           "start": 0,
           "duration": 30.02,
@@ -1166,19 +1218,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1988-colors-movie-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801/1988_01_VS_Japan_512kb.mp4",
-          "start": 0,
-          "duration": 29.56,
-          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1988 / 01",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801"
         },
         {
           "kind": "video",
@@ -1203,19 +1242,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
-          "start": 0,
-          "duration": 30.72,
-          "title": "Carlsberg 'Complaints Department' Advert",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/JPCM_55_JOCX-TV_04-27-88/JPCM_55_JOCX-TV_04-27-88.mp4",
           "start": 0,
           "duration": 164.78,
@@ -1226,6 +1252,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/JPCM_55_JOCX-TV_04-27-88"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/USATVCommercialCollection/1996%20-%20Lifes%20Work%20Promo03.mp4",
+          "start": 0,
+          "duration": 13.37,
+          "title": "American TV Commercials (1960s-2000s)",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/USATVCommercialCollection"
         },
         {
           "kind": "video",
@@ -1250,19 +1289,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/USATVCommercialCollection/1996%20-%20Lifes%20Work%20Promo03.mp4",
-          "start": 0,
-          "duration": 13.37,
-          "title": "American TV Commercials (1960s-2000s)",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/USATVCommercialCollection"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/the-land-before-time-promo/stream%20(1).mp4",
           "start": 0,
           "duration": 52.48,
@@ -1273,6 +1299,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/the-land-before-time-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.55,
+          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
         },
         {
           "kind": "video",
@@ -1289,6 +1328,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
+          "start": 0,
+          "duration": 30.72,
+          "title": "Carlsberg 'Complaints Department' Advert",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
           "start": 0,
           "duration": 30.02,
@@ -1299,19 +1351,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1988-colors-movie-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801/1988_01_VS_Japan_512kb.mp4",
-          "start": 0,
-          "duration": 29.56,
-          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1988 / 01",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801"
         },
         {
           "kind": "card",
@@ -1651,7 +1690,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1992,
-      "totalDuration": 2864.77,
+      "totalDuration": 2850.47,
       "items": [
         {
           "kind": "card",
@@ -1692,19 +1731,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
-          "start": 0,
-          "duration": 30.37,
-          "title": "'Rap Rat' video board game promo",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
           "start": 0,
           "duration": 30.77,
@@ -1715,6 +1741,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/blue-sky-studios-commercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
+          "start": 0,
+          "duration": 16.07,
+          "title": "Sonic Commercials",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/sonikku"
         },
         {
           "kind": "video",
@@ -1778,19 +1817,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
-          "start": 0,
-          "duration": 16.07,
-          "title": "Sonic Commercials",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/sonikku"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
           "start": 0,
           "duration": 30.37,
@@ -1801,6 +1827,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
+          "start": 0,
+          "duration": 30.77,
+          "title": "Early Blue Sky Studios Commercials (1992-2000)",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/blue-sky-studios-commercials"
         },
         {
           "kind": "video",
@@ -1817,16 +1856,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
+          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
           "start": 0,
-          "duration": 30.77,
-          "title": "Early Blue Sky Studios Commercials (1992-2000)",
+          "duration": 16.07,
+          "title": "Sonic Commercials",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/blue-sky-studios-commercials"
+          "credit": "archive.org/details/sonikku"
         },
         {
           "kind": "video",
@@ -1889,19 +1928,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
           "duration": 61.65,
@@ -1912,6 +1938,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "1994 Dumb And Dumber Movie Commercial # 1",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
         },
         {
           "kind": "video",
@@ -1975,19 +2014,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
           "duration": 61.65,
@@ -1998,6 +2024,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "1994 Dumb And Dumber Movie Commercial # 1",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
         },
         {
           "kind": "video",
@@ -2069,19 +2108,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
           "duration": 61.65,
@@ -2092,6 +2118,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "1994 Dumb And Dumber Movie Commercial # 1",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
         },
         {
           "kind": "video",
@@ -2155,19 +2194,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
           "duration": 61.65,
@@ -2178,6 +2204,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "1994 Dumb And Dumber Movie Commercial # 1",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
         },
         {
           "kind": "video",
@@ -2274,16 +2313,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
+          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
           "start": 0,
-          "duration": 30.53,
-          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
+          "duration": 29.93,
+          "title": "1996 Chevy Blazer Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
+          "credit": "archive.org/details/1995-chevy-blazer-commercial"
         },
         {
           "kind": "video",
@@ -2313,16 +2352,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
+          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1996 Chevy Blazer Commercial",
+          "duration": 30.53,
+          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1995-chevy-blazer-commercial"
+          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
         },
         {
           "kind": "video",
@@ -2381,16 +2420,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
+          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
           "start": 0,
-          "duration": 30.53,
-          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
+          "duration": 29.93,
+          "title": "1996 Chevy Blazer Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
+          "credit": "archive.org/details/1995-chevy-blazer-commercial"
         },
         {
           "kind": "video",
@@ -2428,16 +2467,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
+          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1996 Chevy Blazer Commercial",
+          "duration": 30.53,
+          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1995-chevy-blazer-commercial"
+          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
         },
         {
           "kind": "video",
@@ -2501,16 +2540,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
+          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
           "start": 0,
-          "duration": 30.53,
-          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
+          "duration": 29.93,
+          "title": "1996 Chevy Blazer Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
+          "credit": "archive.org/details/1995-chevy-blazer-commercial"
         },
         {
           "kind": "video",
@@ -2548,16 +2587,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
+          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1996 Chevy Blazer Commercial",
+          "duration": 30.53,
+          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1995-chevy-blazer-commercial"
+          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
         },
         {
           "kind": "video",
@@ -2608,16 +2647,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
+          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
           "start": 0,
-          "duration": 30.53,
-          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
+          "duration": 29.93,
+          "title": "1996 Chevy Blazer Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
+          "credit": "archive.org/details/1995-chevy-blazer-commercial"
         },
         {
           "kind": "video",
@@ -2655,16 +2694,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
+          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1996 Chevy Blazer Commercial",
+          "duration": 30.53,
+          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1995-chevy-blazer-commercial"
+          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
         },
         {
           "kind": "video",
@@ -2736,16 +2775,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
+          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
           "start": 0,
-          "duration": 30.53,
-          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
+          "duration": 29.93,
+          "title": "1996 Chevy Blazer Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
+          "credit": "archive.org/details/1995-chevy-blazer-commercial"
         },
         {
           "kind": "video",
@@ -2783,16 +2822,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
+          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1996 Chevy Blazer Commercial",
+          "duration": 30.53,
+          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1995-chevy-blazer-commercial"
+          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
         },
         {
           "kind": "video",
@@ -2843,16 +2882,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
+          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
           "start": 0,
-          "duration": 30.53,
-          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
+          "duration": 29.93,
+          "title": "1996 Chevy Blazer Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
+          "credit": "archive.org/details/1995-chevy-blazer-commercial"
         },
         {
           "kind": "video",
@@ -2882,16 +2921,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
+          "src": "https://archive.org/download/rare-first-pokemon-red-and-green-japanese-commercial-ever/RARE%20first%20Pok%C3%A9mon%20Red%20and%20Green%20Japanese%20commercial%20EVER%20HD-z4JeRKo3Rr4.mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1996 Chevy Blazer Commercial",
+          "duration": 30.53,
+          "title": "RARE First Pokémon Red And Green Japanese Commercial EVER",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1995-chevy-blazer-commercial"
+          "credit": "archive.org/details/rare-first-pokemon-red-and-green-japanese-commercial-ever"
         },
         {
           "kind": "card",
@@ -2908,7 +2947,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1998,
-      "totalDuration": 2559.35,
+      "totalDuration": 2534.21,
       "items": [
         {
           "kind": "card",
@@ -2949,6 +2988,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
+          "start": 0,
+          "duration": 19.88,
+          "title": "1998 For Your Love TV Show Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
           "duration": 16.19,
@@ -2959,19 +3011,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
-          "start": 0,
-          "duration": 45.02,
-          "title": "Sony Minidisc",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SonyMinidisc_11-8-98"
         },
         {
           "kind": "video",
@@ -2988,16 +3027,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
+          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
           "start": 0,
-          "duration": 19.88,
-          "title": "1998 For Your Love TV Show Commercial",
+          "duration": 45.02,
+          "title": "Sony Minidisc",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
+          "credit": "archive.org/details/SonyMinidisc_11-8-98"
         },
         {
           "kind": "video",
@@ -3082,6 +3121,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
+          "start": 0,
+          "duration": 19.88,
+          "title": "1998 For Your Love TV Show Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
           "duration": 16.19,
@@ -3092,19 +3144,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
-          "start": 0,
-          "duration": 45.02,
-          "title": "Sony Minidisc",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SonyMinidisc_11-8-98"
         },
         {
           "kind": "card",
