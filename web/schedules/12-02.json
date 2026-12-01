@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-02",
   "title": "This Day in History — December 2",
-  "publishedAt": "2026-11-30T09:13:29.805Z",
+  "publishedAt": "2026-12-01T09:12:42.308Z",
   "channels": [
     {
       "number": 2,
@@ -665,7 +665,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1974,
-      "totalDuration": 4040.01,
+      "totalDuration": 4067.32,
       "items": [
         {
           "kind": "card",
@@ -800,16 +800,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1974-commercial-for-gte/1974%20commercial%20for%20GTE.mp4",
+          "src": "https://archive.org/download/OutsidelandsMUNI1974PRFilm/Proposed%20MUNI%20Advertising%20(P.R.)%20Film%20(J.H.%20Leonard)%20John%20Robert%20Productions%20April%201974.mp4",
           "start": 0,
-          "duration": 31.92,
-          "title": "1974 commercial for GTE",
+          "duration": 59.23,
+          "title": "Proposed MUNI Advertising ( P. R.) Film ( J. H. Leonard) John Robert Productions April 1974",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1974-commercial-for-gte"
+          "credit": "archive.org/details/OutsidelandsMUNI1974PRFilm"
         },
         {
           "kind": "video",
@@ -1076,7 +1076,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1977,
-      "totalDuration": 4244.018,
+      "totalDuration": 4244.258,
       "items": [
         {
           "kind": "card",
@@ -1164,16 +1164,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 31.27,
+          "title": "US Savings Bonds: The Ant & The Grasshopper",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
         },
         {
           "kind": "video",
@@ -1305,16 +1305,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 31.27,
+          "title": "US Savings Bonds: The Ant & The Grasshopper",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
         },
         {
           "kind": "video",
@@ -2083,7 +2083,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1988,
-      "totalDuration": 5015.57,
+      "totalDuration": 5433.47,
       "items": [
         {
           "kind": "card",
@@ -2129,16 +2129,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "duration": 30.02,
+          "title": "1988 Colors Movie Commercial",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+          "credit": "archive.org/details/1988-colors-movie-commercial"
         },
         {
           "kind": "card",
@@ -2163,16 +2163,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1988 Colors Movie Commercial",
+          "duration": 30.55,
+          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-colors-movie-commercial"
+          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
         },
         {
           "kind": "video",
@@ -2223,16 +2223,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
+          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
           "start": 0,
-          "duration": 14.68,
-          "title": "Various 1988 Commercials/Promos",
+          "duration": 153.98,
+          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988variouscommercials"
+          "credit": "archive.org/details/CUSA19880827"
         },
         {
           "kind": "card",
@@ -2278,16 +2278,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "duration": 30.02,
+          "title": "1988 Colors Movie Commercial",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+          "credit": "archive.org/details/1988-colors-movie-commercial"
         },
         {
           "kind": "video",
@@ -2304,16 +2304,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1988 Colors Movie Commercial",
+          "duration": 30.55,
+          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-colors-movie-commercial"
+          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
         },
         {
           "kind": "video",
@@ -2364,16 +2364,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
+          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
           "start": 0,
-          "duration": 14.68,
-          "title": "Various 1988 Commercials/Promos",
+          "duration": 153.98,
+          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988variouscommercials"
+          "credit": "archive.org/details/CUSA19880827"
         },
         {
           "kind": "video",
@@ -2411,16 +2411,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "duration": 30.02,
+          "title": "1988 Colors Movie Commercial",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+          "credit": "archive.org/details/1988-colors-movie-commercial"
         },
         {
           "kind": "video",
@@ -2445,16 +2445,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1988 Colors Movie Commercial",
+          "duration": 30.55,
+          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-colors-movie-commercial"
+          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
         },
         {
           "kind": "video",
@@ -2497,16 +2497,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
+          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
           "start": 0,
-          "duration": 14.68,
-          "title": "Various 1988 Commercials/Promos",
+          "duration": 153.98,
+          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988variouscommercials"
+          "credit": "archive.org/details/CUSA19880827"
         },
         {
           "kind": "card",
@@ -2523,7 +2523,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1990,
-      "totalDuration": 3337.661,
+      "totalDuration": 3358.501,
       "items": [
         {
           "kind": "card",
@@ -2564,29 +2564,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-coca-cola-magi-cans-commercial/1990%20Coca%20Cola%20MagiCans%20Commercial.mp4",
+          "src": "https://archive.org/download/1990-tbs-commercials/07.mp4",
           "start": 0,
-          "duration": 40.35,
-          "title": "1990 Coca Cola MagiCans Commercial",
+          "duration": 64.21,
+          "title": "1990 TBS Commercials",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-coca-cola-magi-cans-commercial"
+          "credit": "archive.org/details/1990-tbs-commercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-george-carlin-doin-it-again-intro/1990%20George%20Carlin%20-%20Doin'%20it%20Again!%20Intro.mp4",
+          "src": "https://archive.org/download/1990-total-recall-commercial/1990%20Total%20Recall%20Commercial.mp4",
           "start": 0,
-          "duration": 30.05,
-          "title": "1990 George Carlin - Doin' It Again! Intro",
+          "duration": 29.98,
+          "title": "1990 Total Recall Movie Commercial",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-george-carlin-doin-it-again-intro"
+          "credit": "archive.org/details/1990-total-recall-commercial"
         },
         {
           "kind": "video",
@@ -2611,29 +2611,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-total-recall-commercial/1990%20Total%20Recall%20Commercial.mp4",
+          "src": "https://archive.org/download/Milka90/Milka90.mp4",
           "start": 0,
-          "duration": 29.98,
-          "title": "1990 Total Recall Movie Commercial",
+          "duration": 14.78,
+          "title": "Milka",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-total-recall-commercial"
+          "credit": "archive.org/details/Milka90"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-michael-jordon-coca-cola-commercia/1990%20Michael%20Jordon%20Coca%20Cola%20Commercia.mp4",
+          "src": "https://archive.org/download/1990-coca-cola-magi-cans-commercial/1990%20Coca%20Cola%20MagiCans%20Commercial.mp4",
           "start": 0,
-          "duration": 29.98,
-          "title": "1990 Michael Jordon Coca Cola Commercial",
+          "duration": 40.35,
+          "title": "1990 Coca Cola MagiCans Commercial",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-michael-jordon-coca-cola-commercia"
+          "credit": "archive.org/details/1990-coca-cola-magi-cans-commercial"
         },
         {
           "kind": "video",
@@ -2650,29 +2650,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-coca-cola-rolling-stones-sponsor-commercial/1990%20Coca%20Cola%20Rolling%20Stones%20Sponsor%20Commercial.mp4",
+          "src": "https://archive.org/download/1990-michael-jordon-coca-cola-commercia/1990%20Michael%20Jordon%20Coca%20Cola%20Commercia.mp4",
           "start": 0,
-          "duration": 38.75,
-          "title": "1990 Coca Cola Rolling Stones Sponsor Commercial",
+          "duration": 29.98,
+          "title": "1990 Michael Jordon Coca Cola Commercial",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-coca-cola-rolling-stones-sponsor-commercial"
+          "credit": "archive.org/details/1990-michael-jordon-coca-cola-commercia"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-wtxf-tv-fox-29-simpsons-married-with-children-promo/1990%20WTXF-TV%20Fox%2029%20Simpsons%20%26%20Married%20with%20Children%20Promo.mp4",
+          "src": "https://archive.org/download/1990-ford-fairlane-movie-commercial/1990%20Ford%20Fairlane%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 30.15,
-          "title": "1990 WTXF-TV Fox 29 Simpsons & Married With Children Promo",
+          "duration": 30.38,
+          "title": "1990 The Adventures of Ford Fairlane Movie Commercial",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-wtxf-tv-fox-29-simpsons-married-with-children-promo"
+          "credit": "archive.org/details/1990-ford-fairlane-movie-commercial"
         },
         {
           "kind": "card",
@@ -2697,29 +2697,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-coca-cola-magi-cans-commercial/1990%20Coca%20Cola%20MagiCans%20Commercial.mp4",
+          "src": "https://archive.org/download/1990-tbs-commercials/07.mp4",
           "start": 0,
-          "duration": 40.35,
-          "title": "1990 Coca Cola MagiCans Commercial",
+          "duration": 64.21,
+          "title": "1990 TBS Commercials",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-coca-cola-magi-cans-commercial"
+          "credit": "archive.org/details/1990-tbs-commercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-george-carlin-doin-it-again-intro/1990%20George%20Carlin%20-%20Doin'%20it%20Again!%20Intro.mp4",
+          "src": "https://archive.org/download/1990-total-recall-commercial/1990%20Total%20Recall%20Commercial.mp4",
           "start": 0,
-          "duration": 30.05,
-          "title": "1990 George Carlin - Doin' It Again! Intro",
+          "duration": 29.98,
+          "title": "1990 Total Recall Movie Commercial",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-george-carlin-doin-it-again-intro"
+          "credit": "archive.org/details/1990-total-recall-commercial"
         },
         {
           "kind": "card",
@@ -2752,29 +2752,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-total-recall-commercial/1990%20Total%20Recall%20Commercial.mp4",
+          "src": "https://archive.org/download/Milka90/Milka90.mp4",
           "start": 0,
-          "duration": 29.98,
-          "title": "1990 Total Recall Movie Commercial",
+          "duration": 14.78,
+          "title": "Milka",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-total-recall-commercial"
+          "credit": "archive.org/details/Milka90"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-michael-jordon-coca-cola-commercia/1990%20Michael%20Jordon%20Coca%20Cola%20Commercia.mp4",
+          "src": "https://archive.org/download/1990-coca-cola-magi-cans-commercial/1990%20Coca%20Cola%20MagiCans%20Commercial.mp4",
           "start": 0,
-          "duration": 29.98,
-          "title": "1990 Michael Jordon Coca Cola Commercial",
+          "duration": 40.35,
+          "title": "1990 Coca Cola MagiCans Commercial",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-michael-jordon-coca-cola-commercia"
+          "credit": "archive.org/details/1990-coca-cola-magi-cans-commercial"
         },
         {
           "kind": "video",
@@ -2791,29 +2791,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-coca-cola-rolling-stones-sponsor-commercial/1990%20Coca%20Cola%20Rolling%20Stones%20Sponsor%20Commercial.mp4",
+          "src": "https://archive.org/download/1990-michael-jordon-coca-cola-commercia/1990%20Michael%20Jordon%20Coca%20Cola%20Commercia.mp4",
           "start": 0,
-          "duration": 38.75,
-          "title": "1990 Coca Cola Rolling Stones Sponsor Commercial",
+          "duration": 29.98,
+          "title": "1990 Michael Jordon Coca Cola Commercial",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-coca-cola-rolling-stones-sponsor-commercial"
+          "credit": "archive.org/details/1990-michael-jordon-coca-cola-commercia"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1990-wtxf-tv-fox-29-simpsons-married-with-children-promo/1990%20WTXF-TV%20Fox%2029%20Simpsons%20%26%20Married%20with%20Children%20Promo.mp4",
+          "src": "https://archive.org/download/1990-ford-fairlane-movie-commercial/1990%20Ford%20Fairlane%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 30.15,
-          "title": "1990 WTXF-TV Fox 29 Simpsons & Married With Children Promo",
+          "duration": 30.38,
+          "title": "1990 The Adventures of Ford Fairlane Movie Commercial",
           "year": 1990,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1990-wtxf-tv-fox-29-simpsons-married-with-children-promo"
+          "credit": "archive.org/details/1990-ford-fairlane-movie-commercial"
         },
         {
           "kind": "card",

@@ -3,108 +3,69 @@
   "target": "web",
   "date": "12-01",
   "title": "This Day in History — December 1",
-  "publishedAt": "2026-11-30T09:12:44.470Z",
+  "publishedAt": "2026-12-01T09:12:01.470Z",
   "channels": [
     {
       "number": 2,
       "name": "WTDI",
       "tagline": "Your window to yesterday",
-      "year": 1965,
-      "totalDuration": 1537.88,
+      "year": 1960,
+      "totalDuration": 832.41,
       "items": [
         {
           "kind": "card",
           "style": "station-id",
           "duration": 8,
           "title": "WTDI · CHANNEL 2",
-          "text": "Good evening. It's December 1, 1965. Stay tuned.",
-          "year": 1965
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Dave_the_Worrier--Ozzie-Harriet/Dave_the_Worrier--Ozzie-Harriet.mp4",
-          "start": 0,
-          "duration": 655.045,
-          "title": "Dave, the Worrier (Ozzie & Harriet)",
-          "year": 1965,
-          "airDate": "1965-12-01",
-          "category": "program",
-          "part": 1,
-          "parts": 2,
-          "credit": "archive.org/details/Dave_the_Worrier--Ozzie-Harriet"
+          "text": "Good evening. It's December 1, 1960. Stay tuned.",
+          "year": 1960
         },
         {
           "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
+          "style": "headline",
+          "duration": 10,
+          "title": "December 1, 1960",
+          "text": "Patrice Lumumba is arrested by Mobutu Sese Seko's men on the banks of the Sankuru River, for inciting the army to rebellion.",
+          "year": 1960
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Promo_Gidget_ABC-TV_1965_Wednesday_night/Promo_Gidget_ABC-TV_1965_Wednesday_night_512kb.mp4",
+          "src": "https://archive.org/download/YourName1960/YourName1960.mp4",
           "start": 0,
-          "duration": 59.59,
-          "title": "Promo Gidget ABC-TV 1965 Wednesday night",
-          "year": 1965,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Promo_Gidget_ABC-TV_1965_Wednesday_night"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/PureOil1965/PureOil1965.mp4",
-          "start": 0,
-          "duration": 61.08,
-          "title": "Classic commercial for Pure Oil",
-          "year": 1965,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/PureOil1965"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Dave_the_Worrier--Ozzie-Harriet/Dave_the_Worrier--Ozzie-Harriet.mp4",
-          "start": 655.045,
-          "duration": 655.045,
-          "title": "Dave, the Worrier (Ozzie & Harriet)",
-          "year": 1965,
-          "airDate": "1965-12-01",
+          "duration": 608.44,
+          "title": "Your Name Here",
+          "year": 1960,
+          "airDate": "1960-12-01",
           "category": "program",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/Dave_the_Worrier--Ozzie-Harriet"
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/YourName1960"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/NoxzemaASkinCleanserCommercialcirca1965/Noxzema1965_512kb.mp4",
+          "src": "https://archive.org/download/1960CommercialForTimexWatchesad4/Timex1960Ad4.mp4",
           "start": 0,
-          "duration": 61.49,
-          "title": "Noxzema skin cleanser commercial (Circa 1965)",
-          "year": 1965,
+          "duration": 139.94,
+          "title": "1960 commercial for Timex watches (Ad 4)",
+          "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/NoxzemaASkinCleanserCommercialcirca1965"
+          "credit": "archive.org/details/1960CommercialForTimexWatchesad4"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Car_Commericals_1961-1965/Commercial_-_1964_Ford_Falcon_512kb.mp4",
+          "src": "https://archive.org/download/Ivory_Snow/Ivory_Snow.mp4",
           "start": 0,
-          "duration": 25.63,
-          "title": "Car Commericals 1961-1965",
-          "year": 1965,
+          "duration": 58.03,
+          "title": "Classic Commercial for \"Ivory Snow\" Washing Powder",
+          "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Car_Commericals_1961-1965"
+          "credit": "archive.org/details/Ivory_Snow"
         },
         {
           "kind": "card",
@@ -112,7 +73,7 @@
           "duration": 8,
           "title": "That concludes our broadcast day",
           "text": "WTDI thanks you for watching. Our programming will now repeat.",
-          "year": 1965
+          "year": 1960
         }
       ]
     },
@@ -509,7 +470,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1978,
-      "totalDuration": 2210.301,
+      "totalDuration": 2187.981,
       "items": [
         {
           "kind": "card",
@@ -589,6 +550,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/toys-r-us-commercial-from-1978-disco/Toys%20R%20Us%20Commercial%20from%201978%20Disco.mp4",
+          "start": 0,
+          "duration": 30.09,
+          "title": "Toys R Us Commercial From 1978 Disco",
+          "year": 1978,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/toys-r-us-commercial-from-1978-disco"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/lets-disco-instructional-music-album-book-ad-1978-low-quality/Let's%20Disco%20Instructional%20Music%20Album%20%26%20Book%20Ad%20(1978)%20(low%20quality).mp4",
           "start": 0,
           "duration": 31,
@@ -599,19 +573,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/lets-disco-instructional-music-album-book-ad-1978-low-quality"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1978-commercial-for-9-lives-cat-food/1978%20commercial%20for%209%20Lives%20Cat%20Food.mp4",
-          "start": 0,
-          "duration": 29.5,
-          "title": "1978 commercial for 9 Lives cat food",
-          "year": 1978,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1978-commercial-for-9-lives-cat-food"
         },
         {
           "kind": "video",
@@ -628,6 +589,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1978-commercial-for-9-lives-cat-food/1978%20commercial%20for%209%20Lives%20Cat%20Food.mp4",
+          "start": 0,
+          "duration": 29.5,
+          "title": "1978 commercial for 9 Lives cat food",
+          "year": 1978,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1978-commercial-for-9-lives-cat-food"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Betamax_12-3-78/Betamax_12-3-78.mp4",
           "start": 0,
           "duration": 30.06,
@@ -638,19 +612,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Betamax_12-3-78"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/lets-disco-1978-commercial/Let's%20Disco%201978%20Commercial.mp4",
-          "start": 0,
-          "duration": 52.41,
-          "title": "Let's Disco 1978 Commercial",
-          "year": 1978,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/lets-disco-1978-commercial"
         },
         {
           "kind": "video",
