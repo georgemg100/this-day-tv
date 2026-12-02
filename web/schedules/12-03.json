@@ -3,14 +3,14 @@
   "target": "web",
   "date": "12-03",
   "title": "This Day in History — December 3",
-  "publishedAt": "2026-12-01T09:13:38.933Z",
+  "publishedAt": "2026-12-02T09:12:01.680Z",
   "channels": [
     {
       "number": 2,
       "name": "WTDI",
       "tagline": "Your window to yesterday",
       "year": 1961,
-      "totalDuration": 2032.369,
+      "totalDuration": 1982.839,
       "items": [
         {
           "kind": "card",
@@ -35,29 +35,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1961RoyRogersQuickShooterHat/1961%20Roy%20Rogers%20Quick%20Shooter%20Hat.mp4",
+          "src": "https://archive.org/download/1961CommercialForFrenchsMustardBarbequeSauce/frenchsmustard1961.mp4",
           "start": 0,
-          "duration": 50.06,
-          "title": "1961 Roy Rogers Quick Shooter Hat",
+          "duration": 64.31,
+          "title": "1961 commercial for French's Mustard + Barbeque sauce",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1961RoyRogersQuickShooterHat"
+          "credit": "archive.org/details/1961CommercialForFrenchsMustardBarbequeSauce"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Happy1961CommercialForCoca-cola/1961HappyCoca-ColaAd_512kb.mp4",
+          "src": "https://archive.org/download/1961CommercialForSani-flush/saniflush1961.mp4",
           "start": 0,
-          "duration": 73.07,
-          "title": "Happy 1961 commercial for Coca-Cola",
+          "duration": 30.73,
+          "title": "1961 commercial for Sani-Flush",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Happy1961CommercialForCoca-cola"
+          "credit": "archive.org/details/1961CommercialForSani-flush"
         },
         {
           "kind": "video",
@@ -82,19 +82,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/HoovermaticTwinTub1961TVCommercialXvid/Hoovermatic%20twin%20tub%20new%20model%201961%20TV%20commercial_xvid.mp4",
-          "start": 0,
-          "duration": 31.04,
-          "title": "Hoovermatic Twin Tub 1961 TV Commercial",
-          "year": 1961,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/HoovermaticTwinTub1961TVCommercialXvid"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/sugar-rice-krinkles-commercial/Sugar%20Rice%20Krinkles%20Commercial.mp4",
           "start": 0,
           "duration": 59.39,
@@ -105,6 +92,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/sugar-rice-krinkles-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1961CommercialForLustre-cremeWithShirleyJones/LustreCreme1961.mp4",
+          "start": 0,
+          "duration": 29.96,
+          "title": "1961 commercial for Lustre-Creme with Shirley Jones",
+          "year": 1961,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1961CommercialForLustre-cremeWithShirleyJones"
         },
         {
           "kind": "video",
@@ -129,29 +129,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Car_Commericals_1961-1965/Commercial_-_1964_Ford_Falcon_512kb.mp4",
+          "src": "https://archive.org/download/Happy1961CommercialForCoca-cola/1961HappyCoca-ColaAd_512kb.mp4",
           "start": 0,
-          "duration": 25.63,
-          "title": "Car Commericals 1961-1965",
+          "duration": 73.07,
+          "title": "Happy 1961 commercial for Coca-Cola",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Car_Commericals_1961-1965"
+          "credit": "archive.org/details/Happy1961CommercialForCoca-cola"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1961CommercialForFrenchsMustardBarbequeSauce/frenchsmustard1961.mp4",
+          "src": "https://archive.org/download/BigBenPies1961TVCommercialXvid/Big%20Ben%20Pies%201961%20TV%20commercial_xvid.mp4",
           "start": 0,
-          "duration": 64.31,
-          "title": "1961 commercial for French's Mustard + Barbeque sauce",
+          "duration": 24.6,
+          "title": "Big Ben Pies 1961 TV Commercial",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1961CommercialForFrenchsMustardBarbequeSauce"
+          "credit": "archive.org/details/BigBenPies1961TVCommercialXvid"
         },
         {
           "kind": "video",
@@ -168,29 +168,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1961RoyRogersQuickShooterHat/1961%20Roy%20Rogers%20Quick%20Shooter%20Hat.mp4",
+          "src": "https://archive.org/download/1961CommercialForFrenchsMustardBarbequeSauce/frenchsmustard1961.mp4",
           "start": 0,
-          "duration": 50.06,
-          "title": "1961 Roy Rogers Quick Shooter Hat",
+          "duration": 64.31,
+          "title": "1961 commercial for French's Mustard + Barbeque sauce",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1961RoyRogersQuickShooterHat"
+          "credit": "archive.org/details/1961CommercialForFrenchsMustardBarbequeSauce"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Happy1961CommercialForCoca-cola/1961HappyCoca-ColaAd_512kb.mp4",
+          "src": "https://archive.org/download/1961CommercialForSani-flush/saniflush1961.mp4",
           "start": 0,
-          "duration": 73.07,
-          "title": "Happy 1961 commercial for Coca-Cola",
+          "duration": 30.73,
+          "title": "1961 commercial for Sani-Flush",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Happy1961CommercialForCoca-cola"
+          "credit": "archive.org/details/1961CommercialForSani-flush"
         },
         {
           "kind": "card",
@@ -207,7 +207,7 @@
       "name": "WKTV",
       "tagline": "Seven on your dial",
       "year": 1966,
-      "totalDuration": 757.01,
+      "totalDuration": 752.83,
       "items": [
         {
           "kind": "card",
@@ -232,29 +232,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1966-11/1966-11.mp4",
+          "src": "https://archive.org/download/FordMustang1966CarCommercial1960sTvAd/Mustang.mp4",
           "start": 0,
-          "duration": 60.5,
-          "title": "1966 11",
+          "duration": 47.71,
+          "title": "Ford Mustang 1966 car commercial, 1960s TV ad",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1966-11"
+          "credit": "archive.org/details/FordMustang1966CarCommercial1960sTvAd"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1966CommercialForWindex/Windex1966commercial.mp4",
+          "src": "https://archive.org/download/1966CommercialForParliamentCigarettes/Parliament1966commercial.mp4",
           "start": 0,
-          "duration": 31.36,
-          "title": "1966 commercial for Windex",
+          "duration": 39.97,
+          "title": "1966 commercial for Parliament cigarettes",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1966CommercialForWindex"
+          "credit": "archive.org/details/1966CommercialForParliamentCigarettes"
         },
         {
           "kind": "card",
@@ -271,7 +271,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1969,
-      "totalDuration": 6623.21,
+      "totalDuration": 6600.39,
       "items": [
         {
           "kind": "card",
@@ -304,6 +304,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1969-15/1969-15.mp4",
+          "start": 0,
+          "duration": 57.16,
+          "title": "1969 15",
+          "year": 1969,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1969-15"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/maxim1969/maxim1969.mp4",
           "start": 0,
           "duration": 29.2,
@@ -314,19 +327,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/maxim1969"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForGloryRugCleaner/1969%20Commercial%20for%20Glory%20rug%20cleaner.mp4",
-          "start": 0,
-          "duration": 20.82,
-          "title": "1969 commercial for Glory rug cleaner",
-          "year": 1969,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1969CommercialForGloryRugCleaner"
         },
         {
           "kind": "video",
@@ -351,29 +351,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969-13/1969-13.mp4",
+          "src": "https://archive.org/download/1969-commercial-for-aerowax/1969%20commercial%20for%20Aerowax.mp4",
           "start": 0,
-          "duration": 59.13,
-          "title": "1969 13",
+          "duration": 30.42,
+          "title": "1969 commercial for Aerowax",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969-13"
+          "credit": "archive.org/details/1969-commercial-for-aerowax"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Colgate1969/Colgate1969.mp4",
+          "src": "https://archive.org/download/1969CommercialForPlaytexCrossYourHeartBra/1969%20Commercial%20for%20Playtex%20Cross-Your-Heart%20bra.mp4",
           "start": 0,
-          "duration": 29.03,
-          "title": "1969 commercial for Colgate toothpaste with MFP",
+          "duration": 29.85,
+          "title": "1969 commercial for Playtex Cross-Your-Heart bra",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Colgate1969"
+          "credit": "archive.org/details/1969CommercialForPlaytexCrossYourHeartBra"
         },
         {
           "kind": "video",
@@ -398,29 +398,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969-11/1969-11.mp4",
+          "src": "https://archive.org/download/1969CommercialForDialSoap/1969%20Commercial%20for%20Dial%20soap.mp4",
           "start": 0,
-          "duration": 58.2,
-          "title": "1969 11",
+          "duration": 30.43,
+          "title": "1969 commercial for Dial soap",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969-11"
+          "credit": "archive.org/details/1969CommercialForDialSoap"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForDialDeodorant/1969%20commercial%20for%20Dial%20deodorant.mp4",
+          "src": "https://archive.org/download/Colgate1969/Colgate1969.mp4",
           "start": 0,
-          "duration": 29.43,
-          "title": "1969 commercial for Dial deodorant",
+          "duration": 29.03,
+          "title": "1969 commercial for Colgate toothpaste with MFP",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969CommercialForDialDeodorant"
+          "credit": "archive.org/details/Colgate1969"
         },
         {
           "kind": "video",
@@ -445,6 +445,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1969-15/1969-15.mp4",
+          "start": 0,
+          "duration": 57.16,
+          "title": "1969 15",
+          "year": 1969,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1969-15"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/maxim1969/maxim1969.mp4",
           "start": 0,
           "duration": 29.2,
@@ -455,19 +468,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/maxim1969"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForGloryRugCleaner/1969%20Commercial%20for%20Glory%20rug%20cleaner.mp4",
-          "start": 0,
-          "duration": 20.82,
-          "title": "1969 commercial for Glory rug cleaner",
-          "year": 1969,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1969CommercialForGloryRugCleaner"
         },
         {
           "kind": "video",
@@ -484,29 +484,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969-13/1969-13.mp4",
+          "src": "https://archive.org/download/1969-commercial-for-aerowax/1969%20commercial%20for%20Aerowax.mp4",
           "start": 0,
-          "duration": 59.13,
-          "title": "1969 13",
+          "duration": 30.42,
+          "title": "1969 commercial for Aerowax",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969-13"
+          "credit": "archive.org/details/1969-commercial-for-aerowax"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Colgate1969/Colgate1969.mp4",
+          "src": "https://archive.org/download/1969CommercialForPlaytexCrossYourHeartBra/1969%20Commercial%20for%20Playtex%20Cross-Your-Heart%20bra.mp4",
           "start": 0,
-          "duration": 29.03,
-          "title": "1969 commercial for Colgate toothpaste with MFP",
+          "duration": 29.85,
+          "title": "1969 commercial for Playtex Cross-Your-Heart bra",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Colgate1969"
+          "credit": "archive.org/details/1969CommercialForPlaytexCrossYourHeartBra"
         },
         {
           "kind": "video",
@@ -531,29 +531,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969-11/1969-11.mp4",
+          "src": "https://archive.org/download/1969CommercialForDialSoap/1969%20Commercial%20for%20Dial%20soap.mp4",
           "start": 0,
-          "duration": 58.2,
-          "title": "1969 11",
+          "duration": 30.43,
+          "title": "1969 commercial for Dial soap",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969-11"
+          "credit": "archive.org/details/1969CommercialForDialSoap"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForDialDeodorant/1969%20commercial%20for%20Dial%20deodorant.mp4",
+          "src": "https://archive.org/download/Colgate1969/Colgate1969.mp4",
           "start": 0,
-          "duration": 29.43,
-          "title": "1969 commercial for Dial deodorant",
+          "duration": 29.03,
+          "title": "1969 commercial for Colgate toothpaste with MFP",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969CommercialForDialDeodorant"
+          "credit": "archive.org/details/Colgate1969"
         },
         {
           "kind": "video",
@@ -578,6 +578,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1969-15/1969-15.mp4",
+          "start": 0,
+          "duration": 57.16,
+          "title": "1969 15",
+          "year": 1969,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1969-15"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/maxim1969/maxim1969.mp4",
           "start": 0,
           "duration": 29.2,
@@ -588,19 +601,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/maxim1969"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForGloryRugCleaner/1969%20Commercial%20for%20Glory%20rug%20cleaner.mp4",
-          "start": 0,
-          "duration": 20.82,
-          "title": "1969 commercial for Glory rug cleaner",
-          "year": 1969,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1969CommercialForGloryRugCleaner"
         },
         {
           "kind": "video",
@@ -625,29 +625,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969-13/1969-13.mp4",
+          "src": "https://archive.org/download/1969-commercial-for-aerowax/1969%20commercial%20for%20Aerowax.mp4",
           "start": 0,
-          "duration": 59.13,
-          "title": "1969 13",
+          "duration": 30.42,
+          "title": "1969 commercial for Aerowax",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969-13"
+          "credit": "archive.org/details/1969-commercial-for-aerowax"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Colgate1969/Colgate1969.mp4",
+          "src": "https://archive.org/download/1969CommercialForPlaytexCrossYourHeartBra/1969%20Commercial%20for%20Playtex%20Cross-Your-Heart%20bra.mp4",
           "start": 0,
-          "duration": 29.03,
-          "title": "1969 commercial for Colgate toothpaste with MFP",
+          "duration": 29.85,
+          "title": "1969 commercial for Playtex Cross-Your-Heart bra",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Colgate1969"
+          "credit": "archive.org/details/1969CommercialForPlaytexCrossYourHeartBra"
         },
         {
           "kind": "video",
@@ -672,29 +672,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969-11/1969-11.mp4",
+          "src": "https://archive.org/download/1969CommercialForDialSoap/1969%20Commercial%20for%20Dial%20soap.mp4",
           "start": 0,
-          "duration": 58.2,
-          "title": "1969 11",
+          "duration": 30.43,
+          "title": "1969 commercial for Dial soap",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969-11"
+          "credit": "archive.org/details/1969CommercialForDialSoap"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForDialDeodorant/1969%20commercial%20for%20Dial%20deodorant.mp4",
+          "src": "https://archive.org/download/Colgate1969/Colgate1969.mp4",
           "start": 0,
-          "duration": 29.43,
-          "title": "1969 commercial for Dial deodorant",
+          "duration": 29.03,
+          "title": "1969 commercial for Colgate toothpaste with MFP",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969CommercialForDialDeodorant"
+          "credit": "archive.org/details/Colgate1969"
         },
         {
           "kind": "video",
@@ -711,6 +711,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1969-15/1969-15.mp4",
+          "start": 0,
+          "duration": 57.16,
+          "title": "1969 15",
+          "year": 1969,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1969-15"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/maxim1969/maxim1969.mp4",
           "start": 0,
           "duration": 29.2,
@@ -721,19 +734,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/maxim1969"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForGloryRugCleaner/1969%20Commercial%20for%20Glory%20rug%20cleaner.mp4",
-          "start": 0,
-          "duration": 20.82,
-          "title": "1969 commercial for Glory rug cleaner",
-          "year": 1969,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1969CommercialForGloryRugCleaner"
         },
         {
           "kind": "card",
@@ -750,7 +750,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1979,
-      "totalDuration": 4414.35,
+      "totalDuration": 4267.25,
       "items": [
         {
           "kind": "card",
@@ -791,19 +791,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/toys-us-discotheque-commercial-1979/Toys%20%D0%AF%20Us%20-%20Discotheque%20(Commercial%2C%201979).mp4",
-          "start": 0,
-          "duration": 30.73,
-          "title": "Toys \"Я\" Us - \"Discotheque\" (Commercial, 1979)",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/toys-us-discotheque-commercial-1979"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/battlestargalacticatoys/Mattel%20Battlestar%20Galactica%20Cylon%20toy%20commercial%201979_Segment_0_x264_001.mp4",
           "start": 0,
           "duration": 30.01,
@@ -814,6 +801,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/battlestargalacticatoys"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1979-disco-dance-machine-commercial/1979%20Disco%20Dance%20Machine%20Commercial.mp4",
+          "start": 0,
+          "duration": 31.09,
+          "title": "1979 Disco Dance Machine Commercial",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1979-disco-dance-machine-commercial"
         },
         {
           "kind": "video",
@@ -838,6 +838,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
+          "start": 0,
+          "duration": 29.56,
+          "title": "Computer Perfection commercial (USA, 1979)",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/ComputerPerfection_Dec79"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/JordacheJeansCommercial1979/Jordache%20Jeans%20commercial%201979.mp4",
           "start": 0,
           "duration": 30.16,
@@ -848,19 +861,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/JordacheJeansCommercial1979"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/michelle-pfeiffer-lux/Michelle%20Pfeiffer%20LUX.mp4",
-          "start": 0,
-          "duration": 28.8,
-          "title": "Michelle Pfeiffer - LUX Soap (1979) TV Commercial",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/michelle-pfeiffer-lux"
         },
         {
           "kind": "video",
@@ -885,29 +885,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/mickey-mouse-disco-record-offer-1979/Mickey%20Mouse%20Disco%20(Record%20Offer%2C%201979).mp4",
+          "src": "https://archive.org/download/LoisJeansAnuncioDeTelevisionDe1979/lois%20jeans%20anuncio%20de%20televisio%CC%81n%20de%201979.mp4",
           "start": 0,
-          "duration": 122.09,
-          "title": "Mickey Mouse Disco ( Record Offer, 1979)",
+          "duration": 46.25,
+          "title": "Lois jeans commercial (Spain, 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/mickey-mouse-disco-record-offer-1979"
+          "credit": "archive.org/details/LoisJeansAnuncioDeTelevisionDe1979"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
+          "src": "https://archive.org/download/toys-us-discotheque-commercial-1979/Toys%20%D0%AF%20Us%20-%20Discotheque%20(Commercial%2C%201979).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Computer Perfection commercial (USA, 1979)",
+          "duration": 30.73,
+          "title": "Toys \"Я\" Us - \"Discotheque\" (Commercial, 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ComputerPerfection_Dec79"
+          "credit": "archive.org/details/toys-us-discotheque-commercial-1979"
         },
         {
           "kind": "video",
@@ -932,19 +932,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/toys-us-discotheque-commercial-1979/Toys%20%D0%AF%20Us%20-%20Discotheque%20(Commercial%2C%201979).mp4",
-          "start": 0,
-          "duration": 30.73,
-          "title": "Toys \"Я\" Us - \"Discotheque\" (Commercial, 1979)",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/toys-us-discotheque-commercial-1979"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/battlestargalacticatoys/Mattel%20Battlestar%20Galactica%20Cylon%20toy%20commercial%201979_Segment_0_x264_001.mp4",
           "start": 0,
           "duration": 30.01,
@@ -955,6 +942,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/battlestargalacticatoys"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1979-disco-dance-machine-commercial/1979%20Disco%20Dance%20Machine%20Commercial.mp4",
+          "start": 0,
+          "duration": 31.09,
+          "title": "1979 Disco Dance Machine Commercial",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1979-disco-dance-machine-commercial"
         },
         {
           "kind": "video",
@@ -971,6 +971,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
+          "start": 0,
+          "duration": 29.56,
+          "title": "Computer Perfection commercial (USA, 1979)",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/ComputerPerfection_Dec79"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/JordacheJeansCommercial1979/Jordache%20Jeans%20commercial%201979.mp4",
           "start": 0,
           "duration": 30.16,
@@ -981,19 +994,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/JordacheJeansCommercial1979"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/michelle-pfeiffer-lux/Michelle%20Pfeiffer%20LUX.mp4",
-          "start": 0,
-          "duration": 28.8,
-          "title": "Michelle Pfeiffer - LUX Soap (1979) TV Commercial",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/michelle-pfeiffer-lux"
         },
         {
           "kind": "card",
@@ -1018,29 +1018,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/mickey-mouse-disco-record-offer-1979/Mickey%20Mouse%20Disco%20(Record%20Offer%2C%201979).mp4",
+          "src": "https://archive.org/download/LoisJeansAnuncioDeTelevisionDe1979/lois%20jeans%20anuncio%20de%20televisio%CC%81n%20de%201979.mp4",
           "start": 0,
-          "duration": 122.09,
-          "title": "Mickey Mouse Disco ( Record Offer, 1979)",
+          "duration": 46.25,
+          "title": "Lois jeans commercial (Spain, 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/mickey-mouse-disco-record-offer-1979"
+          "credit": "archive.org/details/LoisJeansAnuncioDeTelevisionDe1979"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
+          "src": "https://archive.org/download/toys-us-discotheque-commercial-1979/Toys%20%D0%AF%20Us%20-%20Discotheque%20(Commercial%2C%201979).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Computer Perfection commercial (USA, 1979)",
+          "duration": 30.73,
+          "title": "Toys \"Я\" Us - \"Discotheque\" (Commercial, 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ComputerPerfection_Dec79"
+          "credit": "archive.org/details/toys-us-discotheque-commercial-1979"
         },
         {
           "kind": "card",
@@ -1073,7 +1073,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1982,
-      "totalDuration": 4177.638,
+      "totalDuration": 4396.518,
       "items": [
         {
           "kind": "card",
@@ -1114,6 +1114,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
+          "start": 0,
+          "duration": 150.37,
+          "title": "MAGI Synthavision Demo Reel 1982",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
           "duration": 81.66,
@@ -1124,19 +1137,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/circus-world-championships-1980s"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
-          "start": 0,
-          "duration": 30.32,
-          "title": "1982 commercial: Denclen",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Denclen1982"
         },
         {
           "kind": "video",
@@ -1161,29 +1161,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
+          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
           "start": 0,
-          "duration": 10.84,
-          "title": "1982 commercial: Computer Fair",
+          "duration": 30.32,
+          "title": "1982 commercial: Denclen",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ComputerFair1982"
+          "credit": "archive.org/details/Denclen1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DiscoverAtari2_Feb8_82/DiscoverAtari2_Feb8_82.mp4",
+          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
-          "duration": 60.09,
-          "title": "Atari - Discover Atari (USA, 1982)",
+          "duration": 42.68,
+          "title": "1982 commercial: Milk",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DiscoverAtari2_Feb8_82"
+          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "video",
@@ -1208,16 +1208,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
+          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
           "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
+          "duration": 30,
+          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
+          "credit": "archive.org/details/cleanjapan82"
         },
         {
           "kind": "video",
@@ -1255,6 +1255,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
+          "start": 0,
+          "duration": 150.37,
+          "title": "MAGI Synthavision Demo Reel 1982",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
           "duration": 81.66,
@@ -1265,19 +1278,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/circus-world-championships-1980s"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
-          "start": 0,
-          "duration": 30.32,
-          "title": "1982 commercial: Denclen",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Denclen1982"
         },
         {
           "kind": "video",
@@ -1302,29 +1302,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
+          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
           "start": 0,
-          "duration": 10.84,
-          "title": "1982 commercial: Computer Fair",
+          "duration": 30.32,
+          "title": "1982 commercial: Denclen",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ComputerFair1982"
+          "credit": "archive.org/details/Denclen1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DiscoverAtari2_Feb8_82/DiscoverAtari2_Feb8_82.mp4",
+          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
-          "duration": 60.09,
-          "title": "Atari - Discover Atari (USA, 1982)",
+          "duration": 42.68,
+          "title": "1982 commercial: Milk",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DiscoverAtari2_Feb8_82"
+          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "video",
@@ -1341,16 +1341,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
+          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
           "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
+          "duration": 30,
+          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
+          "credit": "archive.org/details/cleanjapan82"
         },
         {
           "kind": "video",
@@ -1380,7 +1380,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1984,
-      "totalDuration": 8516.43,
+      "totalDuration": 8516.25,
       "items": [
         {
           "kind": "card",
@@ -1421,29 +1421,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
+          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
           "start": 0,
-          "duration": 29.28,
-          "title": "K-Tel Breakdance Album & Video",
+          "duration": 30,
+          "title": "Roadshow Home Video - Silkwood & Angel",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
+          "credit": "archive.org/details/Roadshow84"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
-          "duration": 30.2,
-          "title": "Commercials from mid-1980s VHS tape",
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-vhs1"
+          "credit": "archive.org/details/commercials-hbo-1984"
         },
         {
           "kind": "video",
@@ -1468,29 +1468,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
+          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
+          "duration": 29.28,
+          "title": "K-Tel Breakdance Album & Video",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
+          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
+          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
           "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
+          "duration": 30.2,
+          "title": "Commercials from mid-1980s VHS tape",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
+          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "video",
@@ -1515,6 +1515,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
+          "start": 0,
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SCV_07-28-84"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
           "start": 0,
           "duration": 49.27,
@@ -1525,19 +1538,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-disney-channel-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
-          "start": 0,
-          "duration": 30.08,
-          "title": "\"A Little Racy\" starring Lisa Davenport",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1562,45 +1562,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
-          "start": 0,
-          "duration": 29.28,
-          "title": "K-Tel Breakdance Album & Video",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
-          "start": 0,
-          "duration": 30.2,
-          "title": "Commercials from mid-1980s VHS tape",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-vhs1"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/WMAR_RAW_087_011_DIG/WMAR_RAW_087_011_DIG.mp4",
-          "start": 2652.776,
-          "duration": 663.194,
-          "title": "News Storage: December 3-4, 1984",
-          "year": 1984,
-          "airDate": "1984-12-03",
-          "category": "news",
-          "part": 5,
-          "parts": 5,
-          "credit": "archive.org/details/WMAR_RAW_087_011_DIG"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
           "start": 0,
           "duration": 30,
@@ -1624,6 +1585,45 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-hbo-1984"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/WMAR_RAW_087_011_DIG/WMAR_RAW_087_011_DIG.mp4",
+          "start": 2652.776,
+          "duration": 663.194,
+          "title": "News Storage: December 3-4, 1984",
+          "year": 1984,
+          "airDate": "1984-12-03",
+          "category": "news",
+          "part": 5,
+          "parts": 5,
+          "credit": "archive.org/details/WMAR_RAW_087_011_DIG"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
+          "start": 0,
+          "duration": 29.28,
+          "title": "K-Tel Breakdance Album & Video",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
+          "start": 0,
+          "duration": 30.2,
+          "title": "Commercials from mid-1980s VHS tape",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "card",
@@ -1648,6 +1648,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
+          "start": 0,
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SCV_07-28-84"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
           "start": 0,
           "duration": 49.27,
@@ -1658,19 +1671,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-disney-channel-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
-          "start": 0,
-          "duration": 30.08,
-          "title": "\"A Little Racy\" starring Lisa Davenport",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1695,29 +1695,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
+          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
           "start": 0,
-          "duration": 29.28,
-          "title": "K-Tel Breakdance Album & Video",
+          "duration": 30,
+          "title": "Roadshow Home Video - Silkwood & Angel",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
+          "credit": "archive.org/details/Roadshow84"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
-          "duration": 30.2,
-          "title": "Commercials from mid-1980s VHS tape",
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-vhs1"
+          "credit": "archive.org/details/commercials-hbo-1984"
         },
         {
           "kind": "video",
@@ -1742,100 +1742,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
-          "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tpir-5511d/tpir-5511d.mp4",
-          "start": 1440,
-          "duration": 720,
-          "title": "The Price is Right (December 3, 1984)",
-          "year": 1984,
-          "airDate": "1984-12-03",
-          "category": "program",
-          "part": 3,
-          "parts": 5,
-          "credit": "archive.org/details/tpir-5511d"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
-          "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
-          "start": 0,
-          "duration": 30.08,
-          "title": "\"A Little Racy\" starring Lisa Davenport",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/NissanDavenport"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tpir-5511d/tpir-5511d.mp4",
-          "start": 2160,
-          "duration": 720,
-          "title": "The Price is Right (December 3, 1984)",
-          "year": 1984,
-          "airDate": "1984-12-03",
-          "category": "program",
-          "part": 4,
-          "parts": 5,
-          "credit": "archive.org/details/tpir-5511d"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
           "start": 0,
           "duration": 29.28,
@@ -1863,15 +1769,70 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/tpir-5511d/tpir-5511d.mp4",
-          "start": 2880,
+          "start": 1440,
           "duration": 720,
           "title": "The Price is Right (December 3, 1984)",
           "year": 1984,
           "airDate": "1984-12-03",
           "category": "program",
-          "part": 5,
+          "part": 3,
           "parts": 5,
           "credit": "archive.org/details/tpir-5511d"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
+          "start": 0,
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SCV_07-28-84"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/tpir-5511d/tpir-5511d.mp4",
+          "start": 2160,
+          "duration": 720,
+          "title": "The Price is Right (December 3, 1984)",
+          "year": 1984,
+          "airDate": "1984-12-03",
+          "category": "program",
+          "part": 4,
+          "parts": 5,
+          "credit": "archive.org/details/tpir-5511d"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
         },
         {
           "kind": "video",
@@ -1898,6 +1859,45 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-hbo-1984"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/tpir-5511d/tpir-5511d.mp4",
+          "start": 2880,
+          "duration": 720,
+          "title": "The Price is Right (December 3, 1984)",
+          "year": 1984,
+          "airDate": "1984-12-03",
+          "category": "program",
+          "part": 5,
+          "parts": 5,
+          "credit": "archive.org/details/tpir-5511d"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
+          "start": 0,
+          "duration": 29.28,
+          "title": "K-Tel Breakdance Album & Video",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
+          "start": 0,
+          "duration": 30.2,
+          "title": "Commercials from mid-1980s VHS tape",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "card",
@@ -2455,16 +2455,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2489,16 +2489,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2536,19 +2536,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
-          "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
-          "year": 1991,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
           "duration": 91.67,
@@ -2559,6 +2546,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/capture-a-3543"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "start": 0,
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
+          "year": 1991,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2596,16 +2596,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2630,16 +2630,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2677,19 +2677,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
-          "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
-          "year": 1991,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
           "duration": 91.67,
@@ -2700,6 +2687,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/capture-a-3543"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "start": 0,
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
+          "year": 1991,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2737,16 +2737,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2771,16 +2771,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2818,19 +2818,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
-          "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
-          "year": 1991,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
           "duration": 91.67,
@@ -2841,6 +2828,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/capture-a-3543"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "start": 0,
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
+          "year": 1991,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2878,16 +2878,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2904,16 +2904,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2943,7 +2943,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1992,
-      "totalDuration": 4688.05,
+      "totalDuration": 4688.45,
       "items": [
         {
           "kind": "card",
@@ -2984,19 +2984,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
-          "start": 0,
-          "duration": 30.37,
-          "title": "'Rap Rat' video board game promo",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
           "start": 0,
           "duration": 130.03,
@@ -3007,6 +2994,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/aerobicsozstyle-1992"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
+          "start": 0,
+          "duration": 30.77,
+          "title": "Early Blue Sky Studios Commercials (1992-2000)",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/blue-sky-studios-commercials"
         },
         {
           "kind": "video",
@@ -3023,19 +3023,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
-          "start": 0,
-          "duration": 16.07,
-          "title": "Sonic Commercials",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/sonikku"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
           "start": 0,
           "duration": 165,
@@ -3046,6 +3033,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1992-uan-2"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
+          "start": 0,
+          "duration": 16.07,
+          "title": "Sonic Commercials",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/sonikku"
         },
         {
           "kind": "card",
@@ -3078,19 +3078,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
-          "start": 0,
-          "duration": 30.77,
-          "title": "Early Blue Sky Studios Commercials (1992-2000)",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/blue-sky-studios-commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
           "start": 0,
           "duration": 30.37,
@@ -3101,6 +3088,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
+          "start": 0,
+          "duration": 130.03,
+          "title": "Aerobics Oz Style - 7 episodes",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/aerobicsozstyle-1992"
         },
         {
           "kind": "video",
@@ -3125,29 +3125,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
           "start": 0,
-          "duration": 130.03,
-          "title": "Aerobics Oz Style - 7 episodes",
+          "duration": 30.77,
+          "title": "Early Blue Sky Studios Commercials (1992-2000)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/aerobicsozstyle-1992"
+          "credit": "archive.org/details/blue-sky-studios-commercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
+          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
           "start": 0,
-          "duration": 16.07,
-          "title": "Sonic Commercials",
+          "duration": 165,
+          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/sonikku"
+          "credit": "archive.org/details/1992-uan-2"
         },
         {
           "kind": "video",
@@ -3172,42 +3172,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
+          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
           "start": 0,
-          "duration": 165,
-          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
+          "duration": 16.07,
+          "title": "Sonic Commercials",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-uan-2"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
-          "start": 0,
-          "duration": 30.77,
-          "title": "Early Blue Sky Studios Commercials (1992-2000)",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/blue-sky-studios-commercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_3_1992/Sacramento_Metropolitan_Cable_Television_Commission_-_December_3_1992.mp4",
-          "start": 2097.195,
-          "duration": 699.065,
-          "title": "Sacramento Metropolitan Cable Television Commission - December 3, 1992",
-          "year": 1992,
-          "airDate": "1992-12-03",
-          "category": "program",
-          "part": 4,
-          "parts": 4,
-          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_3_1992"
+          "credit": "archive.org/details/sonikku"
         },
         {
           "kind": "video",
@@ -3224,6 +3198,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_3_1992/Sacramento_Metropolitan_Cable_Television_Commission_-_December_3_1992.mp4",
+          "start": 2097.195,
+          "duration": 699.065,
+          "title": "Sacramento Metropolitan Cable Television Commission - December 3, 1992",
+          "year": 1992,
+          "airDate": "1992-12-03",
+          "category": "program",
+          "part": 4,
+          "parts": 4,
+          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_3_1992"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
           "start": 0,
           "duration": 130.03,
@@ -3234,6 +3221,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/aerobicsozstyle-1992"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
+          "start": 0,
+          "duration": 30.77,
+          "title": "Early Blue Sky Studios Commercials (1992-2000)",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/blue-sky-studios-commercials"
         },
         {
           "kind": "card",
@@ -3250,7 +3250,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1993,
-      "totalDuration": 8412.82,
+      "totalDuration": 8417.31,
       "items": [
         {
           "kind": "card",
@@ -3304,16 +3304,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
           "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
         },
         {
           "kind": "video",
@@ -3338,16 +3338,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
           "start": 0,
-          "duration": 87.29,
-          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vts-01-1_20230709_0957"
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
         },
         {
           "kind": "video",
@@ -3385,19 +3385,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
-          "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
           "start": 0,
           "duration": 87.29,
@@ -3408,6 +3395,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
         },
         {
           "kind": "video",
@@ -3445,16 +3445,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
           "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
         },
         {
           "kind": "video",
@@ -3479,16 +3479,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
           "start": 0,
-          "duration": 87.29,
-          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vts-01-1_20230709_0957"
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
         },
         {
           "kind": "video",
@@ -3526,19 +3526,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
-          "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
           "start": 0,
           "duration": 87.29,
@@ -3549,6 +3536,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
         },
         {
           "kind": "video",
@@ -3586,16 +3586,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
           "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
         },
         {
           "kind": "video",
@@ -3620,16 +3620,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
           "start": 0,
-          "duration": 87.29,
-          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vts-01-1_20230709_0957"
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
         },
         {
           "kind": "video",
@@ -3667,19 +3667,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
-          "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
           "start": 0,
           "duration": 87.29,
@@ -3690,6 +3677,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
         },
         {
           "kind": "video",
@@ -3719,16 +3719,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
           "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
         },
         {
           "kind": "card",
@@ -3745,7 +3745,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1998,
-      "totalDuration": 7618.72,
+      "totalDuration": 7703.68,
       "items": [
         {
           "kind": "card",
@@ -3799,16 +3799,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
+          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
-          "duration": 19.88,
-          "title": "1998 For Your Love TV Show Commercial",
+          "duration": 29.42,
+          "title": "1998 The Truman Show Promo",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
+          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "video",
@@ -3833,29 +3833,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
+          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
           "start": 0,
-          "duration": 29.42,
-          "title": "1998 The Truman Show Promo",
+          "duration": 45.02,
+          "title": "Sony Minidisc",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-truman-show-promo"
+          "credit": "archive.org/details/SonyMinidisc_11-8-98"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
-          "duration": 14.91,
-          "title": "1998 Victoria's Secret Commercial",
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-victorias-secret-commercial"
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
@@ -3880,6 +3880,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
+          "start": 0,
+          "duration": 14.91,
+          "title": "1998 Victoria's Secret Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-victorias-secret-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
           "start": 0,
           "duration": 30.82,
@@ -3890,19 +3903,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
-          "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
@@ -3940,16 +3940,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
+          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
-          "duration": 19.88,
-          "title": "1998 For Your Love TV Show Commercial",
+          "duration": 29.42,
+          "title": "1998 The Truman Show Promo",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
+          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "video",
@@ -3974,29 +3974,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
+          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
           "start": 0,
-          "duration": 29.42,
-          "title": "1998 The Truman Show Promo",
+          "duration": 45.02,
+          "title": "Sony Minidisc",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-truman-show-promo"
+          "credit": "archive.org/details/SonyMinidisc_11-8-98"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
-          "duration": 14.91,
-          "title": "1998 Victoria's Secret Commercial",
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-victorias-secret-commercial"
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
@@ -4021,6 +4021,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
+          "start": 0,
+          "duration": 14.91,
+          "title": "1998 Victoria's Secret Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-victorias-secret-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
           "start": 0,
           "duration": 30.82,
@@ -4031,19 +4044,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
-          "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
@@ -4081,16 +4081,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
+          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
-          "duration": 19.88,
-          "title": "1998 For Your Love TV Show Commercial",
+          "duration": 29.42,
+          "title": "1998 The Truman Show Promo",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
+          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "video",
@@ -4115,29 +4115,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
+          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
           "start": 0,
-          "duration": 29.42,
-          "title": "1998 The Truman Show Promo",
+          "duration": 45.02,
+          "title": "Sony Minidisc",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-truman-show-promo"
+          "credit": "archive.org/details/SonyMinidisc_11-8-98"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
-          "duration": 14.91,
-          "title": "1998 Victoria's Secret Commercial",
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-victorias-secret-commercial"
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
@@ -4162,6 +4162,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
+          "start": 0,
+          "duration": 14.91,
+          "title": "1998 Victoria's Secret Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-victorias-secret-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
           "start": 0,
           "duration": 30.82,
@@ -4172,19 +4185,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
-          "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
@@ -4214,16 +4214,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
+          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
-          "duration": 19.88,
-          "title": "1998 For Your Love TV Show Commercial",
+          "duration": 29.42,
+          "title": "1998 The Truman Show Promo",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
+          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "card",

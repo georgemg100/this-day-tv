@@ -3,14 +3,14 @@
   "target": "web",
   "date": "12-02",
   "title": "This Day in History — December 2",
-  "publishedAt": "2026-12-01T09:12:42.308Z",
+  "publishedAt": "2026-12-02T09:11:13.078Z",
   "channels": [
     {
       "number": 2,
       "name": "WTDI",
       "tagline": "Your window to yesterday",
       "year": 1961,
-      "totalDuration": 3342.37,
+      "totalDuration": 3499.5,
       "items": [
         {
           "kind": "card",
@@ -51,29 +51,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Jello1961/Jello1961.mp4",
+          "src": "https://archive.org/download/1961CommercialBreakAjaxPalmolive/AjaxPalmolive1961.mp4",
           "start": 0,
-          "duration": 59.46,
-          "title": "1961 commercial for Jell-O Puddings",
+          "duration": 95.62,
+          "title": "1961 Commercial Break: Ajax & Palmolive",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Jello1961"
+          "credit": "archive.org/details/1961CommercialBreakAjaxPalmolive"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sugar-rice-krinkles-commercial/Sugar%20Rice%20Krinkles%20Commercial.mp4",
+          "src": "https://archive.org/download/1961corvair/1961corvair.mp4",
           "start": 0,
-          "duration": 59.39,
-          "title": "Sugar Rice Krinkles Commercial",
+          "duration": 121.59,
+          "title": "1961 commercial for 1961 Chevrolet Corvair",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/sugar-rice-krinkles-commercial"
+          "credit": "archive.org/details/1961corvair"
         },
         {
           "kind": "video",
@@ -98,29 +98,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Kent1961/Kent1961.mp4",
+          "src": "https://archive.org/download/sugar-rice-krinkles-commercial/Sugar%20Rice%20Krinkles%20Commercial.mp4",
           "start": 0,
-          "duration": 60.18,
-          "title": "1961 commercial for Kent cigarettes",
+          "duration": 59.39,
+          "title": "Sugar Rice Krinkles Commercial",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Kent1961"
+          "credit": "archive.org/details/sugar-rice-krinkles-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1961CommercialForInfrarub/infrarub1961.mp4",
+          "src": "https://archive.org/download/GossamerHairSpray1961TVCommercialXvid/Gossamer%20hair%20spray%201961%20TV%20commercial-1_xvid.mp4",
           "start": 0,
-          "duration": 62.8,
-          "title": "1961 commercial for Infrarub",
+          "duration": 20.44,
+          "title": "Gossamer Hair Spray 1961 TV Commercial",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1961CommercialForInfrarub"
+          "credit": "archive.org/details/GossamerHairSpray1961TVCommercialXvid"
         },
         {
           "kind": "video",
@@ -145,29 +145,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1961RoyRogersQuickShooterHat/1961%20Roy%20Rogers%20Quick%20Shooter%20Hat.mp4",
+          "src": "https://archive.org/download/Jello1961/Jello1961.mp4",
           "start": 0,
-          "duration": 50.06,
-          "title": "1961 Roy Rogers Quick Shooter Hat",
+          "duration": 59.46,
+          "title": "1961 commercial for Jell-O Puddings",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1961RoyRogersQuickShooterHat"
+          "credit": "archive.org/details/Jello1961"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AlmondJoyCommercialFrom1961/Almond_joy1961_512kb.mp4",
+          "src": "https://archive.org/download/OriginalCommercialsFrom1961twilightZoneEpisode/ChesterfieldCommercial-1961-2.mp4",
           "start": 0,
-          "duration": 65.43,
-          "title": "Almond Joy commercial from 1961",
+          "duration": 59.59,
+          "title": "Original commercials from 1961 Twilight Zone episode",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AlmondJoyCommercialFrom1961"
+          "credit": "archive.org/details/OriginalCommercialsFrom1961twilightZoneEpisode"
         },
         {
           "kind": "video",
@@ -184,29 +184,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Jello1961/Jello1961.mp4",
+          "src": "https://archive.org/download/1961CommercialBreakAjaxPalmolive/AjaxPalmolive1961.mp4",
           "start": 0,
-          "duration": 59.46,
-          "title": "1961 commercial for Jell-O Puddings",
+          "duration": 95.62,
+          "title": "1961 Commercial Break: Ajax & Palmolive",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Jello1961"
+          "credit": "archive.org/details/1961CommercialBreakAjaxPalmolive"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sugar-rice-krinkles-commercial/Sugar%20Rice%20Krinkles%20Commercial.mp4",
+          "src": "https://archive.org/download/1961corvair/1961corvair.mp4",
           "start": 0,
-          "duration": 59.39,
-          "title": "Sugar Rice Krinkles Commercial",
+          "duration": 121.59,
+          "title": "1961 commercial for 1961 Chevrolet Corvair",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/sugar-rice-krinkles-commercial"
+          "credit": "archive.org/details/1961corvair"
         },
         {
           "kind": "card",
@@ -223,7 +223,7 @@
       "name": "WKTV",
       "tagline": "Seven on your dial",
       "year": 1966,
-      "totalDuration": 1615.36,
+      "totalDuration": 1711.84,
       "items": [
         {
           "kind": "card",
@@ -264,29 +264,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1966Tv-commercialForcolgateToothpaste/ColgateToothpaste1966_512kb.mp4",
+          "src": "https://archive.org/download/JerryLeeLewisJrKVTHWichita1966/JerryLeeLewisJr-KVTH-Wichita-1966.mp4",
           "start": 0,
-          "duration": 61.33,
-          "title": "1966 TV commercial for Colgate toothpaste",
+          "duration": 135.74,
+          "title": "Parker, Randall - Garry Lewis, KTVH Wichita 1966, 16mm film",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1966Tv-commercialForcolgateToothpaste"
+          "credit": "archive.org/details/JerryLeeLewisJrKVTHWichita1966"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1966CommercialForKelloggsCornFlakesWithJimmyDurante/Cornflakes1966_512kb.mp4",
+          "src": "https://archive.org/download/vanquish1966/vanquish1966.mp4",
           "start": 0,
-          "duration": 60.93,
-          "title": "1966 commercial for Kellogg's Corn Flakes with Jimmy Durante",
+          "duration": 62.04,
+          "title": "1966 commercial for Vanquish",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1966CommercialForKelloggsCornFlakesWithJimmyDurante"
+          "credit": "archive.org/details/vanquish1966"
         },
         {
           "kind": "video",
@@ -303,19 +303,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1966CommercialForParliamentCigarettes/Parliament1966commercial.mp4",
-          "start": 0,
-          "duration": 39.97,
-          "title": "1966 commercial for Parliament cigarettes",
-          "year": 1966,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1966CommercialForParliamentCigarettes"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/QuispCerealTelevisionCommercial1966/Quisp_1966_512kb.mp4",
           "start": 0,
           "duration": 63.09,
@@ -326,6 +313,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/QuispCerealTelevisionCommercial1966"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1966CommercialForKelloggsCornFlakesWithJimmyDurante/Cornflakes1966_512kb.mp4",
+          "start": 0,
+          "duration": 60.93,
+          "title": "1966 commercial for Kellogg's Corn Flakes with Jimmy Durante",
+          "year": 1966,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1966CommercialForKelloggsCornFlakesWithJimmyDurante"
         },
         {
           "kind": "card",
@@ -358,7 +358,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1968,
-      "totalDuration": 4423.37,
+      "totalDuration": 4462.17,
       "items": [
         {
           "kind": "card",
@@ -399,29 +399,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial151968-1971/VirginiaSlims_15.mp4",
+          "src": "https://archive.org/download/1968boldDetergentCommercial/Bold1968.mp4",
           "start": 0,
-          "duration": 60.01,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 15 / 1968-1971",
+          "duration": 29.56,
+          "title": "1968 Bold detergent commercial",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial151968-1971"
+          "credit": "archive.org/details/1968boldDetergentCommercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0519681971/VirginiaSlims_05.mp4",
+          "src": "https://archive.org/download/1968CommercialFordashLaundryDetergent/Dash1968.mp4",
           "start": 0,
-          "duration": 60.22,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 05 / 1968-1971",
+          "duration": 59.69,
+          "title": "1968 commercial for Dash laundry detergent",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0519681971"
+          "credit": "archive.org/details/1968CommercialFordashLaundryDetergent"
         },
         {
           "kind": "video",
@@ -446,29 +446,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1968Speedline2In1StuntDragRaceSet/1968%20Speedline%202%20in%201%20stunt%20%26%20drag%20Race%20Set.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial161968-1971/VirginiaSlims_16.mp4",
           "start": 0,
-          "duration": 59.06,
-          "title": "Speedline 2 in 1 Stunt & Drag Race Set",
+          "duration": 60.19,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 16 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1968Speedline2In1StuntDragRaceSet"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial161968-1971"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor021968-1971/VirginiaSlims_Humor_02.mp4",
+          "src": "https://archive.org/download/BorisKarloffRonsonCometLighter1968/Boris%20Karloff%20Ronson%20Comet%20Lighter%201968.mp4",
           "start": 0,
-          "duration": 10.63,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 02 / 1968-1971",
+          "duration": 59.21,
+          "title": "Ronson Comet Lighter with Boris Karloff",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor021968-1971"
+          "credit": "archive.org/details/BorisKarloffRonsonCometLighter1968"
         },
         {
           "kind": "video",
@@ -493,29 +493,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial091968-1971/VirginiaSlims_09.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial191968-1971/VirginiaSlims_19.mp4",
           "start": 0,
-          "duration": 60.91,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 09 / 1968-1971",
+          "duration": 60.59,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 19 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial091968-1971"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial191968-1971"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Promo_The_Good_Guys_CBS_TV_1968/Promo_-_The_Good_Guys_CBS_-_TV_1968_512kb.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0419681971/VirginiaSlims_04.mp4",
           "start": 0,
-          "duration": 59.09,
-          "title": "Promo, The Good Guys CBS TV 1968",
+          "duration": 60.08,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 04 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Promo_The_Good_Guys_CBS_TV_1968"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0419681971"
         },
         {
           "kind": "video",
@@ -540,29 +540,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial151968-1971/VirginiaSlims_15.mp4",
+          "src": "https://archive.org/download/1968boldDetergentCommercial/Bold1968.mp4",
           "start": 0,
-          "duration": 60.01,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 15 / 1968-1971",
+          "duration": 29.56,
+          "title": "1968 Bold detergent commercial",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial151968-1971"
+          "credit": "archive.org/details/1968boldDetergentCommercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0519681971/VirginiaSlims_05.mp4",
+          "src": "https://archive.org/download/1968CommercialFordashLaundryDetergent/Dash1968.mp4",
           "start": 0,
-          "duration": 60.22,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 05 / 1968-1971",
+          "duration": 59.69,
+          "title": "1968 commercial for Dash laundry detergent",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0519681971"
+          "credit": "archive.org/details/1968CommercialFordashLaundryDetergent"
         },
         {
           "kind": "video",
@@ -587,29 +587,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1968Speedline2In1StuntDragRaceSet/1968%20Speedline%202%20in%201%20stunt%20%26%20drag%20Race%20Set.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial161968-1971/VirginiaSlims_16.mp4",
           "start": 0,
-          "duration": 59.06,
-          "title": "Speedline 2 in 1 Stunt & Drag Race Set",
+          "duration": 60.19,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 16 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1968Speedline2In1StuntDragRaceSet"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial161968-1971"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor021968-1971/VirginiaSlims_Humor_02.mp4",
+          "src": "https://archive.org/download/BorisKarloffRonsonCometLighter1968/Boris%20Karloff%20Ronson%20Comet%20Lighter%201968.mp4",
           "start": 0,
-          "duration": 10.63,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 02 / 1968-1971",
+          "duration": 59.21,
+          "title": "Ronson Comet Lighter with Boris Karloff",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor021968-1971"
+          "credit": "archive.org/details/BorisKarloffRonsonCometLighter1968"
         },
         {
           "kind": "video",
@@ -626,29 +626,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial091968-1971/VirginiaSlims_09.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial191968-1971/VirginiaSlims_19.mp4",
           "start": 0,
-          "duration": 60.91,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 09 / 1968-1971",
+          "duration": 60.59,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 19 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial091968-1971"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial191968-1971"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Promo_The_Good_Guys_CBS_TV_1968/Promo_-_The_Good_Guys_CBS_-_TV_1968_512kb.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0419681971/VirginiaSlims_04.mp4",
           "start": 0,
-          "duration": 59.09,
-          "title": "Promo, The Good Guys CBS TV 1968",
+          "duration": 60.08,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 04 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Promo_The_Good_Guys_CBS_TV_1968"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0419681971"
         },
         {
           "kind": "card",
@@ -665,7 +665,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1974,
-      "totalDuration": 4067.32,
+      "totalDuration": 4252.06,
       "items": [
         {
           "kind": "card",
@@ -719,16 +719,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/lustre-cream-commercial/LustreCream-Commercial.mp4",
+          "src": "https://archive.org/download/OutsidelandsMUNI1974PRFilm/Proposed%20MUNI%20Advertising%20(P.R.)%20Film%20(J.H.%20Leonard)%20John%20Robert%20Productions%20April%201974.mp4",
           "start": 0,
-          "duration": 33.2,
-          "title": "Lustre Cream - Television Commercial, 16mm",
+          "duration": 59.23,
+          "title": "Proposed MUNI Advertising ( P. R.) Film ( J. H. Leonard) John Robert Productions April 1974",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/lustre-cream-commercial"
+          "credit": "archive.org/details/OutsidelandsMUNI1974PRFilm"
         },
         {
           "kind": "video",
@@ -753,29 +753,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1974-commercial-for-sylvania-light-bulbs/1974%20commercial%20for%20Sylvania%20light%20bulbs.mp4",
+          "src": "https://archive.org/download/tom-leahy-2-wichita-commercials/TomLeahy-2WichitaCommercials.mp4",
           "start": 0,
-          "duration": 59.89,
-          "title": "1974 commercial for Sylvania light bulbs",
+          "duration": 124.42,
+          "title": "Leahy Jr., Tom - 2 Wichita TV Commercials, 1974",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1974-commercial-for-sylvania-light-bulbs"
+          "credit": "archive.org/details/tom-leahy-2-wichita-commercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/king-vitamin-commercial/KingVitamin-Commercial.mp4",
+          "src": "https://archive.org/download/pillsbury-commercial-02/Pillsbury-Commercial-02.mp4",
           "start": 0,
-          "duration": 32.47,
-          "title": "King Vitamin Cereal - Television Commercial, 16mm",
+          "duration": 32.8,
+          "title": "Pillsbury 01 - Television Commercial, 16mm",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/king-vitamin-commercial"
+          "credit": "archive.org/details/pillsbury-commercial-02"
         },
         {
           "kind": "video",
@@ -800,29 +800,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/OutsidelandsMUNI1974PRFilm/Proposed%20MUNI%20Advertising%20(P.R.)%20Film%20(J.H.%20Leonard)%20John%20Robert%20Productions%20April%201974.mp4",
+          "src": "https://archive.org/download/burger-king-have-it-your-way/Burger%20King-%20Have%20It%20Your%20Way.mp4",
           "start": 0,
-          "duration": 59.23,
-          "title": "Proposed MUNI Advertising ( P. R.) Film ( J. H. Leonard) John Robert Productions April 1974",
+          "duration": 61.46,
+          "title": "Burger King - Have It Your Way",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/OutsidelandsMUNI1974PRFilm"
+          "credit": "archive.org/details/burger-king-have-it-your-way"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pillsbury-commercial/Pillsbury-Commercial.mp4",
+          "src": "https://archive.org/download/lustre-cream-commercial/LustreCream-Commercial.mp4",
           "start": 0,
-          "duration": 32.47,
-          "title": "Pillsbury 02 - Television Commercial, 16mm",
+          "duration": 33.2,
+          "title": "Lustre Cream - Television Commercial, 16mm",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pillsbury-commercial"
+          "credit": "archive.org/details/lustre-cream-commercial"
         },
         {
           "kind": "video",
@@ -860,16 +860,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/lustre-cream-commercial/LustreCream-Commercial.mp4",
+          "src": "https://archive.org/download/OutsidelandsMUNI1974PRFilm/Proposed%20MUNI%20Advertising%20(P.R.)%20Film%20(J.H.%20Leonard)%20John%20Robert%20Productions%20April%201974.mp4",
           "start": 0,
-          "duration": 33.2,
-          "title": "Lustre Cream - Television Commercial, 16mm",
+          "duration": 59.23,
+          "title": "Proposed MUNI Advertising ( P. R.) Film ( J. H. Leonard) John Robert Productions April 1974",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/lustre-cream-commercial"
+          "credit": "archive.org/details/OutsidelandsMUNI1974PRFilm"
         },
         {
           "kind": "video",
@@ -886,29 +886,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1974-commercial-for-sylvania-light-bulbs/1974%20commercial%20for%20Sylvania%20light%20bulbs.mp4",
+          "src": "https://archive.org/download/tom-leahy-2-wichita-commercials/TomLeahy-2WichitaCommercials.mp4",
           "start": 0,
-          "duration": 59.89,
-          "title": "1974 commercial for Sylvania light bulbs",
+          "duration": 124.42,
+          "title": "Leahy Jr., Tom - 2 Wichita TV Commercials, 1974",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1974-commercial-for-sylvania-light-bulbs"
+          "credit": "archive.org/details/tom-leahy-2-wichita-commercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/king-vitamin-commercial/KingVitamin-Commercial.mp4",
+          "src": "https://archive.org/download/pillsbury-commercial-02/Pillsbury-Commercial-02.mp4",
           "start": 0,
-          "duration": 32.47,
-          "title": "King Vitamin Cereal - Television Commercial, 16mm",
+          "duration": 32.8,
+          "title": "Pillsbury 01 - Television Commercial, 16mm",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/king-vitamin-commercial"
+          "credit": "archive.org/details/pillsbury-commercial-02"
         },
         {
           "kind": "card",
@@ -941,7 +941,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1976,
-      "totalDuration": 1674.68,
+      "totalDuration": 1717.92,
       "items": [
         {
           "kind": "card",
@@ -982,29 +982,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1976CampbellsChickenNoodleOsSoup/1976%20Campbell's%20Chicken%20Noodle%20O's%20Soup.mp4",
+          "src": "https://archive.org/download/1976SoftDriAntiperspirant/1976%20Soft%20%26%20Dri%20Antiperspirant.mp4",
           "start": 0,
-          "duration": 29.66,
-          "title": "Campbell's Chicken Noodle O's Soup",
+          "duration": 30.26,
+          "title": "Soft & Dri Antiperspirant",
           "year": 1976,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1976CampbellsChickenNoodleOsSoup"
+          "credit": "archive.org/details/1976SoftDriAntiperspirant"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977LWTCommercialBreak2/1976%20LWT%20Commercial%20Break%20(2).mp4",
+          "src": "https://archive.org/download/CareFreeSugarlessGumWithDenaDietrich/Care%20Free%20Sugarless%20Gum%20with%20Dena%20Dietrich.mp4",
           "start": 0,
-          "duration": 116.84,
-          "title": "1976 LWT Commercial Break (2)",
+          "duration": 30.14,
+          "title": "Care Free Sugarless Gum With Dena Dietrich",
           "year": 1976,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977LWTCommercialBreak2"
+          "credit": "archive.org/details/CareFreeSugarlessGumWithDenaDietrich"
         },
         {
           "kind": "video",
@@ -1021,29 +1021,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1976Fotomat/1976%20Fotomat.mp4",
+          "src": "https://archive.org/download/1977LWTCommercialBreak5/1976%20LWT%20Commercial%20Break%20(5).mp4",
           "start": 0,
-          "duration": 30.22,
-          "title": "Fotomat's Picture Pickup Promise",
+          "duration": 158.16,
+          "title": "1976 LWT Commercial Break (5)",
           "year": 1976,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1976Fotomat"
+          "credit": "archive.org/details/1977LWTCommercialBreak5"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1976-commercial-for-whiskas-neptune-cat-food/1976%20commercial%20for%20Whiskas%20Neptune%20cat%20food.mp4",
+          "src": "https://archive.org/download/1977CommercialForMinstrelsChocolates/1976%20commercial%20for%20Minstrels%20chocolates.mp4",
           "start": 0,
-          "duration": 29.44,
-          "title": "1976 commercial for Whiskas Neptune cat food",
+          "duration": 30.84,
+          "title": "1976 commercial for Minstrels Chocolates",
           "year": 1976,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1976-commercial-for-whiskas-neptune-cat-food"
+          "credit": "archive.org/details/1977CommercialForMinstrelsChocolates"
         },
         {
           "kind": "card",
@@ -1076,7 +1076,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1977,
-      "totalDuration": 4244.258,
+      "totalDuration": 4338.718,
       "items": [
         {
           "kind": "card",
@@ -1117,29 +1117,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
+          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
           "start": 0,
-          "duration": 21.49,
-          "title": "The Easter Bunny's Comin' To Town promo",
+          "duration": 54,
+          "title": "Eight Is Enough promos",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
+          "credit": "archive.org/details/1977EightIsEnoughPromos"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/copshop-1977/08%20-%20Cop%20Shop%20ads%20(4th%20break).mp4",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
           "start": 0,
-          "duration": 90.28,
-          "title": "Cop Shop (incomplete episode - 1977)",
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/copshop-1977"
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "video",
@@ -1164,29 +1164,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
+          "src": "https://archive.org/download/copshop-1977/08%20-%20Cop%20Shop%20ads%20(4th%20break).mp4",
           "start": 0,
-          "duration": 31.27,
-          "title": "US Savings Bonds: The Ant & The Grasshopper",
+          "duration": 90.28,
+          "title": "Cop Shop (incomplete episode - 1977)",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
+          "credit": "archive.org/details/copshop-1977"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977CommercialForArrival/1977%20commercial%20for%20Arrival.mp4",
+          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
           "start": 0,
-          "duration": 14.23,
-          "title": "1977 commercial for 'Arrival' by ABBA",
+          "duration": 31.15,
+          "title": "Purina Puppy Chow with Sterling Holloway",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977CommercialForArrival"
+          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
         },
         {
           "kind": "video",
@@ -1211,29 +1211,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DigibarnXeroxMonksTvCommercial1977/XEROXMonks_KoreyKay_512kb.mp4",
+          "src": "https://archive.org/download/1977ChevroletConcours/1977%20Chevrolet%20Concours.mp4",
           "start": 0,
-          "duration": 60.33,
-          "title": "Digibarn: Xerox Monks TV Commercial",
+          "duration": 30.48,
+          "title": "1977 Chevrolet Concours",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DigibarnXeroxMonksTvCommercial1977"
+          "credit": "archive.org/details/1977ChevroletConcours"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977ChevroletWithJerryOrbach/1977%20Chevrolet%20with%20Jerry%20Orbach.mp4",
+          "src": "https://archive.org/download/1977GentlemenPreferHanesPantyhose/1977%20Gentlemen%20Prefer%20Hanes%20Pantyhose.mp4",
           "start": 0,
-          "duration": 30.7,
-          "title": "1977 Chevrolet with Jerry Orbach",
+          "duration": 29.62,
+          "title": "Hanes Pantyhose",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977ChevroletWithJerryOrbach"
+          "credit": "archive.org/details/1977GentlemenPreferHanesPantyhose"
         },
         {
           "kind": "video",
@@ -1258,29 +1258,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
+          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
           "start": 0,
-          "duration": 21.49,
-          "title": "The Easter Bunny's Comin' To Town promo",
+          "duration": 54,
+          "title": "Eight Is Enough promos",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
+          "credit": "archive.org/details/1977EightIsEnoughPromos"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/copshop-1977/08%20-%20Cop%20Shop%20ads%20(4th%20break).mp4",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
           "start": 0,
-          "duration": 90.28,
-          "title": "Cop Shop (incomplete episode - 1977)",
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/copshop-1977"
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "video",
@@ -1305,29 +1305,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
+          "src": "https://archive.org/download/copshop-1977/08%20-%20Cop%20Shop%20ads%20(4th%20break).mp4",
           "start": 0,
-          "duration": 31.27,
-          "title": "US Savings Bonds: The Ant & The Grasshopper",
+          "duration": 90.28,
+          "title": "Cop Shop (incomplete episode - 1977)",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
+          "credit": "archive.org/details/copshop-1977"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977CommercialForArrival/1977%20commercial%20for%20Arrival.mp4",
+          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
           "start": 0,
-          "duration": 14.23,
-          "title": "1977 commercial for 'Arrival' by ABBA",
+          "duration": 31.15,
+          "title": "Purina Puppy Chow with Sterling Holloway",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977CommercialForArrival"
+          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
         },
         {
           "kind": "video",
@@ -1344,29 +1344,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DigibarnXeroxMonksTvCommercial1977/XEROXMonks_KoreyKay_512kb.mp4",
+          "src": "https://archive.org/download/1977ChevroletConcours/1977%20Chevrolet%20Concours.mp4",
           "start": 0,
-          "duration": 60.33,
-          "title": "Digibarn: Xerox Monks TV Commercial",
+          "duration": 30.48,
+          "title": "1977 Chevrolet Concours",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DigibarnXeroxMonksTvCommercial1977"
+          "credit": "archive.org/details/1977ChevroletConcours"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977ChevroletWithJerryOrbach/1977%20Chevrolet%20with%20Jerry%20Orbach.mp4",
+          "src": "https://archive.org/download/1977GentlemenPreferHanesPantyhose/1977%20Gentlemen%20Prefer%20Hanes%20Pantyhose.mp4",
           "start": 0,
-          "duration": 30.7,
-          "title": "1977 Chevrolet with Jerry Orbach",
+          "duration": 29.62,
+          "title": "Hanes Pantyhose",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977ChevroletWithJerryOrbach"
+          "credit": "archive.org/details/1977GentlemenPreferHanesPantyhose"
         },
         {
           "kind": "card",
@@ -1383,7 +1383,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1985,
-      "totalDuration": 5406.281,
+      "totalDuration": 5407.601,
       "items": [
         {
           "kind": "card",
@@ -1416,6 +1416,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1985-rocky-iv-movie-commercial/1985%20Rocky%20IV%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 31.03,
+          "title": "1985 Rocky IV Movie Commercial",
+          "year": 1985,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1985-rocky-iv-movie-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/GremlinsFandango_3-11-85/GremlinsFandango_3-11-85.mp4",
           "start": 0,
           "duration": 29.71,
@@ -1426,19 +1439,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/GremlinsFandango_3-11-85"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1985-back-to-the-future-movie-commercial/1985%20Back%20to%20the%20Future%20Movie%20Commercial.mp4",
-          "start": 0,
-          "duration": 31.4,
-          "title": "1985 Back To The Future Movie Commercial",
-          "year": 1985,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1985-back-to-the-future-movie-commercial"
         },
         {
           "kind": "video",
@@ -1476,16 +1476,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1985-rocky-iv-movie-commercial/1985%20Rocky%20IV%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1985-back-to-the-future-movie-commercial/1985%20Back%20to%20the%20Future%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 31.03,
-          "title": "1985 Rocky IV Movie Commercial",
+          "duration": 31.4,
+          "title": "1985 Back To The Future Movie Commercial",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1985-rocky-iv-movie-commercial"
+          "credit": "archive.org/details/1985-back-to-the-future-movie-commercial"
         },
         {
           "kind": "video",
@@ -1523,16 +1523,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/GremlinsFandango_3-11-85/GremlinsFandango_3-11-85.mp4",
+          "src": "https://archive.org/download/1985-rocky-iv-movie-commercial/1985%20Rocky%20IV%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 29.71,
-          "title": "Warner Home Video - Gremlins/Fandango",
+          "duration": 31.03,
+          "title": "1985 Rocky IV Movie Commercial",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/GremlinsFandango_3-11-85"
+          "credit": "archive.org/details/1985-rocky-iv-movie-commercial"
         },
         {
           "kind": "video",
@@ -1557,16 +1557,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1985-back-to-the-future-movie-commercial/1985%20Back%20to%20the%20Future%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/GremlinsFandango_3-11-85/GremlinsFandango_3-11-85.mp4",
           "start": 0,
-          "duration": 31.4,
-          "title": "1985 Back To The Future Movie Commercial",
+          "duration": 29.71,
+          "title": "Warner Home Video - Gremlins/Fandango",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1985-back-to-the-future-movie-commercial"
+          "credit": "archive.org/details/GremlinsFandango_3-11-85"
         },
         {
           "kind": "video",
@@ -1604,16 +1604,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1985-rocky-iv-movie-commercial/1985%20Rocky%20IV%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1985-back-to-the-future-movie-commercial/1985%20Back%20to%20the%20Future%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 31.03,
-          "title": "1985 Rocky IV Movie Commercial",
+          "duration": 31.4,
+          "title": "1985 Back To The Future Movie Commercial",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1985-rocky-iv-movie-commercial"
+          "credit": "archive.org/details/1985-back-to-the-future-movie-commercial"
         },
         {
           "kind": "video",
@@ -1651,6 +1651,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1985-rocky-iv-movie-commercial/1985%20Rocky%20IV%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 31.03,
+          "title": "1985 Rocky IV Movie Commercial",
+          "year": 1985,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1985-rocky-iv-movie-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/GremlinsFandango_3-11-85/GremlinsFandango_3-11-85.mp4",
           "start": 0,
           "duration": 29.71,
@@ -1661,19 +1674,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/GremlinsFandango_3-11-85"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1985-back-to-the-future-movie-commercial/1985%20Back%20to%20the%20Future%20Movie%20Commercial.mp4",
-          "start": 0,
-          "duration": 31.4,
-          "title": "1985 Back To The Future Movie Commercial",
-          "year": 1985,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1985-back-to-the-future-movie-commercial"
         },
         {
           "kind": "video",
@@ -1711,16 +1711,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1985-rocky-iv-movie-commercial/1985%20Rocky%20IV%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1985-back-to-the-future-movie-commercial/1985%20Back%20to%20the%20Future%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 31.03,
-          "title": "1985 Rocky IV Movie Commercial",
+          "duration": 31.4,
+          "title": "1985 Back To The Future Movie Commercial",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1985-rocky-iv-movie-commercial"
+          "credit": "archive.org/details/1985-back-to-the-future-movie-commercial"
         },
         {
           "kind": "video",
@@ -1750,16 +1750,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/GremlinsFandango_3-11-85/GremlinsFandango_3-11-85.mp4",
+          "src": "https://archive.org/download/1985-rocky-iv-movie-commercial/1985%20Rocky%20IV%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 29.71,
-          "title": "Warner Home Video - Gremlins/Fandango",
+          "duration": 31.03,
+          "title": "1985 Rocky IV Movie Commercial",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/GremlinsFandango_3-11-85"
+          "credit": "archive.org/details/1985-rocky-iv-movie-commercial"
         },
         {
           "kind": "card",
@@ -1776,7 +1776,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1986,
-      "totalDuration": 3904.219,
+      "totalDuration": 3817.439,
       "items": [
         {
           "kind": "card",
@@ -1817,6 +1817,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/get-in-shape-girl-1986-television-commercial-480p/Get%20In%20Shape%20Girl%201986%20Television%20Commercial480p.mp4",
+          "start": 0,
+          "duration": 29.95,
+          "title": "Get in Shape Girl Commercial",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/get-in-shape-girl-1986-television-commercial-480p"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
           "start": 0,
           "duration": 116.73,
@@ -1827,19 +1840,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/80s-commercials-1986480p_20230322"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
-          "start": 0,
-          "duration": 29.95,
-          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
         },
         {
           "kind": "video",
@@ -1864,6 +1864,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
+          "start": 0,
+          "duration": 29.95,
+          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
           "start": 0,
           "duration": 29.85,
@@ -1874,19 +1887,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1986-commercial-for-tony-packard-holden"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
-          "start": 0,
-          "duration": 15.07,
-          "title": "Transformers: Scramble City Commercials",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/transformers-scramble-city-commercials"
         },
         {
           "kind": "video",
@@ -1903,6 +1903,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
+          "start": 0,
+          "duration": 15.07,
+          "title": "Transformers: Scramble City Commercials",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/transformers-scramble-city-commercials"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/VictorVCRHQ_1986/VictorVCRHQ_1986.mp4",
           "start": 0,
           "duration": 30.17,
@@ -1913,19 +1926,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/VictorVCRHQ_1986"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
-          "start": 0,
-          "duration": 116.73,
-          "title": "1986 Unknown Channel Commercial Collection",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
         },
         {
           "kind": "card",
@@ -1958,6 +1958,53 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/get-in-shape-girl-1986-television-commercial-480p/Get%20In%20Shape%20Girl%201986%20Television%20Commercial480p.mp4",
+          "start": 0,
+          "duration": 29.95,
+          "title": "Get in Shape Girl Commercial",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/get-in-shape-girl-1986-television-commercial-480p"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
+          "start": 0,
+          "duration": 116.73,
+          "title": "1986 Unknown Channel Commercial Collection",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/FWCityCouncil-1986-12-02/86-45c_a.mp4",
+          "start": 525.72,
+          "duration": 525.72,
+          "title": "Fort Wayne City Council",
+          "year": 1986,
+          "airDate": "1986-12-02",
+          "category": "program",
+          "part": 2,
+          "parts": 3,
+          "credit": "archive.org/details/FWCityCouncil-1986-12-02"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
           "start": 0,
           "duration": 29.95,
@@ -1985,23 +2032,15 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/FWCityCouncil-1986-12-02/86-45c_a.mp4",
-          "start": 525.72,
+          "start": 1051.44,
           "duration": 525.72,
           "title": "Fort Wayne City Council",
           "year": 1986,
           "airDate": "1986-12-02",
           "category": "program",
-          "part": 2,
+          "part": 3,
           "parts": 3,
           "credit": "archive.org/details/FWCityCouncil-1986-12-02"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
         },
         {
           "kind": "video",
@@ -2030,45 +2069,6 @@
           "credit": "archive.org/details/VictorVCRHQ_1986"
         },
         {
-          "kind": "video",
-          "src": "https://archive.org/download/FWCityCouncil-1986-12-02/86-45c_a.mp4",
-          "start": 1051.44,
-          "duration": 525.72,
-          "title": "Fort Wayne City Council",
-          "year": 1986,
-          "airDate": "1986-12-02",
-          "category": "program",
-          "part": 3,
-          "parts": 3,
-          "credit": "archive.org/details/FWCityCouncil-1986-12-02"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
-          "start": 0,
-          "duration": 116.73,
-          "title": "1986 Unknown Channel Commercial Collection",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
-          "start": 0,
-          "duration": 29.95,
-          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
-        },
-        {
           "kind": "card",
           "style": "sign-off",
           "duration": 8,
@@ -2083,7 +2083,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1988,
-      "totalDuration": 5433.47,
+      "totalDuration": 5060.21,
       "items": [
         {
           "kind": "card",
@@ -2176,16 +2176,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CadburysCrunchieAdvert1988/Cadburys%20Crunchie%20Advert.mp4",
+          "src": "https://archive.org/download/the-land-before-time-promo/stream%20(1).mp4",
           "start": 0,
-          "duration": 30.88,
-          "title": "Cadbury's Crunchie \"Friday Feeling\" Advert",
+          "duration": 52.48,
+          "title": "See and Learn: The Complete Series (2009) - The Land Before Time Promo",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CadburysCrunchieAdvert1988"
+          "credit": "archive.org/details/the-land-before-time-promo"
         },
         {
           "kind": "card",
@@ -2210,29 +2210,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/the-land-before-time-promo/stream%20(1).mp4",
+          "src": "https://archive.org/download/CadburysCrunchieAdvert1988/Cadburys%20Crunchie%20Advert.mp4",
           "start": 0,
-          "duration": 52.48,
-          "title": "See and Learn: The Complete Series (2009) - The Land Before Time Promo",
+          "duration": 30.88,
+          "title": "Cadbury's Crunchie \"Friday Feeling\" Advert",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/the-land-before-time-promo"
+          "credit": "archive.org/details/CadburysCrunchieAdvert1988"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801/1988_01_VS_Japan_512kb.mp4",
           "start": 0,
-          "duration": 153.98,
-          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
+          "duration": 29.56,
+          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1988 / 01",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CUSA19880827"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801"
         },
         {
           "kind": "card",
@@ -2317,16 +2317,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CadburysCrunchieAdvert1988/Cadburys%20Crunchie%20Advert.mp4",
+          "src": "https://archive.org/download/the-land-before-time-promo/stream%20(1).mp4",
           "start": 0,
-          "duration": 30.88,
-          "title": "Cadbury's Crunchie \"Friday Feeling\" Advert",
+          "duration": 52.48,
+          "title": "See and Learn: The Complete Series (2009) - The Land Before Time Promo",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CadburysCrunchieAdvert1988"
+          "credit": "archive.org/details/the-land-before-time-promo"
         },
         {
           "kind": "video",
@@ -2351,29 +2351,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/the-land-before-time-promo/stream%20(1).mp4",
+          "src": "https://archive.org/download/CadburysCrunchieAdvert1988/Cadburys%20Crunchie%20Advert.mp4",
           "start": 0,
-          "duration": 52.48,
-          "title": "See and Learn: The Complete Series (2009) - The Land Before Time Promo",
+          "duration": 30.88,
+          "title": "Cadbury's Crunchie \"Friday Feeling\" Advert",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/the-land-before-time-promo"
+          "credit": "archive.org/details/CadburysCrunchieAdvert1988"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801/1988_01_VS_Japan_512kb.mp4",
           "start": 0,
-          "duration": 153.98,
-          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
+          "duration": 29.56,
+          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1988 / 01",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CUSA19880827"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801"
         },
         {
           "kind": "video",
@@ -2458,16 +2458,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CadburysCrunchieAdvert1988/Cadburys%20Crunchie%20Advert.mp4",
+          "src": "https://archive.org/download/the-land-before-time-promo/stream%20(1).mp4",
           "start": 0,
-          "duration": 30.88,
-          "title": "Cadbury's Crunchie \"Friday Feeling\" Advert",
+          "duration": 52.48,
+          "title": "See and Learn: The Complete Series (2009) - The Land Before Time Promo",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CadburysCrunchieAdvert1988"
+          "credit": "archive.org/details/the-land-before-time-promo"
         },
         {
           "kind": "video",
@@ -2484,29 +2484,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/the-land-before-time-promo/stream%20(1).mp4",
+          "src": "https://archive.org/download/CadburysCrunchieAdvert1988/Cadburys%20Crunchie%20Advert.mp4",
           "start": 0,
-          "duration": 52.48,
-          "title": "See and Learn: The Complete Series (2009) - The Land Before Time Promo",
+          "duration": 30.88,
+          "title": "Cadbury's Crunchie \"Friday Feeling\" Advert",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/the-land-before-time-promo"
+          "credit": "archive.org/details/CadburysCrunchieAdvert1988"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801/1988_01_VS_Japan_512kb.mp4",
           "start": 0,
-          "duration": 153.98,
-          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
+          "duration": 29.56,
+          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1988 / 01",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CUSA19880827"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198801"
         },
         {
           "kind": "card",
@@ -2523,7 +2523,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1990,
-      "totalDuration": 3358.501,
+      "totalDuration": 3389.041,
       "items": [
         {
           "kind": "card",
@@ -2611,19 +2611,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Milka90/Milka90.mp4",
-          "start": 0,
-          "duration": 14.78,
-          "title": "Milka",
-          "year": 1990,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Milka90"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1990-coca-cola-magi-cans-commercial/1990%20Coca%20Cola%20MagiCans%20Commercial.mp4",
           "start": 0,
           "duration": 40.35,
@@ -2634,6 +2621,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1990-coca-cola-magi-cans-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1990-george-carlin-doin-it-again-intro/1990%20George%20Carlin%20-%20Doin'%20it%20Again!%20Intro.mp4",
+          "start": 0,
+          "duration": 30.05,
+          "title": "1990 George Carlin - Doin' It Again! Intro",
+          "year": 1990,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1990-george-carlin-doin-it-again-intro"
         },
         {
           "kind": "video",
@@ -2752,19 +2752,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Milka90/Milka90.mp4",
-          "start": 0,
-          "duration": 14.78,
-          "title": "Milka",
-          "year": 1990,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Milka90"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1990-coca-cola-magi-cans-commercial/1990%20Coca%20Cola%20MagiCans%20Commercial.mp4",
           "start": 0,
           "duration": 40.35,
@@ -2775,6 +2762,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1990-coca-cola-magi-cans-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1990-george-carlin-doin-it-again-intro/1990%20George%20Carlin%20-%20Doin'%20it%20Again!%20Intro.mp4",
+          "start": 0,
+          "duration": 30.05,
+          "title": "1990 George Carlin - Doin' It Again! Intro",
+          "year": 1990,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1990-george-carlin-doin-it-again-intro"
         },
         {
           "kind": "video",
@@ -2830,7 +2830,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1993,
-      "totalDuration": 5954.193,
+      "totalDuration": 8372.84,
       "items": [
         {
           "kind": "card",
@@ -2897,16 +2897,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993.mp4",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
           "start": 0,
-          "duration": 674.259,
-          "title": "Sacramento Metropolitan Cable Television Commission - December 2, 1993",
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
           "year": 1993,
           "airDate": "1993-12-02",
           "category": "program",
           "part": 1,
-          "parts": 7,
-          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993"
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
         },
         {
           "kind": "card",
@@ -2944,16 +2944,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993.mp4",
-          "start": 674.259,
-          "duration": 674.259,
-          "title": "Sacramento Metropolitan Cable Television Commission - December 2, 1993",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 672.672,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
           "year": 1993,
           "airDate": "1993-12-02",
           "category": "program",
           "part": 2,
-          "parts": 7,
-          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993"
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
         },
         {
           "kind": "card",
@@ -2991,16 +2991,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993.mp4",
-          "start": 1348.517,
-          "duration": 674.259,
-          "title": "Sacramento Metropolitan Cable Television Commission - December 2, 1993",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 1345.344,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
           "year": 1993,
           "airDate": "1993-12-02",
           "category": "program",
           "part": 3,
-          "parts": 7,
-          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993"
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
         },
         {
           "kind": "card",
@@ -3038,16 +3038,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993.mp4",
-          "start": 2022.776,
-          "duration": 674.259,
-          "title": "Sacramento Metropolitan Cable Television Commission - December 2, 1993",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 2018.016,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
           "year": 1993,
           "airDate": "1993-12-02",
           "category": "program",
           "part": 4,
-          "parts": 7,
-          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993"
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
         },
         {
           "kind": "card",
@@ -3085,16 +3085,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993.mp4",
-          "start": 2697.034,
-          "duration": 674.259,
-          "title": "Sacramento Metropolitan Cable Television Commission - December 2, 1993",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 2690.688,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
           "year": 1993,
           "airDate": "1993-12-02",
           "category": "program",
           "part": 5,
-          "parts": 7,
-          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993"
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
         },
         {
           "kind": "card",
@@ -3132,16 +3132,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993.mp4",
-          "start": 3371.293,
-          "duration": 674.259,
-          "title": "Sacramento Metropolitan Cable Television Commission - December 2, 1993",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 3363.36,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
           "year": 1993,
           "airDate": "1993-12-02",
           "category": "program",
           "part": 6,
-          "parts": 7,
-          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993"
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
         },
         {
           "kind": "card",
@@ -3179,16 +3179,157 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993.mp4",
-          "start": 4045.551,
-          "duration": 674.259,
-          "title": "Sacramento Metropolitan Cable Television Commission - December 2, 1993",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 4036.032,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
           "year": 1993,
           "airDate": "1993-12-02",
           "category": "program",
           "part": 7,
-          "parts": 7,
-          "credit": "archive.org/details/Sacramento_Metropolitan_Cable_Television_Commission_-_December_2_1993"
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 4708.704,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
+          "year": 1993,
+          "airDate": "1993-12-02",
+          "category": "program",
+          "part": 8,
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 5381.376,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
+          "year": 1993,
+          "airDate": "1993-12-02",
+          "category": "program",
+          "part": 9,
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/gdrms-gdrhs-the-music-man-1993-12-02/GDRMS%20%26%20GDRHS%20The%20Music%20Man%20-%201993%20-%2012-02.mp4",
+          "start": 6054.048,
+          "duration": 672.672,
+          "title": "GDRMS & GDRHS present 'The Music Man' (Full) - 1993 - 12/02",
+          "year": 1993,
+          "airDate": "1993-12-02",
+          "category": "program",
+          "part": 10,
+          "parts": 10,
+          "credit": "archive.org/details/gdrms-gdrhs-the-music-man-1993-12-02"
         },
         {
           "kind": "video",
