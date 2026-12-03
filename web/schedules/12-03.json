@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-03",
   "title": "This Day in History — December 3",
-  "publishedAt": "2026-12-02T09:12:01.680Z",
+  "publishedAt": "2026-12-03T09:11:21.834Z",
   "channels": [
     {
       "number": 2,
@@ -1073,7 +1073,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1982,
-      "totalDuration": 4396.518,
+      "totalDuration": 4507.738,
       "items": [
         {
           "kind": "card",
@@ -1127,16 +1127,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 30,
+          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/cleanjapan82"
         },
         {
           "kind": "video",
@@ -1161,6 +1161,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "start": 0,
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/circus-world-championships-1980s"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
           "start": 0,
           "duration": 30.32,
@@ -1171,19 +1184,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Denclen1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
-          "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "video",
@@ -1208,29 +1208,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
+          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
+          "duration": 42.68,
+          "title": "1982 commercial: Milk",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/cleanjapan82"
+          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 39.8,
-          "title": "1982 advert for Pine Fresh Flash",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Flash1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -1268,16 +1268,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 30,
+          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/cleanjapan82"
         },
         {
           "kind": "video",
@@ -1302,6 +1302,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "start": 0,
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/circus-world-championships-1980s"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
           "start": 0,
           "duration": 30.32,
@@ -1312,19 +1325,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Denclen1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
-          "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "video",
@@ -1341,29 +1341,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
+          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
+          "duration": 42.68,
+          "title": "1982 commercial: Milk",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/cleanjapan82"
+          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 39.8,
-          "title": "1982 advert for Pine Fresh Flash",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Flash1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "card",
@@ -2455,16 +2455,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2489,16 +2489,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2536,19 +2536,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
-          "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
-          "year": 1991,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
           "duration": 102.1,
@@ -2559,6 +2546,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/capture-a-3467"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "start": 0,
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
+          "year": 1991,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2596,16 +2596,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2630,16 +2630,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2677,19 +2677,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
-          "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
-          "year": 1991,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
           "duration": 102.1,
@@ -2700,6 +2687,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/capture-a-3467"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "start": 0,
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
+          "year": 1991,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2737,16 +2737,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2771,16 +2771,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2818,19 +2818,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
-          "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
-          "year": 1991,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
           "duration": 102.1,
@@ -2841,6 +2828,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/capture-a-3467"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "start": 0,
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
+          "year": 1991,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2878,16 +2878,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
+          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
           "start": 0,
-          "duration": 91.67,
-          "title": "Nickelodeon commercials, 10/30/1991",
+          "duration": 102.1,
+          "title": "Nickelodeon commercials, 12/22/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3543"
+          "credit": "archive.org/details/capture-a-3467"
         },
         {
           "kind": "video",
@@ -2904,16 +2904,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/capture-a-3543/CaptureA_3543.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 91.67,
+          "title": "Nickelodeon commercials, 10/30/1991",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/capture-a-3543"
         },
         {
           "kind": "video",
@@ -2943,7 +2943,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1992,
-      "totalDuration": 4688.45,
+      "totalDuration": 4688.05,
       "items": [
         {
           "kind": "card",
@@ -2997,16 +2997,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
+          "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
           "start": 0,
-          "duration": 30.77,
-          "title": "Early Blue Sky Studios Commercials (1992-2000)",
+          "duration": 30.37,
+          "title": "'Rap Rat' video board game promo",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/blue-sky-studios-commercials"
+          "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
         },
         {
           "kind": "video",
@@ -3078,16 +3078,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
+          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
           "start": 0,
-          "duration": 30.37,
-          "title": "'Rap Rat' video board game promo",
+          "duration": 30.77,
+          "title": "Early Blue Sky Studios Commercials (1992-2000)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
+          "credit": "archive.org/details/blue-sky-studios-commercials"
         },
         {
           "kind": "video",
@@ -3125,16 +3125,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
+          "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
           "start": 0,
-          "duration": 30.77,
-          "title": "Early Blue Sky Studios Commercials (1992-2000)",
+          "duration": 30.37,
+          "title": "'Rap Rat' video board game promo",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/blue-sky-studios-commercials"
+          "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
         },
         {
           "kind": "video",
@@ -3185,16 +3185,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
+          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
           "start": 0,
-          "duration": 30.37,
-          "title": "'Rap Rat' video board game promo",
+          "duration": 30.77,
+          "title": "Early Blue Sky Studios Commercials (1992-2000)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
+          "credit": "archive.org/details/blue-sky-studios-commercials"
         },
         {
           "kind": "video",
@@ -3224,16 +3224,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/blue-sky-studios-commercials/Starburst%20Cheerleaders%20Commercial%20(1999).mp4",
+          "src": "https://archive.org/download/RapRatvideoboardgamepromo1992/'Rap%20Rat'%20video%20board%20game%20promo%20(1992).mp4",
           "start": 0,
-          "duration": 30.77,
-          "title": "Early Blue Sky Studios Commercials (1992-2000)",
+          "duration": 30.37,
+          "title": "'Rap Rat' video board game promo",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/blue-sky-studios-commercials"
+          "credit": "archive.org/details/RapRatvideoboardgamepromo1992"
         },
         {
           "kind": "card",
@@ -3745,7 +3745,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1998,
-      "totalDuration": 7703.68,
+      "totalDuration": 7686.46,
       "items": [
         {
           "kind": "card",
@@ -3786,6 +3786,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
+          "start": 0,
+          "duration": 45.02,
+          "title": "Sony Minidisc",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SonyMinidisc_11-8-98"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-sears-bikini-women-commercial/1998%20Sears%20Bikini%20Women%20Commercial.mp4",
           "start": 0,
           "duration": 30.45,
@@ -3796,19 +3809,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-sears-bikini-women-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
-          "start": 0,
-          "duration": 29.42,
-          "title": "1998 The Truman Show Promo",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "video",
@@ -3833,29 +3833,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
+          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
-          "duration": 45.02,
-          "title": "Sony Minidisc",
+          "duration": 29.42,
+          "title": "1998 The Truman Show Promo",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SonyMinidisc_11-8-98"
+          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
           "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "duration": 19.88,
+          "title": "1998 For Your Love TV Show Commercial",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
         },
         {
           "kind": "video",
@@ -3880,6 +3880,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "start": 0,
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
           "start": 0,
           "duration": 14.91,
@@ -3890,19 +3903,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-victorias-secret-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.82,
-          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
         },
         {
           "kind": "video",
@@ -3927,6 +3927,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
+          "start": 0,
+          "duration": 45.02,
+          "title": "Sony Minidisc",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SonyMinidisc_11-8-98"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-sears-bikini-women-commercial/1998%20Sears%20Bikini%20Women%20Commercial.mp4",
           "start": 0,
           "duration": 30.45,
@@ -3937,19 +3950,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-sears-bikini-women-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
-          "start": 0,
-          "duration": 29.42,
-          "title": "1998 The Truman Show Promo",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "video",
@@ -3974,29 +3974,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
+          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
-          "duration": 45.02,
-          "title": "Sony Minidisc",
+          "duration": 29.42,
+          "title": "1998 The Truman Show Promo",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SonyMinidisc_11-8-98"
+          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
           "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "duration": 19.88,
+          "title": "1998 For Your Love TV Show Commercial",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
         },
         {
           "kind": "video",
@@ -4021,6 +4021,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "start": 0,
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
           "start": 0,
           "duration": 14.91,
@@ -4034,19 +4047,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.82,
-          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/aapb-cpb-aacip-514-vt1gh9c89n/cpb-aacip-514-vt1gh9c89n_A%20Firing%20Line%20Debate_%20Resolved_%20That%20It's%20Time%20to%20Abolish%20the%20Welfare%20State.mp4",
           "start": 4248.828,
           "duration": 708.138,
@@ -4055,53 +4055,6 @@
           "airDate": "1998-12-03",
           "category": "news",
           "part": 7,
-          "parts": 10,
-          "credit": "archive.org/details/aapb-cpb-aacip-514-vt1gh9c89n"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-sears-bikini-women-commercial/1998%20Sears%20Bikini%20Women%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.45,
-          "title": "1998 Sears Bikini Women Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-sears-bikini-women-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
-          "start": 0,
-          "duration": 29.42,
-          "title": "1998 The Truman Show Promo",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-truman-show-promo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/aapb-cpb-aacip-514-vt1gh9c89n/cpb-aacip-514-vt1gh9c89n_A%20Firing%20Line%20Debate_%20Resolved_%20That%20It's%20Time%20to%20Abolish%20the%20Welfare%20State.mp4",
-          "start": 4956.966,
-          "duration": 708.138,
-          "title": "A Firing Line Debate: Resolved: That It's Time to Abolish the Welfare State",
-          "year": 1998,
-          "airDate": "1998-12-03",
-          "category": "news",
-          "part": 8,
           "parts": 10,
           "credit": "archive.org/details/aapb-cpb-aacip-514-vt1gh9c89n"
         },
@@ -4128,16 +4081,63 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "src": "https://archive.org/download/1998-sears-bikini-women-commercial/1998%20Sears%20Bikini%20Women%20Commercial.mp4",
           "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "duration": 30.45,
+          "title": "1998 Sears Bikini Women Commercial",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+          "credit": "archive.org/details/1998-sears-bikini-women-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/aapb-cpb-aacip-514-vt1gh9c89n/cpb-aacip-514-vt1gh9c89n_A%20Firing%20Line%20Debate_%20Resolved_%20That%20It's%20Time%20to%20Abolish%20the%20Welfare%20State.mp4",
+          "start": 4956.966,
+          "duration": 708.138,
+          "title": "A Firing Line Debate: Resolved: That It's Time to Abolish the Welfare State",
+          "year": 1998,
+          "airDate": "1998-12-03",
+          "category": "news",
+          "part": 8,
+          "parts": 10,
+          "credit": "archive.org/details/aapb-cpb-aacip-514-vt1gh9c89n"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
+          "start": 0,
+          "duration": 29.42,
+          "title": "1998 The Truman Show Promo",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-truman-show-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1998-for-your-love-tv-show-commercial/1998%20For%20Your%20Love%20TV%20Show%20Commercial.mp4",
+          "start": 0,
+          "duration": 19.88,
+          "title": "1998 For Your Love TV Show Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-for-your-love-tv-show-commercial"
         },
         {
           "kind": "video",
@@ -4162,6 +4162,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "start": 0,
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
           "start": 0,
           "duration": 14.91,
@@ -4172,19 +4185,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-victorias-secret-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.82,
-          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
         },
         {
           "kind": "video",
@@ -4201,6 +4201,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/SonyMinidisc_11-8-98/SonyMinidisc_11-8-98.mp4",
+          "start": 0,
+          "duration": 45.02,
+          "title": "Sony Minidisc",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SonyMinidisc_11-8-98"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-sears-bikini-women-commercial/1998%20Sears%20Bikini%20Women%20Commercial.mp4",
           "start": 0,
           "duration": 30.45,
@@ -4211,19 +4224,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-sears-bikini-women-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
-          "start": 0,
-          "duration": 29.42,
-          "title": "1998 The Truman Show Promo",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-truman-show-promo"
         },
         {
           "kind": "card",
@@ -4255,7 +4255,7 @@
           "style": "headline",
           "duration": 10,
           "title": "December 3, 1999",
-          "text": "In Worcester, Massachusetts, firefighters responded to a fire at the Worcester Cold Storage and Warehouse Co. facility, which takes the lives of 6 firefighters.",
+          "text": "In Worcester, Massachusetts, firefighters responded to a fire at the Worcester Cold Storage and Warehouse Co. facility, which takes the lives of six firefighters.",
           "year": 1999
         },
         {
@@ -4281,19 +4281,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
-          "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/s2whose"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -4304,19 +4291,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/wheel-of-fortune-season-17-episode-3185-december-3-1999/Wheel%20of%20Fortune%20%5BSeason%2017%5D%20Episode%20%233185%20(December%203%2C%201999).mp4",
-          "start": 641.49,
-          "duration": 641.49,
-          "title": "Wheel of Fortune Episode #3185 (December 3, 1999)",
-          "year": 1999,
-          "airDate": "1999-12-03",
-          "category": "news",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/wheel-of-fortune-season-17-episode-3185-december-3-1999"
         },
         {
           "kind": "video",
@@ -4333,6 +4307,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/wheel-of-fortune-season-17-episode-3185-december-3-1999/Wheel%20of%20Fortune%20%5BSeason%2017%5D%20Episode%20%233185%20(December%203%2C%201999).mp4",
+          "start": 641.49,
+          "duration": 641.49,
+          "title": "Wheel of Fortune Episode #3185 (December 3, 1999)",
+          "year": 1999,
+          "airDate": "1999-12-03",
+          "category": "news",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/wheel-of-fortune-season-17-episode-3185-december-3-1999"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
           "start": 0,
           "duration": 56.53,
@@ -4343,6 +4330,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CNBoyGirlBoyGirl"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "start": 0,
+          "duration": 10.33,
+          "title": "Digimon Promos",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "card",
@@ -4367,6 +4367,100 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "start": 0,
+          "duration": 12.33,
+          "title": "Whose Line Is It Anyway (Season 2)",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/s2whose"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "TDK - Woman",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 3, 1999",
+          "text": "Died today: John Archer, American actor (born 1915)",
+          "year": 1999
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/SVS-1270/a001270.mp4",
+          "start": 0,
+          "duration": 24.73,
+          "title": "Italy in Winter (without dates)",
+          "year": 1999,
+          "airDate": "1999-12-03",
+          "category": "news",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SVS-1270"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "start": 0,
+          "duration": 56.53,
+          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 3, 1999",
+          "text": "Died today: Scatman John, American singer-songwriter and pianist (born 1942)",
+          "year": 1999
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/SVS-1261/a001261.mp4",
+          "start": 0,
+          "duration": 39.97,
+          "title": "Kiribati Islands",
+          "year": 1999,
+          "airDate": "1999-12-03",
+          "category": "news",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SVS-1261"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
           "duration": 10.33,
@@ -4396,21 +4490,21 @@
           "style": "headline",
           "duration": 10,
           "title": "December 3, 1999",
-          "text": "Died today: John Archer, American actor (born 1915)",
+          "text": "Died today: Madeline Kahn, American actress, comedian, and singer (born 1942)",
           "year": 1999
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SVS-1270/a001270.mp4",
+          "src": "https://archive.org/download/SVS-1026/a001026.mp4",
           "start": 0,
-          "duration": 24.73,
-          "title": "Italy in Winter (without dates)",
+          "duration": 83.58,
+          "title": "Twenty Million New Jobs (for White House)",
           "year": 1999,
           "airDate": "1999-12-03",
           "category": "news",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SVS-1270"
+          "credit": "archive.org/details/SVS-1026"
         },
         {
           "kind": "video",
@@ -4437,100 +4531,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pbs-kids-danimals-bumpers"
-        },
-        {
-          "kind": "card",
-          "style": "headline",
-          "duration": 10,
-          "title": "December 3, 1999",
-          "text": "Died today: Scatman John, American singer-songwriter and pianist (born 1942)",
-          "year": 1999
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SVS-1261/a001261.mp4",
-          "start": 0,
-          "duration": 39.97,
-          "title": "Kiribati Islands",
-          "year": 1999,
-          "airDate": "1999-12-03",
-          "category": "news",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SVS-1261"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
-          "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
-          "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
-        },
-        {
-          "kind": "card",
-          "style": "headline",
-          "duration": 10,
-          "title": "December 3, 1999",
-          "text": "Died today: Madeline Kahn, American actress, comedian, and singer (born 1942)",
-          "year": 1999
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SVS-1026/a001026.mp4",
-          "start": 0,
-          "duration": 83.58,
-          "title": "Twenty Million New Jobs (for White House)",
-          "year": 1999,
-          "airDate": "1999-12-03",
-          "category": "news",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SVS-1026"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
-          "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/s2whose"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "card",
@@ -4563,19 +4563,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
           "start": 0,
           "duration": 56.53,
@@ -4586,6 +4573,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CNBoyGirlBoyGirl"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "start": 0,
+          "duration": 10.33,
+          "title": "Digimon Promos",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
@@ -4610,19 +4610,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
-          "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
           "start": 0,
           "duration": 12.33,
@@ -4633,6 +4620,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/s2whose"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "TDK - Woman",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -4657,19 +4657,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
           "duration": 60.12,
@@ -4680,6 +4667,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "start": 0,
+          "duration": 56.53,
+          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CNBoyGirlBoyGirl"
         },
         {
           "kind": "video",
@@ -4704,19 +4704,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
-          "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
           "duration": 10.33,
@@ -4727,6 +4714,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "start": 0,
+          "duration": 12.33,
+          "title": "Whose Line Is It Anyway (Season 2)",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/s2whose"
         },
         {
           "kind": "video",
@@ -4751,19 +4751,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
-          "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/s2whose"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -4774,6 +4761,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -4798,6 +4798,100 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "start": 0,
+          "duration": 56.53,
+          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "start": 0,
+          "duration": 10.33,
+          "title": "Digimon Promos",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999/Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999.mp4",
+          "start": 3912.487,
+          "duration": 652.081,
+          "title": "Lake Historical Society 5th Annual Meeting - December 3, 1999",
+          "year": 1999,
+          "airDate": "1999-12-03",
+          "category": "program",
+          "part": 7,
+          "parts": 9,
+          "credit": "archive.org/details/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "start": 0,
+          "duration": 12.33,
+          "title": "Whose Line Is It Anyway (Season 2)",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/s2whose"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "TDK - Woman",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999/Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999.mp4",
+          "start": 4564.568,
+          "duration": 652.081,
+          "title": "Lake Historical Society 5th Annual Meeting - December 3, 1999",
+          "year": 1999,
+          "airDate": "1999-12-03",
+          "category": "program",
+          "part": 8,
+          "parts": 9,
+          "credit": "archive.org/details/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
           "duration": 60.12,
@@ -4825,23 +4919,15 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999/Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999.mp4",
-          "start": 3912.487,
+          "start": 5216.649,
           "duration": 652.081,
           "title": "Lake Historical Society 5th Annual Meeting - December 3, 1999",
           "year": 1999,
           "airDate": "1999-12-03",
           "category": "program",
-          "part": 7,
+          "part": 9,
           "parts": 9,
           "credit": "archive.org/details/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
         },
         {
           "kind": "video",
@@ -4868,92 +4954,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/s2whose"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999/Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999.mp4",
-          "start": 4564.568,
-          "duration": 652.081,
-          "title": "Lake Historical Society 5th Annual Meeting - December 3, 1999",
-          "year": 1999,
-          "airDate": "1999-12-03",
-          "category": "program",
-          "part": 8,
-          "parts": 9,
-          "credit": "archive.org/details/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999/Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999.mp4",
-          "start": 5216.649,
-          "duration": 652.081,
-          "title": "Lake Historical Society 5th Annual Meeting - December 3, 1999",
-          "year": 1999,
-          "airDate": "1999-12-03",
-          "category": "program",
-          "part": 9,
-          "parts": 9,
-          "credit": "archive.org/details/ctvcoh-Lake_Historical_Society_5th_Annual_Meeting_-_December_3_1999"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
-          "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
-          "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "card",
