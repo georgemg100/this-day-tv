@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-04",
   "title": "This Day in History — December 4",
-  "publishedAt": "2026-12-03T09:12:00.449Z",
+  "publishedAt": "2026-12-04T09:08:58.525Z",
   "channels": [
     {
       "number": 2,
@@ -602,7 +602,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1970,
-      "totalDuration": 2024.929,
+      "totalDuration": 3403.839,
       "items": [
         {
           "kind": "card",
@@ -635,16 +635,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1970KingVitamanAndTheNotSoBrightKnight/1973%20King%20Vitaman%20and%20the%20Girl%20at%20the%20Gate.mp4",
+          "src": "https://archive.org/download/1970PromoForTheOddCouple/1970%20Promo%20for%20''The%20Odd%20Couple''.mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "King Vitaman Cereal Commercials",
+          "duration": 62.46,
+          "title": "1970 promo for The Odd Couple",
           "year": 1970,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1970KingVitamanAndTheNotSoBrightKnight"
+          "credit": "archive.org/details/1970PromoForTheOddCouple"
         },
         {
           "kind": "video",
@@ -695,16 +695,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1970PromoForTheOddCouple/1970%20Promo%20for%20''The%20Odd%20Couple''.mp4",
+          "src": "https://archive.org/download/ABCFridayNight1970/1970%20ABC%20Friday%20Night%20Family%20Night.mp4",
           "start": 0,
-          "duration": 62.46,
-          "title": "1970 promo for The Odd Couple",
+          "duration": 61.32,
+          "title": "ABC Family Night",
           "year": 1970,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1970PromoForTheOddCouple"
+          "credit": "archive.org/details/ABCFridayNight1970"
         },
         {
           "kind": "video",
@@ -734,16 +734,102 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/campbells-curly-noodle-soup-tv-commercial-game-show-spoof/Circa_1969_Campbells_Curly_Noodle_Soup_TV_commercial_game_show_spoof.mp4",
+          "src": "https://archive.org/download/hour-after-hour-commercial/HourAfterHour-Commercial.mp4",
           "start": 0,
-          "duration": 31.23,
-          "title": "Campbell's Curly Noodle Soup Commercial (game show spoof)",
+          "duration": 32.7,
+          "title": "Hour After Hour Deodorant - Television Commercial, 16mm",
           "year": 1970,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/campbells-curly-noodle-soup-tv-commercial-game-show-spoof"
+          "credit": "archive.org/details/hour-after-hour-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/how_to_buy_meat_1/how_to_buy_meat_1.mp4",
+          "start": 0,
+          "duration": 530.21,
+          "title": "How to Buy Meat (Part I)",
+          "year": 1970,
+          "airDate": "1970-12-04",
+          "category": "program",
+          "part": 1,
+          "parts": 2,
+          "credit": "archive.org/details/how_to_buy_meat_1"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1970PromoForTheOddCouple/1970%20Promo%20for%20''The%20Odd%20Couple''.mp4",
+          "start": 0,
+          "duration": 62.46,
+          "title": "1970 promo for The Odd Couple",
+          "year": 1970,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1970PromoForTheOddCouple"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/JordacheJeans70s/Jordache%20Jeans%2070s.mp4",
+          "start": 0,
+          "duration": 30.16,
+          "title": "Jordache jeans commercial (USA, 1970s)",
+          "year": 1970,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/JordacheJeans70s"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/how_to_buy_meat_1/how_to_buy_meat_1.mp4",
+          "start": 530.21,
+          "duration": 530.21,
+          "title": "How to Buy Meat (Part I)",
+          "year": 1970,
+          "airDate": "1970-12-04",
+          "category": "program",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/how_to_buy_meat_1"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/00912_202307/00912.mp4",
+          "start": 0,
+          "duration": 127.69,
+          "title": "16mm commercial scans (1970-1972)",
+          "year": 1970,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/00912_202307"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/ABCFridayNight1970/1970%20ABC%20Friday%20Night%20Family%20Night.mp4",
+          "start": 0,
+          "duration": 61.32,
+          "title": "ABC Family Night",
+          "year": 1970,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/ABCFridayNight1970"
         },
         {
           "kind": "card",
@@ -775,7 +861,7 @@
           "style": "headline",
           "duration": 10,
           "title": "December 4, 1971",
-          "text": "During a concert by Frank Zappa and The Mothers of Invention at the Montreux Casino, an audience member fires a flare gun into the ceiling, causing a fire that destroys the venue. The incident served as the inspiration for Deep Purple's 1973 song Smoke on the Water.",
+          "text": "During a concert by Frank Zappa and The Mothers of Invention at the Montreux Casino, an audience member fires a flare gun into the ceiling, causing a fire that destroys the venue. The incident served as the inspiration for Deep Purple's 1973 song \"Smoke on the Water\".",
           "year": 1971
         },
         {
@@ -1187,7 +1273,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1984,
-      "totalDuration": 5341.618,
+      "totalDuration": 5360.888,
       "items": [
         {
           "kind": "card",
@@ -1228,6 +1314,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
           "duration": 177.47,
@@ -1238,19 +1337,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
-          "start": 0,
-          "duration": 30.08,
-          "title": "\"A Little Racy\" starring Lisa Davenport",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1275,6 +1361,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
+          "start": 0,
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/NissanDavenport"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
           "start": 0,
           "duration": 29.28,
@@ -1285,19 +1384,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
         },
         {
           "kind": "video",
@@ -1314,6 +1400,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
+          "start": 0,
+          "duration": 30,
+          "title": "Roadshow Home Video - Silkwood & Angel",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Roadshow84"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
           "duration": 30.02,
@@ -1324,19 +1423,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/SCV_07-28-84"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
-          "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
         },
         {
           "kind": "video",
@@ -1361,6 +1447,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
           "duration": 177.47,
@@ -1371,19 +1470,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
-          "start": 0,
-          "duration": 30.08,
-          "title": "\"A Little Racy\" starring Lisa Davenport",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1408,6 +1494,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
+          "start": 0,
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/NissanDavenport"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
           "start": 0,
           "duration": 29.28,
@@ -1418,19 +1517,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
         },
         {
           "kind": "video",
@@ -1447,6 +1533,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
+          "start": 0,
+          "duration": 30,
+          "title": "Roadshow Home Video - Silkwood & Angel",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Roadshow84"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
           "duration": 30.02,
@@ -1457,19 +1556,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/SCV_07-28-84"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
-          "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
         },
         {
           "kind": "video",
@@ -1494,6 +1580,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
           "duration": 177.47,
@@ -1504,19 +1603,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
-          "start": 0,
-          "duration": 30.08,
-          "title": "\"A Little Racy\" starring Lisa Davenport",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1533,6 +1619,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
+          "start": 0,
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/NissanDavenport"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
           "start": 0,
           "duration": 29.28,
@@ -1543,19 +1642,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
         },
         {
           "kind": "card",
@@ -1572,7 +1658,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1986,
-      "totalDuration": 11295.86,
+      "totalDuration": 11367.88,
       "items": [
         {
           "kind": "card",
@@ -1699,16 +1785,102 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/get-in-shape-girl-1986-television-commercial-480p/Get%20In%20Shape%20Girl%201986%20Television%20Commercial480p.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
           "start": 0,
           "duration": 29.95,
-          "title": "Get in Shape Girl Commercial",
+          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/get-in-shape-girl-1986-television-commercial-480p"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
+          "start": 0,
+          "duration": 29.85,
+          "title": "1986 commercial for Tony Packard Holden",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1986-commercial-for-tony-packard-holden"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/card-sharks-12-4-86/Card%20Sharks%20-%2012%3A4%3A86.mp4",
+          "start": 0,
+          "duration": 613.665,
+          "title": "Card Sharks - Michael/Coral",
+          "year": 1986,
+          "airDate": "1986-12-04",
+          "category": "program",
+          "part": 1,
+          "parts": 2,
+          "credit": "archive.org/details/card-sharks-12-4-86"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/VictorVCRHQ_1986/VictorVCRHQ_1986.mp4",
+          "start": 0,
+          "duration": 30.17,
+          "title": "ビクターHiFiステレオビデオ CM/JVC HQ VCR",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/VictorVCRHQ_1986"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
+          "start": 0,
+          "duration": 116.73,
+          "title": "1986 Unknown Channel Commercial Collection",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/card-sharks-12-4-86/Card%20Sharks%20-%2012%3A4%3A86.mp4",
+          "start": 613.665,
+          "duration": 613.665,
+          "title": "Card Sharks - Michael/Coral",
+          "year": 1986,
+          "airDate": "1986-12-04",
+          "category": "program",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/card-sharks-12-4-86"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
+          "start": 0,
+          "duration": 15.07,
+          "title": "Transformers: Scramble City Commercials",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/transformers-scramble-city-commercials"
         },
         {
           "kind": "video",
@@ -1725,16 +1897,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/card-sharks-12-4-86/Card%20Sharks%20-%2012%3A4%3A86.mp4",
+          "src": "https://archive.org/download/AV_2852/AV_2852_H264.mp4",
           "start": 0,
-          "duration": 613.665,
-          "title": "Card Sharks - Michael/Coral",
+          "duration": 684.599,
+          "title": "The theological assumptions of the new fundamentalism. Taped 1986-12-04.",
           "year": 1986,
           "airDate": "1986-12-04",
           "category": "program",
           "part": 1,
-          "parts": 2,
-          "credit": "archive.org/details/card-sharks-12-4-86"
+          "parts": 10,
+          "credit": "archive.org/details/AV_2852"
         },
         {
           "kind": "card",
@@ -1769,92 +1941,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/VictorVCRHQ_1986"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/card-sharks-12-4-86/Card%20Sharks%20-%2012%3A4%3A86.mp4",
-          "start": 613.665,
-          "duration": 613.665,
-          "title": "Card Sharks - Michael/Coral",
-          "year": 1986,
-          "airDate": "1986-12-04",
-          "category": "program",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/card-sharks-12-4-86"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
-          "start": 0,
-          "duration": 116.73,
-          "title": "1986 Unknown Channel Commercial Collection",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
-          "start": 0,
-          "duration": 15.07,
-          "title": "Transformers: Scramble City Commercials",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/transformers-scramble-city-commercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/AV_2852/AV_2852_H264.mp4",
-          "start": 0,
-          "duration": 684.599,
-          "title": "The theological assumptions of the new fundamentalism. Taped 1986-12-04.",
-          "year": 1986,
-          "airDate": "1986-12-04",
-          "category": "program",
-          "part": 1,
-          "parts": 10,
-          "credit": "archive.org/details/AV_2852"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/get-in-shape-girl-1986-television-commercial-480p/Get%20In%20Shape%20Girl%201986%20Television%20Commercial480p.mp4",
-          "start": 0,
-          "duration": 29.95,
-          "title": "Get in Shape Girl Commercial",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/get-in-shape-girl-1986-television-commercial-480p"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
-          "start": 0,
-          "duration": 29.95,
-          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
         },
         {
           "kind": "video",
@@ -1879,29 +1965,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
+          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
           "start": 0,
-          "duration": 29.85,
-          "title": "1986 commercial for Tony Packard Holden",
+          "duration": 116.73,
+          "title": "1986 Unknown Channel Commercial Collection",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1986-commercial-for-tony-packard-holden"
+          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VictorVCRHQ_1986/VictorVCRHQ_1986.mp4",
+          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
           "start": 0,
-          "duration": 30.17,
-          "title": "ビクターHiFiステレオビデオ CM/JVC HQ VCR",
+          "duration": 15.07,
+          "title": "Transformers: Scramble City Commercials",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VictorVCRHQ_1986"
+          "credit": "archive.org/details/transformers-scramble-city-commercials"
         },
         {
           "kind": "video",
@@ -1926,29 +2012,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
           "start": 0,
-          "duration": 116.73,
-          "title": "1986 Unknown Channel Commercial Collection",
+          "duration": 29.95,
+          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
+          "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
           "start": 0,
-          "duration": 15.07,
-          "title": "Transformers: Scramble City Commercials",
+          "duration": 29.85,
+          "title": "1986 commercial for Tony Packard Holden",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/transformers-scramble-city-commercials"
+          "credit": "archive.org/details/1986-commercial-for-tony-packard-holden"
         },
         {
           "kind": "video",
@@ -1973,29 +2059,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/get-in-shape-girl-1986-television-commercial-480p/Get%20In%20Shape%20Girl%201986%20Television%20Commercial480p.mp4",
+          "src": "https://archive.org/download/VictorVCRHQ_1986/VictorVCRHQ_1986.mp4",
           "start": 0,
-          "duration": 29.95,
-          "title": "Get in Shape Girl Commercial",
+          "duration": 30.17,
+          "title": "ビクターHiFiステレオビデオ CM/JVC HQ VCR",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/get-in-shape-girl-1986-television-commercial-480p"
+          "credit": "archive.org/details/VictorVCRHQ_1986"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
+          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
           "start": 0,
-          "duration": 29.95,
-          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
+          "duration": 116.73,
+          "title": "1986 Unknown Channel Commercial Collection",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
+          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
         },
         {
           "kind": "video",
@@ -2020,29 +2106,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
+          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
           "start": 0,
-          "duration": 29.85,
-          "title": "1986 commercial for Tony Packard Holden",
+          "duration": 15.07,
+          "title": "Transformers: Scramble City Commercials",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1986-commercial-for-tony-packard-holden"
+          "credit": "archive.org/details/transformers-scramble-city-commercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VictorVCRHQ_1986/VictorVCRHQ_1986.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
           "start": 0,
-          "duration": 30.17,
-          "title": "ビクターHiFiステレオビデオ CM/JVC HQ VCR",
+          "duration": 29.95,
+          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VictorVCRHQ_1986"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
         },
         {
           "kind": "video",
@@ -2067,100 +2153,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
-          "start": 0,
-          "duration": 116.73,
-          "title": "1986 Unknown Channel Commercial Collection",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
-          "start": 0,
-          "duration": 15.07,
-          "title": "Transformers: Scramble City Commercials",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/transformers-scramble-city-commercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/AV_2852/AV_2852_H264.mp4",
-          "start": 4107.594,
-          "duration": 684.599,
-          "title": "The theological assumptions of the new fundamentalism. Taped 1986-12-04.",
-          "year": 1986,
-          "airDate": "1986-12-04",
-          "category": "program",
-          "part": 7,
-          "parts": 10,
-          "credit": "archive.org/details/AV_2852"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/get-in-shape-girl-1986-television-commercial-480p/Get%20In%20Shape%20Girl%201986%20Television%20Commercial480p.mp4",
-          "start": 0,
-          "duration": 29.95,
-          "title": "Get in Shape Girl Commercial",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/get-in-shape-girl-1986-television-commercial-480p"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
-          "start": 0,
-          "duration": 29.95,
-          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/AV_2852/AV_2852_H264.mp4",
-          "start": 4792.193,
-          "duration": 684.599,
-          "title": "The theological assumptions of the new fundamentalism. Taped 1986-12-04.",
-          "year": 1986,
-          "airDate": "1986-12-04",
-          "category": "program",
-          "part": 8,
-          "parts": 10,
-          "credit": "archive.org/details/AV_2852"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
           "start": 0,
           "duration": 29.85,
@@ -2188,13 +2180,13 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/AV_2852/AV_2852_H264.mp4",
-          "start": 5476.792,
+          "start": 4107.594,
           "duration": 684.599,
           "title": "The theological assumptions of the new fundamentalism. Taped 1986-12-04.",
           "year": 1986,
           "airDate": "1986-12-04",
           "category": "program",
-          "part": 9,
+          "part": 7,
           "parts": 10,
           "credit": "archive.org/details/AV_2852"
         },
@@ -2235,6 +2227,100 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/AV_2852/AV_2852_H264.mp4",
+          "start": 4792.193,
+          "duration": 684.599,
+          "title": "The theological assumptions of the new fundamentalism. Taped 1986-12-04.",
+          "year": 1986,
+          "airDate": "1986-12-04",
+          "category": "program",
+          "part": 8,
+          "parts": 10,
+          "credit": "archive.org/details/AV_2852"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601/1986_01_VS_Japan_512kb.mp4",
+          "start": 0,
+          "duration": 29.95,
+          "title": "Virginia Slims Cigarettes Japanese Television Commercial 1986 / 01",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/VirginiaSlimsCigarettesJapaneseTelevisionCommercial198601"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
+          "start": 0,
+          "duration": 29.85,
+          "title": "1986 commercial for Tony Packard Holden",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1986-commercial-for-tony-packard-holden"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/AV_2852/AV_2852_H264.mp4",
+          "start": 5476.792,
+          "duration": 684.599,
+          "title": "The theological assumptions of the new fundamentalism. Taped 1986-12-04.",
+          "year": 1986,
+          "airDate": "1986-12-04",
+          "category": "program",
+          "part": 9,
+          "parts": 10,
+          "credit": "archive.org/details/AV_2852"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/VictorVCRHQ_1986/VictorVCRHQ_1986.mp4",
+          "start": 0,
+          "duration": 30.17,
+          "title": "ビクターHiFiステレオビデオ CM/JVC HQ VCR",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/VictorVCRHQ_1986"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/80s-commercials-1986480p_20230322/80s%20Commercials%201986480p.mp4",
+          "start": 0,
+          "duration": 116.73,
+          "title": "1986 Unknown Channel Commercial Collection",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/80s-commercials-1986480p_20230322"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/AV_2852/AV_2852_H264.mp4",
           "start": 6161.391,
           "duration": 684.599,
           "title": "The theological assumptions of the new fundamentalism. Taped 1986-12-04.",
@@ -2247,16 +2333,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/get-in-shape-girl-1986-television-commercial-480p/Get%20In%20Shape%20Girl%201986%20Television%20Commercial480p.mp4",
+          "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
           "start": 0,
-          "duration": 29.95,
-          "title": "Get in Shape Girl Commercial",
+          "duration": 15.07,
+          "title": "Transformers: Scramble City Commercials",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/get-in-shape-girl-1986-television-commercial-480p"
+          "credit": "archive.org/details/transformers-scramble-city-commercials"
         },
         {
           "kind": "video",
@@ -3017,7 +3103,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1993,
-      "totalDuration": 3313.5,
+      "totalDuration": 3371.01,
       "items": [
         {
           "kind": "card",
@@ -3050,6 +3136,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
           "start": 0,
           "duration": 29.78,
@@ -3060,19 +3159,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1993variouscommercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
-          "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
         },
         {
           "kind": "card",
@@ -3105,45 +3191,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
-          "start": 0,
-          "duration": 87.29,
-          "title": "CBS Saturday Mornings VHS (1992-93)",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/vts-01-1_20230709_0957"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
-          "start": 0,
-          "duration": 29.78,
-          "title": "Various 1993 Commercials/Promos",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1993variouscommercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1993-12-04/tagesschau-20-clock-evening-news-1993-12-04.mp4",
-          "start": 433.76,
-          "duration": 433.76,
-          "title": "Tagesschau 20-clock Evening News",
-          "year": 1993,
-          "airDate": "1993-12-04",
-          "category": "news",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1993-12-04"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
           "start": 0,
           "duration": 82.8,
@@ -3167,6 +3214,45 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1993-12-04/tagesschau-20-clock-evening-news-1993-12-04.mp4",
+          "start": 433.76,
+          "duration": 433.76,
+          "title": "Tagesschau 20-clock Evening News",
+          "year": 1993,
+          "airDate": "1993-12-04",
+          "category": "news",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1993-12-04"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
         },
         {
           "kind": "video",
@@ -3191,45 +3277,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
-          "start": 0,
-          "duration": 29.78,
-          "title": "Various 1993 Commercials/Promos",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1993variouscommercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
-          "start": 0,
-          "duration": 82.8,
-          "title": "The Simpsons KFC Commercials Canada Only",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/coll-hp-1046-19931204-or-cam-nueva-parilla-danesa-3of-4-umatic-1046-ffv-1/CollHP_1046_19931204_OrCam-NuevaParillaDanesa3of4_Umatic1046_ffv1.mp4",
-          "start": 666.495,
-          "duration": 666.495,
-          "title": "Colección Pardo: Pietaje \"La Nueva Parilla Danesa,\" 1993",
-          "year": 1993,
-          "airDate": "1993-12-04",
-          "category": "program",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/coll-hp-1046-19931204-or-cam-nueva-parilla-danesa-3of-4-umatic-1046-ffv-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
           "start": 0,
           "duration": 87.29,
@@ -3255,6 +3302,45 @@
           "credit": "archive.org/details/1993variouscommercials"
         },
         {
+          "kind": "video",
+          "src": "https://archive.org/download/coll-hp-1046-19931204-or-cam-nueva-parilla-danesa-3of-4-umatic-1046-ffv-1/CollHP_1046_19931204_OrCam-NuevaParillaDanesa3of4_Umatic1046_ffv1.mp4",
+          "start": 666.495,
+          "duration": 666.495,
+          "title": "Colección Pardo: Pietaje \"La Nueva Parilla Danesa,\" 1993",
+          "year": 1993,
+          "airDate": "1993-12-04",
+          "category": "program",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/coll-hp-1046-19931204-or-cam-nueva-parilla-danesa-3of-4-umatic-1046-ffv-1"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
           "kind": "card",
           "style": "sign-off",
           "duration": 8,
@@ -3269,7 +3355,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1995,
-      "totalDuration": 6363.41,
+      "totalDuration": 6408.71,
       "items": [
         {
           "kind": "card",
@@ -3302,19 +3388,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Disney on Ice",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/DisneyonIce_June95"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/NickelodeonApril131995Commercials/Nickelodeon%20-%20April%2013%2C%201995%20Commercials.mp4",
           "start": 0,
           "duration": 32.18,
@@ -3325,6 +3398,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/NickelodeonApril131995Commercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.9,
+          "title": "Casino Movie Commercial",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/casinomoviecommercial"
         },
         {
           "kind": "video",
@@ -3349,29 +3435,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
           "start": 0,
-          "duration": 30.9,
-          "title": "Casino Movie Commercial",
+          "duration": 14.78,
+          "title": "Ultraman Toys (1995) Japanese TV Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/casinomoviecommercial"
+          "credit": "archive.org/details/ultraman-toys"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/slam-dunk-sega-saturn-1995-japanese-tv-commercial/Slam%20Dunk%20-%20Sega%20Saturn%20(1995)%20Japanese%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/95-07-29/1995_07_29%20Build%20Rejected%20Commercial%20(Reupload)%20-%20YouTube.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Slam Dunk Sega Saturn (1995) Japanese TV Commercial",
+          "duration": 23.48,
+          "title": "1995/07/29 Build Rejected Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/slam-dunk-sega-saturn-1995-japanese-tv-commercial"
+          "credit": "archive.org/details/95-07-29"
         },
         {
           "kind": "video",
@@ -3388,16 +3474,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/95-07-29/1995_07_29%20Build%20Rejected%20Commercial%20(Reupload)%20-%20YouTube.mp4",
+          "src": "https://archive.org/download/Pepsi_1995/Pepsi_1995.mp4",
           "start": 0,
-          "duration": 23.48,
-          "title": "1995/07/29 Build Rejected Commercial",
+          "duration": 44.83,
+          "title": "Pepsi",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/95-07-29"
+          "credit": "archive.org/details/Pepsi_1995"
         },
         {
           "kind": "video",
@@ -3435,19 +3521,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Disney on Ice",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/DisneyonIce_June95"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/NickelodeonApril131995Commercials/Nickelodeon%20-%20April%2013%2C%201995%20Commercials.mp4",
           "start": 0,
           "duration": 32.18,
@@ -3458,6 +3531,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/NickelodeonApril131995Commercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.9,
+          "title": "Casino Movie Commercial",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/casinomoviecommercial"
         },
         {
           "kind": "video",
@@ -3482,29 +3568,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
           "start": 0,
-          "duration": 30.9,
-          "title": "Casino Movie Commercial",
+          "duration": 14.78,
+          "title": "Ultraman Toys (1995) Japanese TV Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/casinomoviecommercial"
+          "credit": "archive.org/details/ultraman-toys"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/slam-dunk-sega-saturn-1995-japanese-tv-commercial/Slam%20Dunk%20-%20Sega%20Saturn%20(1995)%20Japanese%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/95-07-29/1995_07_29%20Build%20Rejected%20Commercial%20(Reupload)%20-%20YouTube.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Slam Dunk Sega Saturn (1995) Japanese TV Commercial",
+          "duration": 23.48,
+          "title": "1995/07/29 Build Rejected Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/slam-dunk-sega-saturn-1995-japanese-tv-commercial"
+          "credit": "archive.org/details/95-07-29"
         },
         {
           "kind": "video",
@@ -3521,16 +3607,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/95-07-29/1995_07_29%20Build%20Rejected%20Commercial%20(Reupload)%20-%20YouTube.mp4",
+          "src": "https://archive.org/download/Pepsi_1995/Pepsi_1995.mp4",
           "start": 0,
-          "duration": 23.48,
-          "title": "1995/07/29 Build Rejected Commercial",
+          "duration": 44.83,
+          "title": "Pepsi",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/95-07-29"
+          "credit": "archive.org/details/Pepsi_1995"
         },
         {
           "kind": "video",
@@ -3568,19 +3654,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Disney on Ice",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/DisneyonIce_June95"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/NickelodeonApril131995Commercials/Nickelodeon%20-%20April%2013%2C%201995%20Commercials.mp4",
           "start": 0,
           "duration": 32.18,
@@ -3591,6 +3664,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/NickelodeonApril131995Commercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.9,
+          "title": "Casino Movie Commercial",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/casinomoviecommercial"
         },
         {
           "kind": "video",
@@ -3615,29 +3701,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
           "start": 0,
-          "duration": 30.9,
-          "title": "Casino Movie Commercial",
+          "duration": 14.78,
+          "title": "Ultraman Toys (1995) Japanese TV Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/casinomoviecommercial"
+          "credit": "archive.org/details/ultraman-toys"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/slam-dunk-sega-saturn-1995-japanese-tv-commercial/Slam%20Dunk%20-%20Sega%20Saturn%20(1995)%20Japanese%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/95-07-29/1995_07_29%20Build%20Rejected%20Commercial%20(Reupload)%20-%20YouTube.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Slam Dunk Sega Saturn (1995) Japanese TV Commercial",
+          "duration": 23.48,
+          "title": "1995/07/29 Build Rejected Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/slam-dunk-sega-saturn-1995-japanese-tv-commercial"
+          "credit": "archive.org/details/95-07-29"
         },
         {
           "kind": "video",
@@ -3662,16 +3748,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/95-07-29/1995_07_29%20Build%20Rejected%20Commercial%20(Reupload)%20-%20YouTube.mp4",
+          "src": "https://archive.org/download/Pepsi_1995/Pepsi_1995.mp4",
           "start": 0,
-          "duration": 23.48,
-          "title": "1995/07/29 Build Rejected Commercial",
+          "duration": 44.83,
+          "title": "Pepsi",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/95-07-29"
+          "credit": "archive.org/details/Pepsi_1995"
         },
         {
           "kind": "video",
@@ -3701,19 +3787,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Disney on Ice",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/DisneyonIce_June95"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/NickelodeonApril131995Commercials/Nickelodeon%20-%20April%2013%2C%201995%20Commercials.mp4",
           "start": 0,
           "duration": 32.18,
@@ -3724,6 +3797,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/NickelodeonApril131995Commercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.9,
+          "title": "Casino Movie Commercial",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/casinomoviecommercial"
         },
         {
           "kind": "card",

@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-05",
   "title": "This Day in History — December 5",
-  "publishedAt": "2026-12-03T09:12:39.400Z",
+  "publishedAt": "2026-12-04T09:09:54.787Z",
   "channels": [
     {
       "number": 2,
@@ -429,7 +429,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1970,
-      "totalDuration": 5433.6,
+      "totalDuration": 5431.32,
       "items": [
         {
           "kind": "card",
@@ -548,16 +548,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1970PromoForTheOddCouple/1970%20Promo%20for%20''The%20Odd%20Couple''.mp4",
+          "src": "https://archive.org/download/ABCFridayNight1970/1970%20ABC%20Friday%20Night%20Family%20Night.mp4",
           "start": 0,
-          "duration": 62.46,
-          "title": "1970 promo for The Odd Couple",
+          "duration": 61.32,
+          "title": "ABC Family Night",
           "year": 1970,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1970PromoForTheOddCouple"
+          "credit": "archive.org/details/ABCFridayNight1970"
         },
         {
           "kind": "video",
@@ -681,16 +681,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1970PromoForTheOddCouple/1970%20Promo%20for%20''The%20Odd%20Couple''.mp4",
+          "src": "https://archive.org/download/ABCFridayNight1970/1970%20ABC%20Friday%20Night%20Family%20Night.mp4",
           "start": 0,
-          "duration": 62.46,
-          "title": "1970 promo for The Odd Couple",
+          "duration": 61.32,
+          "title": "ABC Family Night",
           "year": 1970,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1970PromoForTheOddCouple"
+          "credit": "archive.org/details/ABCFridayNight1970"
         },
         {
           "kind": "video",
@@ -1179,16 +1179,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/star_frontiers_commercial-1983/star_frontiers_commercial-1983.mp4",
+          "src": "https://archive.org/download/products_of_your_imagination_commercials/products_of_your_imagination_commercial-moldvay.mp4",
           "start": 0,
-          "duration": 29.7,
-          "title": "Star Frontiers commercial",
+          "duration": 30.86,
+          "title": "Dungeons & Dragons - Products of Your Imagination commercials",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/star_frontiers_commercial-1983"
+          "credit": "archive.org/details/products_of_your_imagination_commercials"
         },
         {
           "kind": "video",
@@ -1226,19 +1226,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/products_of_your_imagination_commercials/products_of_your_imagination_commercial-moldvay.mp4",
-          "start": 0,
-          "duration": 30.86,
-          "title": "Dungeons & Dragons - Products of Your Imagination commercials",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/products_of_your_imagination_commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/muppet-movie-promo/MuppetMovie_bunnicula.mp4",
           "start": 0,
           "duration": 31.12,
@@ -1249,6 +1236,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/muppet-movie-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/star_frontiers_commercial-1983/star_frontiers_commercial-1983.mp4",
+          "start": 0,
+          "duration": 29.7,
+          "title": "Star Frontiers commercial",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/star_frontiers_commercial-1983"
         },
         {
           "kind": "video",
@@ -1273,16 +1273,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/star_frontiers_commercial-1983/star_frontiers_commercial-1983.mp4",
+          "src": "https://archive.org/download/products_of_your_imagination_commercials/products_of_your_imagination_commercial-moldvay.mp4",
           "start": 0,
-          "duration": 29.7,
-          "title": "Star Frontiers commercial",
+          "duration": 30.86,
+          "title": "Dungeons & Dragons - Products of Your Imagination commercials",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/star_frontiers_commercial-1983"
+          "credit": "archive.org/details/products_of_your_imagination_commercials"
         },
         {
           "kind": "video",
@@ -1320,19 +1320,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/products_of_your_imagination_commercials/products_of_your_imagination_commercial-moldvay.mp4",
-          "start": 0,
-          "duration": 30.86,
-          "title": "Dungeons & Dragons - Products of Your Imagination commercials",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/products_of_your_imagination_commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/muppet-movie-promo/MuppetMovie_bunnicula.mp4",
           "start": 0,
           "duration": 31.12,
@@ -1343,6 +1330,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/muppet-movie-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/star_frontiers_commercial-1983/star_frontiers_commercial-1983.mp4",
+          "start": 0,
+          "duration": 29.7,
+          "title": "Star Frontiers commercial",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/star_frontiers_commercial-1983"
         },
         {
           "kind": "video",
@@ -1367,16 +1367,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/star_frontiers_commercial-1983/star_frontiers_commercial-1983.mp4",
+          "src": "https://archive.org/download/products_of_your_imagination_commercials/products_of_your_imagination_commercial-moldvay.mp4",
           "start": 0,
-          "duration": 29.7,
-          "title": "Star Frontiers commercial",
+          "duration": 30.86,
+          "title": "Dungeons & Dragons - Products of Your Imagination commercials",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/star_frontiers_commercial-1983"
+          "credit": "archive.org/details/products_of_your_imagination_commercials"
         },
         {
           "kind": "video",
@@ -1406,19 +1406,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/products_of_your_imagination_commercials/products_of_your_imagination_commercial-moldvay.mp4",
-          "start": 0,
-          "duration": 30.86,
-          "title": "Dungeons & Dragons - Products of Your Imagination commercials",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/products_of_your_imagination_commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/muppet-movie-promo/MuppetMovie_bunnicula.mp4",
           "start": 0,
           "duration": 31.12,
@@ -1429,6 +1416,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/muppet-movie-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/star_frontiers_commercial-1983/star_frontiers_commercial-1983.mp4",
+          "start": 0,
+          "duration": 29.7,
+          "title": "Star Frontiers commercial",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/star_frontiers_commercial-1983"
         },
         {
           "kind": "card",
@@ -1461,7 +1461,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1984,
-      "totalDuration": 4247.93,
+      "totalDuration": 4247.69,
       "items": [
         {
           "kind": "card",
@@ -1507,16 +1507,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
-          "duration": 30.2,
-          "title": "Commercials from mid-1980s VHS tape",
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-vhs1"
+          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "video",
@@ -1554,16 +1554,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SCV_07-28-84"
+          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1588,19 +1588,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
-          "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
           "start": 0,
           "duration": 30,
@@ -1611,6 +1598,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Roadshow84"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
+          "start": 0,
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-hbo-1984"
         },
         {
           "kind": "video",
@@ -1648,16 +1648,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
-          "duration": 30.2,
-          "title": "Commercials from mid-1980s VHS tape",
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-vhs1"
+          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "video",
@@ -1695,16 +1695,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SCV_07-28-84"
+          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1721,19 +1721,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
-          "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
           "start": 0,
           "duration": 30,
@@ -1744,6 +1731,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Roadshow84"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
+          "start": 0,
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-hbo-1984"
         },
         {
           "kind": "card",
@@ -2971,7 +2971,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1995,
-      "totalDuration": 7704.88,
+      "totalDuration": 7768.44,
       "items": [
         {
           "kind": "card",
@@ -3012,6 +3012,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/pizzahut_201912/Pizza%20Hut.mp4",
+          "start": 0,
+          "duration": 30.7,
+          "title": "Pizza Hut Commercial",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pizzahut_201912"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Pepsi_1995/Pepsi_1995.mp4",
           "start": 0,
           "duration": 44.83,
@@ -3022,19 +3035,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Pepsi_1995"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/goldeneyemoviecommercial/GoldenEye%20Movie%20COmmercial.mp4",
-          "start": 0,
-          "duration": 15.78,
-          "title": "Golden Eye Movie COmmercial",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/goldeneyemoviecommercial"
         },
         {
           "kind": "video",
@@ -3059,29 +3059,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
+          "src": "https://archive.org/download/goldeneyemoviecommercial/GoldenEye%20Movie%20COmmercial.mp4",
           "start": 0,
-          "duration": 14.78,
-          "title": "Ultraman Toys (1995) Japanese TV Commercial",
+          "duration": 15.78,
+          "title": "Golden Eye Movie COmmercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultraman-toys"
+          "credit": "archive.org/details/goldeneyemoviecommercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/slam-dunk-sega-saturn-1995-japanese-tv-commercial/Slam%20Dunk%20-%20Sega%20Saturn%20(1995)%20Japanese%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Slam Dunk Sega Saturn (1995) Japanese TV Commercial",
+          "duration": 30,
+          "title": "Disney on Ice",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/slam-dunk-sega-saturn-1995-japanese-tv-commercial"
+          "credit": "archive.org/details/DisneyonIce_June95"
         },
         {
           "kind": "video",
@@ -3119,16 +3119,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
+          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "Disney on Ice",
+          "duration": 14.78,
+          "title": "Ultraman Toys (1995) Japanese TV Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DisneyonIce_June95"
+          "credit": "archive.org/details/ultraman-toys"
         },
         {
           "kind": "video",
@@ -3153,6 +3153,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/pizzahut_201912/Pizza%20Hut.mp4",
+          "start": 0,
+          "duration": 30.7,
+          "title": "Pizza Hut Commercial",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pizzahut_201912"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Pepsi_1995/Pepsi_1995.mp4",
           "start": 0,
           "duration": 44.83,
@@ -3163,19 +3176,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Pepsi_1995"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/goldeneyemoviecommercial/GoldenEye%20Movie%20COmmercial.mp4",
-          "start": 0,
-          "duration": 15.78,
-          "title": "Golden Eye Movie COmmercial",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/goldeneyemoviecommercial"
         },
         {
           "kind": "video",
@@ -3192,29 +3192,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
+          "src": "https://archive.org/download/goldeneyemoviecommercial/GoldenEye%20Movie%20COmmercial.mp4",
           "start": 0,
-          "duration": 14.78,
-          "title": "Ultraman Toys (1995) Japanese TV Commercial",
+          "duration": 15.78,
+          "title": "Golden Eye Movie COmmercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultraman-toys"
+          "credit": "archive.org/details/goldeneyemoviecommercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/slam-dunk-sega-saturn-1995-japanese-tv-commercial/Slam%20Dunk%20-%20Sega%20Saturn%20(1995)%20Japanese%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Slam Dunk Sega Saturn (1995) Japanese TV Commercial",
+          "duration": 30,
+          "title": "Disney on Ice",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/slam-dunk-sega-saturn-1995-japanese-tv-commercial"
+          "credit": "archive.org/details/DisneyonIce_June95"
         },
         {
           "kind": "card",
@@ -3252,16 +3252,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
+          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "Disney on Ice",
+          "duration": 14.78,
+          "title": "Ultraman Toys (1995) Japanese TV Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DisneyonIce_June95"
+          "credit": "archive.org/details/ultraman-toys"
         },
         {
           "kind": "card",
@@ -3294,6 +3294,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/pizzahut_201912/Pizza%20Hut.mp4",
+          "start": 0,
+          "duration": 30.7,
+          "title": "Pizza Hut Commercial",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pizzahut_201912"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Pepsi_1995/Pepsi_1995.mp4",
           "start": 0,
           "duration": 44.83,
@@ -3304,19 +3317,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Pepsi_1995"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/goldeneyemoviecommercial/GoldenEye%20Movie%20COmmercial.mp4",
-          "start": 0,
-          "duration": 15.78,
-          "title": "Golden Eye Movie COmmercial",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/goldeneyemoviecommercial"
         },
         {
           "kind": "video",
@@ -3341,29 +3341,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
+          "src": "https://archive.org/download/goldeneyemoviecommercial/GoldenEye%20Movie%20COmmercial.mp4",
           "start": 0,
-          "duration": 14.78,
-          "title": "Ultraman Toys (1995) Japanese TV Commercial",
+          "duration": 15.78,
+          "title": "Golden Eye Movie COmmercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultraman-toys"
+          "credit": "archive.org/details/goldeneyemoviecommercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/slam-dunk-sega-saturn-1995-japanese-tv-commercial/Slam%20Dunk%20-%20Sega%20Saturn%20(1995)%20Japanese%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Slam Dunk Sega Saturn (1995) Japanese TV Commercial",
+          "duration": 30,
+          "title": "Disney on Ice",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/slam-dunk-sega-saturn-1995-japanese-tv-commercial"
+          "credit": "archive.org/details/DisneyonIce_June95"
         },
         {
           "kind": "video",
@@ -3401,16 +3401,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
+          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "Disney on Ice",
+          "duration": 14.78,
+          "title": "Ultraman Toys (1995) Japanese TV Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DisneyonIce_June95"
+          "credit": "archive.org/details/ultraman-toys"
         },
         {
           "kind": "video",
@@ -3435,6 +3435,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/pizzahut_201912/Pizza%20Hut.mp4",
+          "start": 0,
+          "duration": 30.7,
+          "title": "Pizza Hut Commercial",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pizzahut_201912"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Pepsi_1995/Pepsi_1995.mp4",
           "start": 0,
           "duration": 44.83,
@@ -3445,19 +3458,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Pepsi_1995"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/goldeneyemoviecommercial/GoldenEye%20Movie%20COmmercial.mp4",
-          "start": 0,
-          "duration": 15.78,
-          "title": "Golden Eye Movie COmmercial",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/goldeneyemoviecommercial"
         },
         {
           "kind": "video",
@@ -3482,29 +3482,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
+          "src": "https://archive.org/download/goldeneyemoviecommercial/GoldenEye%20Movie%20COmmercial.mp4",
           "start": 0,
-          "duration": 14.78,
-          "title": "Ultraman Toys (1995) Japanese TV Commercial",
+          "duration": 15.78,
+          "title": "Golden Eye Movie COmmercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultraman-toys"
+          "credit": "archive.org/details/goldeneyemoviecommercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/slam-dunk-sega-saturn-1995-japanese-tv-commercial/Slam%20Dunk%20-%20Sega%20Saturn%20(1995)%20Japanese%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Slam Dunk Sega Saturn (1995) Japanese TV Commercial",
+          "duration": 30,
+          "title": "Disney on Ice",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/slam-dunk-sega-saturn-1995-japanese-tv-commercial"
+          "credit": "archive.org/details/DisneyonIce_June95"
         },
         {
           "kind": "video",
@@ -3534,16 +3534,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DisneyonIce_June95/DisneyonIce_June95.mp4",
+          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "Disney on Ice",
+          "duration": 14.78,
+          "title": "Ultraman Toys (1995) Japanese TV Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DisneyonIce_June95"
+          "credit": "archive.org/details/ultraman-toys"
         },
         {
           "kind": "card",
@@ -3633,16 +3633,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/christmas-classic-vhs-collection-1997/Christmas%20Classic%20VHS%20collection%20(1997).mp4",
+          "src": "https://archive.org/download/1997-jackie-chan-s-first-strike-movie-commercial/1997%20Jackie%20Chan_s%20First%20Strike%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 29.97,
-          "title": "Christmas Classics Collection VHS (1997) TV Commercial",
+          "duration": 29.93,
+          "title": "1997 Jackie Chan's First Strike Movie Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/christmas-classic-vhs-collection-1997"
+          "credit": "archive.org/details/1997-jackie-chan-s-first-strike-movie-commercial"
         },
         {
           "kind": "video",
@@ -3685,16 +3685,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997-jackie-chan-s-first-strike-movie-commercial/1997%20Jackie%20Chan_s%20First%20Strike%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/christmas-classic-vhs-collection-1997/Christmas%20Classic%20VHS%20collection%20(1997).mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1997 Jackie Chan's First Strike Movie Commercial",
+          "duration": 29.97,
+          "title": "Christmas Classics Collection VHS (1997) TV Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997-jackie-chan-s-first-strike-movie-commercial"
+          "credit": "archive.org/details/christmas-classic-vhs-collection-1997"
         },
         {
           "kind": "video",
@@ -3758,16 +3758,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/christmas-classic-vhs-collection-1997/Christmas%20Classic%20VHS%20collection%20(1997).mp4",
+          "src": "https://archive.org/download/1997-jackie-chan-s-first-strike-movie-commercial/1997%20Jackie%20Chan_s%20First%20Strike%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 29.97,
-          "title": "Christmas Classics Collection VHS (1997) TV Commercial",
+          "duration": 29.93,
+          "title": "1997 Jackie Chan's First Strike Movie Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/christmas-classic-vhs-collection-1997"
+          "credit": "archive.org/details/1997-jackie-chan-s-first-strike-movie-commercial"
         },
         {
           "kind": "video",
@@ -3810,16 +3810,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997-jackie-chan-s-first-strike-movie-commercial/1997%20Jackie%20Chan_s%20First%20Strike%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/christmas-classic-vhs-collection-1997/Christmas%20Classic%20VHS%20collection%20(1997).mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1997 Jackie Chan's First Strike Movie Commercial",
+          "duration": 29.97,
+          "title": "Christmas Classics Collection VHS (1997) TV Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997-jackie-chan-s-first-strike-movie-commercial"
+          "credit": "archive.org/details/christmas-classic-vhs-collection-1997"
         },
         {
           "kind": "card",
