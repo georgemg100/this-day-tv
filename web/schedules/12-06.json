@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-06",
   "title": "This Day in History — December 6",
-  "publishedAt": "2026-12-04T09:10:38.520Z",
+  "publishedAt": "2026-12-05T09:12:31.107Z",
   "channels": [
     {
       "number": 2,
@@ -240,7 +240,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1969,
-      "totalDuration": 1833.13,
+      "totalDuration": 1754.76,
       "items": [
         {
           "kind": "card",
@@ -364,16 +364,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969-17/1969-17.mp4",
+          "src": "https://archive.org/download/1969CommercialForNP27/1969%20Commercial%20for%20NP-27.mp4",
           "start": 0,
-          "duration": 108.6,
-          "title": "1969 17",
+          "duration": 30.23,
+          "title": "1969 commercial for NP-27",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969-17"
+          "credit": "archive.org/details/1969CommercialForNP27"
         },
         {
           "kind": "card",
@@ -3143,19 +3143,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -3166,6 +3153,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3237,19 +3237,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -3260,6 +3247,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3323,19 +3323,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -3346,6 +3333,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3409,19 +3409,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -3432,6 +3419,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "card",
