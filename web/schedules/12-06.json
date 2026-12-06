@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-06",
   "title": "This Day in History — December 6",
-  "publishedAt": "2026-12-05T09:12:31.107Z",
+  "publishedAt": "2026-12-06T09:10:03.974Z",
   "channels": [
     {
       "number": 2,
@@ -74,7 +74,7 @@
       "name": "WKTV",
       "tagline": "Seven on your dial",
       "year": 1967,
-      "totalDuration": 1978.551,
+      "totalDuration": 1980.371,
       "items": [
         {
           "kind": "card",
@@ -115,29 +115,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/libbys1967/libbys1967.mp4",
+          "src": "https://archive.org/download/AuntJemimaQuakerOats1967/AuntJemimaQuakerOats1967.mp4",
           "start": 0,
-          "duration": 61.66,
-          "title": "1967 commercial break: Libby's canned foods",
+          "duration": 61.86,
+          "title": "1967 commercial break for Aunt Jemima and Quaker Oats",
           "year": 1967,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/libbys1967"
+          "credit": "archive.org/details/AuntJemimaQuakerOats1967"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TheAvengersRareAbc-tv1967TelevisionCommercialPromo/Avengers01.mp4",
+          "src": "https://archive.org/download/Castoria1967/Castoria1967.mp4",
           "start": 0,
-          "duration": 157.82,
-          "title": "The Avengers: rare ABC-TV 1967 television commercial promo",
+          "duration": 29.34,
+          "title": "1967 commercial: Fletcher's Castoria",
           "year": 1967,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TheAvengersRareAbc-tv1967TelevisionCommercialPromo"
+          "credit": "archive.org/details/Castoria1967"
         },
         {
           "kind": "video",
@@ -162,29 +162,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Classic1967CommercialForChevyIiNova/Chevy2Nova_512kb.mp4",
+          "src": "https://archive.org/download/TheAvengersRareAbc-tv1967TelevisionCommercialPromo/Avengers01.mp4",
           "start": 0,
-          "duration": 60.53,
-          "title": "Classic 1967 commercial for Chevy II Nova",
+          "duration": 157.82,
+          "title": "The Avengers: rare ABC-TV 1967 television commercial promo",
           "year": 1967,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Classic1967CommercialForChevyIiNova"
+          "credit": "archive.org/details/TheAvengersRareAbc-tv1967TelevisionCommercialPromo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/joyland-brief-clips/Joyland-BriefClips.mp4",
+          "src": "https://archive.org/download/ClassicCommercialForpussInBootsCatFood1967/CatFood1967_512kb.mp4",
           "start": 0,
-          "duration": 64,
-          "title": "Joyland Amusement Park, Wichita 1960s 16mm footage",
+          "duration": 30.9,
+          "title": "Classic commercial for Puss in Boots cat food",
           "year": 1967,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/joyland-brief-clips"
+          "credit": "archive.org/details/ClassicCommercialForpussInBootsCatFood1967"
         },
         {
           "kind": "video",
@@ -201,29 +201,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1967LMCigarettes/1967%20L%26M%20Cigarettes.mp4",
+          "src": "https://archive.org/download/joyland-brief-clips/Joyland-BriefClips.mp4",
           "start": 0,
-          "duration": 29.64,
-          "title": "L&M Menthol Cigarettes",
+          "duration": 64,
+          "title": "Joyland Amusement Park, Wichita 1960s 16mm footage",
           "year": 1967,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1967LMCigarettes"
+          "credit": "archive.org/details/joyland-brief-clips"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MaxwellhouseInstantCoffee1967/MaxwellhouseInstantCoffee1967.mp4",
+          "src": "https://archive.org/download/BreezeDetergentLuxLiquid1967/BreezeDetergentLuxLiquid1967.mp4",
           "start": 0,
-          "duration": 29.66,
-          "title": "1967 commercial for Maxwell House Instant Coffee",
+          "duration": 61.21,
+          "title": "1967 commercial break: Breeze Detergent, Lux dishwashing liquid",
           "year": 1967,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MaxwellhouseInstantCoffee1967"
+          "credit": "archive.org/details/BreezeDetergentLuxLiquid1967"
         },
         {
           "kind": "card",
@@ -240,7 +240,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1969,
-      "totalDuration": 1754.76,
+      "totalDuration": 1713.05,
       "items": [
         {
           "kind": "card",
@@ -286,16 +286,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForRaidFlyingInsectKiller/1969%20Commercial%20for%20Raid%20Flying%20Insect%20Killer.mp4",
+          "src": "https://archive.org/download/1969-16/1969-16.mp4",
           "start": 0,
-          "duration": 39.84,
-          "title": "1969 commercial for Raid Flying Insect Killer",
+          "duration": 30.6,
+          "title": "1969 16",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969CommercialForRaidFlyingInsectKiller"
+          "credit": "archive.org/details/1969-16"
         },
         {
           "kind": "video",
@@ -312,29 +312,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForUnguentine/1969%20Commercial%20for%20Unguentine.mp4",
+          "src": "https://archive.org/download/Colgate1969/Colgate1969.mp4",
           "start": 0,
-          "duration": 29.85,
-          "title": "1969 commercial for Unguentine",
+          "duration": 29.03,
+          "title": "1969 commercial for Colgate toothpaste with MFP",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969CommercialForUnguentine"
+          "credit": "archive.org/details/Colgate1969"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969BarbieAndFriends/1969%20Barbie%20and%20Friends.mp4",
+          "src": "https://archive.org/download/1969-commercial-for-fab-detergent/1969%20commercial%20for%20Fab%20detergent.mp4",
           "start": 0,
-          "duration": 60.46,
-          "title": "Barbie & Friends dolls with Maureen McCormick",
+          "duration": 30.04,
+          "title": "1969 commercial for Fab detergent",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969BarbieAndFriends"
+          "credit": "archive.org/details/1969-commercial-for-fab-detergent"
         },
         {
           "kind": "video",
@@ -351,29 +351,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969-commercial-for-aerowax/1969%20commercial%20for%20Aerowax.mp4",
+          "src": "https://archive.org/download/1969-commercial-for-tegrin-shampoo/1969%20commercial%20for%20Tegrin%20shampoo.mp4",
           "start": 0,
-          "duration": 30.42,
-          "title": "1969 commercial for Aerowax",
+          "duration": 29.57,
+          "title": "1969 commercial for Tegrin shampoo",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969-commercial-for-aerowax"
+          "credit": "archive.org/details/1969-commercial-for-tegrin-shampoo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1969CommercialForNP27/1969%20Commercial%20for%20NP-27.mp4",
+          "src": "https://archive.org/download/1969CommercialForUnguentine/1969%20Commercial%20for%20Unguentine.mp4",
           "start": 0,
-          "duration": 30.23,
-          "title": "1969 commercial for NP-27",
+          "duration": 29.85,
+          "title": "1969 commercial for Unguentine",
           "year": 1969,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1969CommercialForNP27"
+          "credit": "archive.org/details/1969CommercialForUnguentine"
         },
         {
           "kind": "card",
@@ -390,7 +390,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1971,
-      "totalDuration": 534.86,
+      "totalDuration": 504.35,
       "items": [
         {
           "kind": "card",
@@ -436,16 +436,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0119681971/VirginiaSlims_01.mp4",
+          "src": "https://archive.org/download/1970sAmericanExpressWithMelBlanc/1970s%20American%20Express%20with%20Mel%20Blanc.mp4",
           "start": 0,
-          "duration": 60.22,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 01 / 1968-1971",
+          "duration": 29.71,
+          "title": "1970s American Express With Mel Blanc",
           "year": 1971,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0119681971"
+          "credit": "archive.org/details/1970sAmericanExpressWithMelBlanc"
         },
         {
           "kind": "card",
@@ -462,7 +462,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1973,
-      "totalDuration": 6506.662,
+      "totalDuration": 6066.882,
       "items": [
         {
           "kind": "card",
@@ -503,29 +503,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-esso/1973%20commercial%20for%20Esso.mp4",
+          "src": "https://archive.org/download/1973-commercial-for-trans-australia-airlines-taa/1973%20commercial%20for%20Trans%20Australia%20Airlines%20(TAA).mp4",
           "start": 0,
-          "duration": 61.1,
-          "title": "1973 commercial for Esso",
+          "duration": 63.82,
+          "title": "1973 commercial for Trans Australia Airlines (TAA)",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-esso"
+          "credit": "archive.org/details/1973-commercial-for-trans-australia-airlines-taa"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-colvan-potato-chips/1973%20commercial%20for%20Colvan%20potato%20chips.mp4",
+          "src": "https://archive.org/download/1973-arco-commercial-noahs-ark-toy-promotion/1973%20ARCO%20Commercial%20-%20Noah's%20Ark%20Toy%20Promotion%20-.mp4",
           "start": 0,
-          "duration": 159.92,
-          "title": "1973 commercial for Colvan potato chips",
+          "duration": 29.89,
+          "title": "1973 ARCO Commercial Noah's Ark Toy Promotion",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-colvan-potato-chips"
+          "credit": "archive.org/details/1973-arco-commercial-noahs-ark-toy-promotion"
         },
         {
           "kind": "video",
@@ -563,16 +563,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-arco-commercial-noahs-ark-toy-promotion/1973%20ARCO%20Commercial%20-%20Noah's%20Ark%20Toy%20Promotion%20-.mp4",
+          "src": "https://archive.org/download/1973-commercial-for-brockhoff-chocolate-royals/1973%20commercial%20for%20Brockhoff%20Chocolate%20Royals.mp4",
           "start": 0,
-          "duration": 29.89,
-          "title": "1973 ARCO Commercial Noah's Ark Toy Promotion",
+          "duration": 32.24,
+          "title": "1973 commercial for Brockhoff Chocolate Royals",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-arco-commercial-noahs-ark-toy-promotion"
+          "credit": "archive.org/details/1973-commercial-for-brockhoff-chocolate-royals"
         },
         {
           "kind": "video",
@@ -597,16 +597,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-trans-australia-airlines-taa/1973%20commercial%20for%20Trans%20Australia%20Airlines%20(TAA).mp4",
+          "src": "https://archive.org/download/1973-commercial-for-western-star-butter/1973%20commercial%20for%20Western%20Star%20butter.mp4",
           "start": 0,
-          "duration": 63.82,
-          "title": "1973 commercial for Trans Australia Airlines (TAA)",
+          "duration": 31.37,
+          "title": "1973 commercial for Western Star Butter",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-trans-australia-airlines-taa"
+          "credit": "archive.org/details/1973-commercial-for-western-star-butter"
         },
         {
           "kind": "video",
@@ -644,29 +644,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-esso/1973%20commercial%20for%20Esso.mp4",
+          "src": "https://archive.org/download/1973-commercial-for-trans-australia-airlines-taa/1973%20commercial%20for%20Trans%20Australia%20Airlines%20(TAA).mp4",
           "start": 0,
-          "duration": 61.1,
-          "title": "1973 commercial for Esso",
+          "duration": 63.82,
+          "title": "1973 commercial for Trans Australia Airlines (TAA)",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-esso"
+          "credit": "archive.org/details/1973-commercial-for-trans-australia-airlines-taa"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-colvan-potato-chips/1973%20commercial%20for%20Colvan%20potato%20chips.mp4",
+          "src": "https://archive.org/download/1973-arco-commercial-noahs-ark-toy-promotion/1973%20ARCO%20Commercial%20-%20Noah's%20Ark%20Toy%20Promotion%20-.mp4",
           "start": 0,
-          "duration": 159.92,
-          "title": "1973 commercial for Colvan potato chips",
+          "duration": 29.89,
+          "title": "1973 ARCO Commercial Noah's Ark Toy Promotion",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-colvan-potato-chips"
+          "credit": "archive.org/details/1973-arco-commercial-noahs-ark-toy-promotion"
         },
         {
           "kind": "video",
@@ -704,16 +704,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-arco-commercial-noahs-ark-toy-promotion/1973%20ARCO%20Commercial%20-%20Noah's%20Ark%20Toy%20Promotion%20-.mp4",
+          "src": "https://archive.org/download/1973-commercial-for-brockhoff-chocolate-royals/1973%20commercial%20for%20Brockhoff%20Chocolate%20Royals.mp4",
           "start": 0,
-          "duration": 29.89,
-          "title": "1973 ARCO Commercial Noah's Ark Toy Promotion",
+          "duration": 32.24,
+          "title": "1973 commercial for Brockhoff Chocolate Royals",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-arco-commercial-noahs-ark-toy-promotion"
+          "credit": "archive.org/details/1973-commercial-for-brockhoff-chocolate-royals"
         },
         {
           "kind": "video",
@@ -738,16 +738,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-trans-australia-airlines-taa/1973%20commercial%20for%20Trans%20Australia%20Airlines%20(TAA).mp4",
+          "src": "https://archive.org/download/1973-commercial-for-western-star-butter/1973%20commercial%20for%20Western%20Star%20butter.mp4",
           "start": 0,
-          "duration": 63.82,
-          "title": "1973 commercial for Trans Australia Airlines (TAA)",
+          "duration": 31.37,
+          "title": "1973 commercial for Western Star Butter",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-trans-australia-airlines-taa"
+          "credit": "archive.org/details/1973-commercial-for-western-star-butter"
         },
         {
           "kind": "video",
@@ -785,29 +785,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-esso/1973%20commercial%20for%20Esso.mp4",
+          "src": "https://archive.org/download/1973-commercial-for-trans-australia-airlines-taa/1973%20commercial%20for%20Trans%20Australia%20Airlines%20(TAA).mp4",
           "start": 0,
-          "duration": 61.1,
-          "title": "1973 commercial for Esso",
+          "duration": 63.82,
+          "title": "1973 commercial for Trans Australia Airlines (TAA)",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-esso"
+          "credit": "archive.org/details/1973-commercial-for-trans-australia-airlines-taa"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-colvan-potato-chips/1973%20commercial%20for%20Colvan%20potato%20chips.mp4",
+          "src": "https://archive.org/download/1973-arco-commercial-noahs-ark-toy-promotion/1973%20ARCO%20Commercial%20-%20Noah's%20Ark%20Toy%20Promotion%20-.mp4",
           "start": 0,
-          "duration": 159.92,
-          "title": "1973 commercial for Colvan potato chips",
+          "duration": 29.89,
+          "title": "1973 ARCO Commercial Noah's Ark Toy Promotion",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-colvan-potato-chips"
+          "credit": "archive.org/details/1973-arco-commercial-noahs-ark-toy-promotion"
         },
         {
           "kind": "video",
@@ -837,16 +837,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-arco-commercial-noahs-ark-toy-promotion/1973%20ARCO%20Commercial%20-%20Noah's%20Ark%20Toy%20Promotion%20-.mp4",
+          "src": "https://archive.org/download/1973-commercial-for-brockhoff-chocolate-royals/1973%20commercial%20for%20Brockhoff%20Chocolate%20Royals.mp4",
           "start": 0,
-          "duration": 29.89,
-          "title": "1973 ARCO Commercial Noah's Ark Toy Promotion",
+          "duration": 32.24,
+          "title": "1973 commercial for Brockhoff Chocolate Royals",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-arco-commercial-noahs-ark-toy-promotion"
+          "credit": "archive.org/details/1973-commercial-for-brockhoff-chocolate-royals"
         },
         {
           "kind": "card",
@@ -863,7 +863,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1977,
-      "totalDuration": 2060.44,
+      "totalDuration": 2087.98,
       "items": [
         {
           "kind": "card",
@@ -904,29 +904,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TheHardyBoysNancyDrewMysteriesPromo/The%20Hardy%20Boys-Nancy%20Drew%20Mysteries%20promo.mp4",
+          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
           "start": 0,
-          "duration": 30.77,
-          "title": "The Hardy Boys/Nancy Drew Mysteries promo",
+          "duration": 21.49,
+          "title": "The Easter Bunny's Comin' To Town promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TheHardyBoysNancyDrewMysteriesPromo"
+          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/classic-atari-2600-commercials-from-the-80s-segment-0-x-264-002/Classic%20Atari%202600%20Commercials%20From%20the%20-80s_Segment_0_x264_002.mp4",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
           "start": 0,
-          "duration": 30.62,
-          "title": "Atari Commercials P2",
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/classic-atari-2600-commercials-from-the-80s-segment-0-x-264-002"
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "video",
@@ -951,16 +951,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DigibarnXeroxMonksTvCommercial1977/XEROXMonks_KoreyKay_512kb.mp4",
+          "src": "https://archive.org/download/1977GentlemenPreferHanesPantyhose/1977%20Gentlemen%20Prefer%20Hanes%20Pantyhose.mp4",
           "start": 0,
-          "duration": 60.33,
-          "title": "Digibarn: Xerox Monks TV Commercial",
+          "duration": 29.62,
+          "title": "Hanes Pantyhose",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DigibarnXeroxMonksTvCommercial1977"
+          "credit": "archive.org/details/1977GentlemenPreferHanesPantyhose"
         },
         {
           "kind": "video",
@@ -990,29 +990,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
+          "src": "https://archive.org/download/DigibarnXeroxMonksTvCommercial1977/XEROXMonks_KoreyKay_512kb.mp4",
           "start": 0,
-          "duration": 21.49,
-          "title": "The Easter Bunny's Comin' To Town promo",
+          "duration": 60.33,
+          "title": "Digibarn: Xerox Monks TV Commercial",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
+          "credit": "archive.org/details/DigibarnXeroxMonksTvCommercial1977"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
+          "src": "https://archive.org/download/1977SingerSewingMachinesWithDebbieReynolds/1977%20Singer%20Sewing%20Machines%20with%20Debbie%20Reynolds.mp4",
           "start": 0,
-          "duration": 31.27,
-          "title": "US Savings Bonds: The Ant & The Grasshopper",
+          "duration": 30.58,
+          "title": "Singer Sewing Machines sale with Debbie Reynolds",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
+          "credit": "archive.org/details/1977SingerSewingMachinesWithDebbieReynolds"
         },
         {
           "kind": "card",
@@ -1367,7 +1367,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1982,
-      "totalDuration": 6437.551,
+      "totalDuration": 6577.621,
       "items": [
         {
           "kind": "card",
@@ -1408,19 +1408,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/WizardOfOdysseyCommercials/02_wizard_pete.mp4",
-          "start": 0,
-          "duration": 30.43,
-          "title": "Wizard of Odyssey Commercials",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/WizardOfOdysseyCommercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
           "duration": 42.68,
@@ -1431,6 +1418,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/BottledMilk1982"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
+          "start": 0,
+          "duration": 10.84,
+          "title": "1982 commercial: Computer Fair",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/ComputerFair1982"
         },
         {
           "kind": "video",
@@ -1455,29 +1455,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
+          "src": "https://archive.org/download/WizardOfOdysseyCommercials/02_wizard_pete.mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Atari Computers commercial (USA, 1982)",
+          "duration": 30.43,
+          "title": "Wizard of Odyssey Commercials",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AtariComputers_Feb8_1982"
+          "credit": "archive.org/details/WizardOfOdysseyCommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
+          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
+          "duration": 150.37,
+          "title": "MAGI Synthavision Demo Reel 1982",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/cleanjapan82"
+          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
         },
         {
           "kind": "video",
@@ -1494,16 +1494,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -1549,19 +1549,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/WizardOfOdysseyCommercials/02_wizard_pete.mp4",
-          "start": 0,
-          "duration": 30.43,
-          "title": "Wizard of Odyssey Commercials",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/WizardOfOdysseyCommercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
           "duration": 42.68,
@@ -1572,6 +1559,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/BottledMilk1982"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
+          "start": 0,
+          "duration": 10.84,
+          "title": "1982 commercial: Computer Fair",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/ComputerFair1982"
         },
         {
           "kind": "video",
@@ -1596,29 +1596,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
+          "src": "https://archive.org/download/WizardOfOdysseyCommercials/02_wizard_pete.mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Atari Computers commercial (USA, 1982)",
+          "duration": 30.43,
+          "title": "Wizard of Odyssey Commercials",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AtariComputers_Feb8_1982"
+          "credit": "archive.org/details/WizardOfOdysseyCommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
+          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
+          "duration": 150.37,
+          "title": "MAGI Synthavision Demo Reel 1982",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/cleanjapan82"
+          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
         },
         {
           "kind": "video",
@@ -1643,16 +1643,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -1690,19 +1690,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/WizardOfOdysseyCommercials/02_wizard_pete.mp4",
-          "start": 0,
-          "duration": 30.43,
-          "title": "Wizard of Odyssey Commercials",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/WizardOfOdysseyCommercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
           "duration": 42.68,
@@ -1713,6 +1700,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/BottledMilk1982"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
+          "start": 0,
+          "duration": 10.84,
+          "title": "1982 commercial: Computer Fair",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/ComputerFair1982"
         },
         {
           "kind": "video",
@@ -1737,29 +1737,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
+          "src": "https://archive.org/download/WizardOfOdysseyCommercials/02_wizard_pete.mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Atari Computers commercial (USA, 1982)",
+          "duration": 30.43,
+          "title": "Wizard of Odyssey Commercials",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AtariComputers_Feb8_1982"
+          "credit": "archive.org/details/WizardOfOdysseyCommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
+          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "日本テレビクリーンジャパン CM/Nippon TV Clean Japan PSA",
+          "duration": 150.37,
+          "title": "MAGI Synthavision Demo Reel 1982",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/cleanjapan82"
+          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
         },
         {
           "kind": "video",
@@ -1776,16 +1776,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -2662,7 +2662,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1994,
-      "totalDuration": 6550.919,
+      "totalDuration": 6966.339,
       "items": [
         {
           "kind": "card",
@@ -2716,16 +2716,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
+          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
+          "duration": 111.2,
+          "title": "Fox December 1994 Commercial Collection",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
+          "credit": "archive.org/details/90s-commercials-1994480p_202303"
         },
         {
           "kind": "video",
@@ -2750,19 +2750,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
-          "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
           "duration": 61.65,
@@ -2773,6 +2760,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "start": 0,
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
         },
         {
           "kind": "video",
@@ -2789,6 +2789,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "start": 0,
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/31_20200125"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
           "start": 0,
           "duration": 30.12,
@@ -2799,19 +2812,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
         },
         {
           "kind": "card",
@@ -2844,16 +2844,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
           "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
+          "duration": 111.2,
+          "title": "Fox December 1994 Commercial Collection",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+          "credit": "archive.org/details/90s-commercials-1994480p_202303"
         },
         {
           "kind": "video",
@@ -2891,29 +2891,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
-          "duration": 30.12,
-          "title": "VHS Commercial: CIVIC DENTAL",
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
+          "credit": "archive.org/details/31_20200125"
         },
         {
           "kind": "video",
@@ -2938,29 +2938,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
           "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
+          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
           "start": 0,
-          "duration": 61.65,
-          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
+          "duration": 111.2,
+          "title": "Fox December 1994 Commercial Collection",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+          "credit": "archive.org/details/90s-commercials-1994480p_202303"
         },
         {
           "kind": "video",
@@ -2985,29 +2985,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
-          "duration": 30.12,
-          "title": "VHS Commercial: CIVIC DENTAL",
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
         },
         {
           "kind": "video",
@@ -3032,42 +3032,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
-          "start": 0,
-          "duration": 61.65,
-          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Lakeside_Elementary_Holiday_Show_-_Around_the_World_at_Holiday_Time_-_December_6_1994/Lakeside_Elementary_Holiday_Show_-_Around_the_World_at_Holiday_Time_-_December_6_1994.mp4",
-          "start": 3196.4,
-          "duration": 639.28,
-          "title": "Lakeside Elementary Holiday Show: Around the World at Holiday Time - December 6, 1994",
-          "year": 1994,
-          "airDate": "1994-12-06",
-          "category": "program",
-          "part": 6,
-          "parts": 6,
-          "credit": "archive.org/details/Lakeside_Elementary_Holiday_Show_-_Around_the_World_at_Holiday_Time_-_December_6_1994"
+          "credit": "archive.org/details/31_20200125"
         },
         {
           "kind": "video",
@@ -3084,16 +3058,42 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-dumb-and-dumber-movie-commercial-1/1994%20Dumb%20and%20Dumber%20Movie%20Commercial%20%231.mp4",
+          "src": "https://archive.org/download/Lakeside_Elementary_Holiday_Show_-_Around_the_World_at_Holiday_Time_-_December_6_1994/Lakeside_Elementary_Holiday_Show_-_Around_the_World_at_Holiday_Time_-_December_6_1994.mp4",
+          "start": 3196.4,
+          "duration": 639.28,
+          "title": "Lakeside Elementary Holiday Show: Around the World at Holiday Time - December 6, 1994",
+          "year": 1994,
+          "airDate": "1994-12-06",
+          "category": "program",
+          "part": 6,
+          "parts": 6,
+          "credit": "archive.org/details/Lakeside_Elementary_Holiday_Show_-_Around_the_World_at_Holiday_Time_-_December_6_1994"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "1994 Dumb And Dumber Movie Commercial # 1",
+          "duration": 111.2,
+          "title": "Fox December 1994 Commercial Collection",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-dumb-and-dumber-movie-commercial-1"
+          "credit": "archive.org/details/90s-commercials-1994480p_202303"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
+          "start": 0,
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "card",
@@ -3110,7 +3110,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1999,
-      "totalDuration": 4235.452,
+      "totalDuration": 4221.652,
       "items": [
         {
           "kind": "card",
@@ -3143,19 +3143,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
           "duration": 60.12,
@@ -3166,6 +3153,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "TDK - Woman",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -3190,19 +3190,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
-          "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
           "start": 0,
           "duration": 12.33,
@@ -3213,6 +3200,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/s2whose"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "start": 0,
+          "duration": 56.53,
+          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CNBoyGirlBoyGirl"
         },
         {
           "kind": "video",
@@ -3237,16 +3237,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "src": "https://archive.org/download/0116-200102_202201/0116_200308.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
+          "duration": 30.6,
+          "title": "1999 japanese toonami commercials",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
+          "credit": "archive.org/details/0116-200102_202201"
         },
         {
           "kind": "video",
@@ -3276,16 +3276,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "duration": 14.88,
+          "title": "TDK - Woman",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -3323,29 +3323,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
+          "duration": 56.53,
+          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
+          "credit": "archive.org/details/CNBoyGirlBoyGirl"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/0116-200102_202201/0116_200308.mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 30.6,
+          "title": "1999 japanese toonami commercials",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/0116-200102_202201"
         },
         {
           "kind": "video",
@@ -3370,42 +3370,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
-          "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/s2whose"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1999-12-06/1999%2012%2006.mp4",
-          "start": 1111.333,
-          "duration": 555.667,
-          "title": "EastEnders 6th December 1999",
-          "year": 1999,
-          "airDate": "1999-12-06",
-          "category": "program",
-          "part": 3,
-          "parts": 3,
-          "credit": "archive.org/details/1999-12-06"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3422,16 +3396,42 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/1999-12-06/1999%2012%2006.mp4",
+          "start": 1111.333,
+          "duration": 555.667,
+          "title": "EastEnders 6th December 1999",
+          "year": 1999,
+          "airDate": "1999-12-06",
+          "category": "program",
+          "part": 3,
+          "parts": 3,
+          "credit": "archive.org/details/1999-12-06"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 12.33,
+          "title": "Whose Line Is It Anyway (Season 2)",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/s2whose"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "start": 0,
+          "duration": 56.53,
+          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CNBoyGirlBoyGirl"
         },
         {
           "kind": "card",
