@@ -3,69 +3,69 @@
   "target": "web",
   "date": "12-07",
   "title": "This Day in History — December 7",
-  "publishedAt": "2026-12-06T09:11:33.920Z",
+  "publishedAt": "2026-12-07T09:11:31.945Z",
   "channels": [
     {
       "number": 2,
       "name": "WTDI",
       "tagline": "Your window to yesterday",
-      "year": 1963,
-      "totalDuration": 769.75,
+      "year": 1961,
+      "totalDuration": 492.9,
       "items": [
         {
           "kind": "card",
           "style": "station-id",
           "duration": 8,
           "title": "WTDI · CHANNEL 2",
-          "text": "Good evening. It's December 7, 1963. Stay tuned.",
-          "year": 1963
+          "text": "Good evening. It's December 7, 1961. Stay tuned.",
+          "year": 1961
         },
         {
           "kind": "card",
           "style": "headline",
           "duration": 10,
-          "title": "December 7, 1963",
-          "text": "Instant replay makes its debut during the Army-Navy football game in Philadelphia, Pennsylvania, United States.",
-          "year": 1963
+          "title": "December 7, 1961",
+          "text": "Died today: Herbert Pitman, British sailor, third officer of RMS Titanic (born 1877)",
+          "year": 1961
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/e_history_StreamRoot_DH_0446_19631207_01/e_history_StreamRoot_DH_0446_19631207_01.mp4",
+          "src": "https://archive.org/download/Televisi1961/Televisi1961.mp4",
           "start": 0,
-          "duration": 622.66,
-          "title": "In Korean: 대한뉴스 제 446호 존 F. 케네디 대통령의 서거 당시 모습과 장례식 실황. -11월 22일, 케네디…",
-          "year": 1963,
-          "airDate": "1963-12-07",
+          "duration": 346.68,
+          "title": "Television Remote Control (Tuner)",
+          "year": 1961,
+          "airDate": "1961-12-07",
           "category": "program",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/e_history_StreamRoot_DH_0446_19631207_01"
+          "credit": "archive.org/details/Televisi1961"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ChexMates1963/Chex-Mates1963.mp4",
+          "src": "https://archive.org/download/AmericanDairyAssociationButter/American-Dairy-Association_butter.mp4",
           "start": 0,
-          "duration": 61.83,
-          "title": "1963 commercial for Chex Mates",
-          "year": 1963,
+          "duration": 59.63,
+          "title": "American Dairy Association butter commercial",
+          "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ChexMates1963"
+          "credit": "archive.org/details/AmericanDairyAssociationButter"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MurielCigars1963Ad6/MurielCigars1963-ad6.mp4",
+          "src": "https://archive.org/download/1960sCommercialForBrunswickBowling/BrunsWickBowling1961_512kb.mp4",
           "start": 0,
-          "duration": 59.26,
-          "title": "1963 commercial: Muriel cigars (Ad 6)",
-          "year": 1963,
+          "duration": 60.59,
+          "title": "1960s commercial for Brunswick Bowling",
+          "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MurielCigars1963Ad6"
+          "credit": "archive.org/details/1960sCommercialForBrunswickBowling"
         },
         {
           "kind": "card",
@@ -73,7 +73,7 @@
           "duration": 8,
           "title": "That concludes our broadcast day",
           "text": "WTDI thanks you for watching. Our programming will now repeat.",
-          "year": 1963
+          "year": 1961
         }
       ]
     },
@@ -82,7 +82,7 @@
       "name": "WKTV",
       "tagline": "Seven on your dial",
       "year": 1965,
-      "totalDuration": 5557.112,
+      "totalDuration": 5476.392,
       "items": [
         {
           "kind": "card",
@@ -123,19 +123,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1965CommercialstheFbiGleemToothpasteCamaySoap/ABCGleemCamay_512kb.mp4",
-          "start": 0,
-          "duration": 84.02,
-          "title": "1965 Commercials (''The FBI'', Gleem Toothpaste, Camay Soap)",
-          "year": 1965,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1965CommercialstheFbiGleemToothpasteCamaySoap"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1965CommercialForRinseAway/RinseAway1965.mp4",
           "start": 0,
           "duration": 60.05,
@@ -146,6 +133,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1965CommercialForRinseAway"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1965-corning-ware-dishes/1965%20Corning%20Ware%20Dishes.mp4",
+          "start": 0,
+          "duration": 59.26,
+          "title": "1965 Corning Ware Dishes Commercial",
+          "year": 1965,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1965-corning-ware-dishes"
         },
         {
           "kind": "video",
@@ -170,16 +170,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Promo_F_Troop_ABC-TV_1965_Tuesday_night/Promo_F_Troop_ABC-TV_1965_Tuesday_night_512kb.mp4",
+          "src": "https://archive.org/download/NoxzemaASkinCleanserCommercialcirca1965/Noxzema1965_512kb.mp4",
           "start": 0,
-          "duration": 59.86,
-          "title": "Promo F Troop ABC-TV 1965 Tuesday night",
+          "duration": 61.49,
+          "title": "Noxzema skin cleanser commercial (Circa 1965)",
           "year": 1965,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Promo_F_Troop_ABC-TV_1965_Tuesday_night"
+          "credit": "archive.org/details/NoxzemaASkinCleanserCommercialcirca1965"
         },
         {
           "kind": "video",
@@ -217,29 +217,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/NoxzemaASkinCleanserCommercialcirca1965/Noxzema1965_512kb.mp4",
+          "src": "https://archive.org/download/Promo_Honey_West_ABC-TV_1965_Friday_night/Promo_Honey_West_ABC-TV_1965_Friday_night_512kb.mp4",
           "start": 0,
-          "duration": 61.49,
-          "title": "Noxzema skin cleanser commercial (Circa 1965)",
+          "duration": 59.56,
+          "title": "Promo Honey West ABC-TV 1965 Friday night",
           "year": 1965,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/NoxzemaASkinCleanserCommercialcirca1965"
+          "credit": "archive.org/details/Promo_Honey_West_ABC-TV_1965_Friday_night"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Classic1965CommercialForArridDeodorant/Arrid_deodorant_512kb.mp4",
+          "src": "https://archive.org/download/PureOil1965/PureOil1965.mp4",
           "start": 0,
-          "duration": 64,
-          "title": "Classic 1965 Commercial for Arrid Deodorant",
+          "duration": 61.08,
+          "title": "Classic commercial for Pure Oil",
           "year": 1965,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Classic1965CommercialForArridDeodorant"
+          "credit": "archive.org/details/PureOil1965"
         },
         {
           "kind": "video",
@@ -264,19 +264,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1965CommercialstheFbiGleemToothpasteCamaySoap/ABCGleemCamay_512kb.mp4",
-          "start": 0,
-          "duration": 84.02,
-          "title": "1965 Commercials (''The FBI'', Gleem Toothpaste, Camay Soap)",
-          "year": 1965,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1965CommercialstheFbiGleemToothpasteCamaySoap"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1965CommercialForRinseAway/RinseAway1965.mp4",
           "start": 0,
           "duration": 60.05,
@@ -287,6 +274,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1965CommercialForRinseAway"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1965-corning-ware-dishes/1965%20Corning%20Ware%20Dishes.mp4",
+          "start": 0,
+          "duration": 59.26,
+          "title": "1965 Corning Ware Dishes Commercial",
+          "year": 1965,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1965-corning-ware-dishes"
         },
         {
           "kind": "video",
@@ -311,16 +311,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Promo_F_Troop_ABC-TV_1965_Tuesday_night/Promo_F_Troop_ABC-TV_1965_Tuesday_night_512kb.mp4",
+          "src": "https://archive.org/download/NoxzemaASkinCleanserCommercialcirca1965/Noxzema1965_512kb.mp4",
           "start": 0,
-          "duration": 59.86,
-          "title": "Promo F Troop ABC-TV 1965 Tuesday night",
+          "duration": 61.49,
+          "title": "Noxzema skin cleanser commercial (Circa 1965)",
           "year": 1965,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Promo_F_Troop_ABC-TV_1965_Tuesday_night"
+          "credit": "archive.org/details/NoxzemaASkinCleanserCommercialcirca1965"
         },
         {
           "kind": "video",
@@ -358,29 +358,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/NoxzemaASkinCleanserCommercialcirca1965/Noxzema1965_512kb.mp4",
+          "src": "https://archive.org/download/Promo_Honey_West_ABC-TV_1965_Friday_night/Promo_Honey_West_ABC-TV_1965_Friday_night_512kb.mp4",
           "start": 0,
-          "duration": 61.49,
-          "title": "Noxzema skin cleanser commercial (Circa 1965)",
+          "duration": 59.56,
+          "title": "Promo Honey West ABC-TV 1965 Friday night",
           "year": 1965,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/NoxzemaASkinCleanserCommercialcirca1965"
+          "credit": "archive.org/details/Promo_Honey_West_ABC-TV_1965_Friday_night"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Classic1965CommercialForArridDeodorant/Arrid_deodorant_512kb.mp4",
+          "src": "https://archive.org/download/PureOil1965/PureOil1965.mp4",
           "start": 0,
-          "duration": 64,
-          "title": "Classic 1965 Commercial for Arrid Deodorant",
+          "duration": 61.08,
+          "title": "Classic commercial for Pure Oil",
           "year": 1965,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Classic1965CommercialForArridDeodorant"
+          "credit": "archive.org/details/PureOil1965"
         },
         {
           "kind": "video",
@@ -397,19 +397,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1965CommercialstheFbiGleemToothpasteCamaySoap/ABCGleemCamay_512kb.mp4",
-          "start": 0,
-          "duration": 84.02,
-          "title": "1965 Commercials (''The FBI'', Gleem Toothpaste, Camay Soap)",
-          "year": 1965,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1965CommercialstheFbiGleemToothpasteCamaySoap"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1965CommercialForRinseAway/RinseAway1965.mp4",
           "start": 0,
           "duration": 60.05,
@@ -420,6 +407,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1965CommercialForRinseAway"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1965-corning-ware-dishes/1965%20Corning%20Ware%20Dishes.mp4",
+          "start": 0,
+          "duration": 59.26,
+          "title": "1965 Corning Ware Dishes Commercial",
+          "year": 1965,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1965-corning-ware-dishes"
         },
         {
           "kind": "card",
@@ -436,7 +436,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1968,
-      "totalDuration": 512.58,
+      "totalDuration": 561.31,
       "items": [
         {
           "kind": "card",
@@ -461,29 +461,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor011968-1971/VirginiaSlims_Humor_01.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0819681971/VirginiaSlims_08.mp4",
           "start": 0,
-          "duration": 10.92,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 01 / 1968-1971",
+          "duration": 10.2,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 08 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor011968-1971"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0819681971"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor021968-1971/VirginiaSlims_Humor_02.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0419681971/VirginiaSlims_04.mp4",
           "start": 0,
-          "duration": 10.63,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 02 / 1968-1971",
+          "duration": 60.08,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 04 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor021968-1971"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0419681971"
         },
         {
           "kind": "card",
@@ -916,7 +916,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1974,
-      "totalDuration": 723.58,
+      "totalDuration": 784.26,
       "items": [
         {
           "kind": "card",
@@ -941,29 +941,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pillsbury-commercial/Pillsbury-Commercial.mp4",
+          "src": "https://archive.org/download/1974KleanNShine/1974%20Klean%20n%20Shine.mp4",
           "start": 0,
-          "duration": 32.47,
-          "title": "Pillsbury 02 - Television Commercial, 16mm",
+          "duration": 32.18,
+          "title": "Klean 'n Shine with Florence Henderson",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pillsbury-commercial"
+          "credit": "archive.org/details/1974KleanNShine"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1974-commercial-for-gte/1974%20commercial%20for%20GTE.mp4",
+          "src": "https://archive.org/download/master-charge-commercials/MasterCharge-Commercials.mp4",
           "start": 0,
-          "duration": 31.92,
-          "title": "1974 commercial for GTE",
+          "duration": 92.89,
+          "title": "Master Charge Card - Television Commercial, 16mm",
           "year": 1974,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1974-commercial-for-gte"
+          "credit": "archive.org/details/master-charge-commercials"
         },
         {
           "kind": "card",
@@ -980,7 +980,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1977,
-      "totalDuration": 4166.328,
+      "totalDuration": 4074.128,
       "items": [
         {
           "kind": "card",
@@ -1081,16 +1081,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DigibarnXeroxMonksTvCommercial1977/XEROXMonks_KoreyKay_512kb.mp4",
+          "src": "https://archive.org/download/1977CommercialForArrival/1977%20commercial%20for%20Arrival.mp4",
           "start": 0,
-          "duration": 60.33,
-          "title": "Digibarn: Xerox Monks TV Commercial",
+          "duration": 14.23,
+          "title": "1977 commercial for 'Arrival' by ABBA",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DigibarnXeroxMonksTvCommercial1977"
+          "credit": "archive.org/details/1977CommercialForArrival"
         },
         {
           "kind": "video",
@@ -1222,16 +1222,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DigibarnXeroxMonksTvCommercial1977/XEROXMonks_KoreyKay_512kb.mp4",
+          "src": "https://archive.org/download/1977CommercialForArrival/1977%20commercial%20for%20Arrival.mp4",
           "start": 0,
-          "duration": 60.33,
-          "title": "Digibarn: Xerox Monks TV Commercial",
+          "duration": 14.23,
+          "title": "1977 commercial for 'Arrival' by ABBA",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DigibarnXeroxMonksTvCommercial1977"
+          "credit": "archive.org/details/1977CommercialForArrival"
         },
         {
           "kind": "video",
@@ -1365,16 +1365,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1399,16 +1399,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
           "start": 0,
-          "duration": 30.08,
-          "title": "\"A Little Racy\" starring Lisa Davenport",
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/NissanDavenport"
+          "credit": "archive.org/details/commercials-disney-channel-1983"
         },
         {
           "kind": "video",
@@ -1506,16 +1506,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "video",
@@ -1540,16 +1540,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
           "start": 0,
-          "duration": 30.08,
-          "title": "\"A Little Racy\" starring Lisa Davenport",
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/NissanDavenport"
+          "credit": "archive.org/details/commercials-disney-channel-1983"
         },
         {
           "kind": "video",
@@ -1672,16 +1672,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VictorVCRHQ_1986/VictorVCRHQ_1986.mp4",
+          "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
           "start": 0,
-          "duration": 30.17,
-          "title": "ビクターHiFiステレオビデオ CM/JVC HQ VCR",
+          "duration": 29.85,
+          "title": "1986 commercial for Tony Packard Holden",
           "year": 1986,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VictorVCRHQ_1986"
+          "credit": "archive.org/details/1986-commercial-for-tony-packard-holden"
         },
         {
           "kind": "video",
@@ -1698,6 +1698,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/VictorVCRHQ_1986/VictorVCRHQ_1986.mp4",
+          "start": 0,
+          "duration": 30.17,
+          "title": "ビクターHiFiステレオビデオ CM/JVC HQ VCR",
+          "year": 1986,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/VictorVCRHQ_1986"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/transformers-scramble-city-commercials/Scramble%20City%20Commercials/Scramble%20City%20Points%20Promotion.mp4",
           "start": 0,
           "duration": 15.07,
@@ -1708,19 +1721,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/transformers-scramble-city-commercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1986-commercial-for-tony-packard-holden/1986%20commercial%20for%20Tony%20Packard%20Holden.mp4",
-          "start": 0,
-          "duration": 29.85,
-          "title": "1986 commercial for Tony Packard Holden",
-          "year": 1986,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1986-commercial-for-tony-packard-holden"
         },
         {
           "kind": "video",
@@ -1776,7 +1776,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1989,
-      "totalDuration": 6091.25,
+      "totalDuration": 6091.02,
       "items": [
         {
           "kind": "card",
@@ -1822,16 +1822,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
+          "duration": 29.78,
+          "title": "1989 Nintendo Game Boy Commercial",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
+          "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
         },
         {
           "kind": "card",
@@ -1864,16 +1864,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
           "start": 0,
-          "duration": 29.78,
-          "title": "1989 Nintendo Game Boy Commercial",
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
+          "credit": "archive.org/details/supermariobros3jpcm"
         },
         {
           "kind": "video",
@@ -1903,19 +1903,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
-          "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
-          "year": 1989,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
           "start": 0,
           "duration": 29.78,
@@ -1926,6 +1913,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "start": 0,
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
+          "year": 1989,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/supermariobros3jpcm"
         },
         {
           "kind": "video",
@@ -1963,16 +1963,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
+          "duration": 29.78,
+          "title": "1989 Nintendo Game Boy Commercial",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
+          "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
         },
         {
           "kind": "video",
@@ -1997,16 +1997,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
           "start": 0,
-          "duration": 29.78,
-          "title": "1989 Nintendo Game Boy Commercial",
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
+          "credit": "archive.org/details/supermariobros3jpcm"
         },
         {
           "kind": "video",
@@ -2036,19 +2036,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
-          "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
-          "year": 1989,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
           "start": 0,
           "duration": 29.78,
@@ -2059,6 +2046,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "start": 0,
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
+          "year": 1989,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/supermariobros3jpcm"
         },
         {
           "kind": "video",
@@ -2096,16 +2096,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
+          "duration": 29.78,
+          "title": "1989 Nintendo Game Boy Commercial",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
+          "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
         },
         {
           "kind": "video",
@@ -2130,16 +2130,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
           "start": 0,
-          "duration": 29.78,
-          "title": "1989 Nintendo Game Boy Commercial",
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
+          "credit": "archive.org/details/supermariobros3jpcm"
         },
         {
           "kind": "video",
@@ -2177,19 +2177,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
-          "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
-          "year": 1989,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
           "start": 0,
           "duration": 29.78,
@@ -2200,6 +2187,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "start": 0,
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
+          "year": 1989,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/supermariobros3jpcm"
         },
         {
           "kind": "video",
@@ -2229,16 +2229,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "src": "https://archive.org/download/1989-nintendo-game-boy-commercial/1989%20Nintendo%20GameBoy%20Commercial.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
+          "duration": 29.78,
+          "title": "1989 Nintendo Game Boy Commercial",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
+          "credit": "archive.org/details/1989-nintendo-game-boy-commercial"
         },
         {
           "kind": "card",
@@ -2672,7 +2672,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1994,
-      "totalDuration": 8111.42,
+      "totalDuration": 7803.37,
       "items": [
         {
           "kind": "card",
@@ -2705,16 +2705,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+          "credit": "archive.org/details/31_20200125"
         },
         {
           "kind": "video",
@@ -2752,16 +2752,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
-          "duration": 111.2,
-          "title": "Fox December 1994 Commercial Collection",
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_202303"
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
         },
         {
           "kind": "video",
@@ -2812,16 +2812,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "video",
@@ -2846,29 +2846,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
-          "duration": 61.65,
-          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
           "start": 0,
-          "duration": 111.2,
-          "title": "Fox December 1994 Commercial Collection",
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_202303"
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
         },
         {
           "kind": "video",
@@ -2893,19 +2893,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
-          "start": 0,
-          "duration": 30.12,
-          "title": "VHS Commercial: CIVIC DENTAL",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
           "duration": 30.03,
@@ -2916,6 +2903,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/31_20200125"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
+          "start": 0,
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "video",
@@ -2953,16 +2953,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
           "start": 0,
-          "duration": 61.65,
-          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
         },
         {
           "kind": "video",
@@ -2987,29 +2987,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
-          "duration": 111.2,
-          "title": "Fox December 1994 Commercial Collection",
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_202303"
+          "credit": "archive.org/details/31_20200125"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
-          "duration": 30.12,
-          "title": "VHS Commercial: CIVIC DENTAL",
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "video",
@@ -3034,19 +3034,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/31_20200125/35.mp4",
-          "start": 0,
-          "duration": 30.03,
-          "title": "New Orleans TV Ads and Promos - 1994",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/31_20200125"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
           "duration": 14.95,
@@ -3057,6 +3044,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "start": 0,
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
         },
         {
           "kind": "video",
@@ -3081,6 +3081,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "start": 0,
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/31_20200125"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
           "duration": 61.65,
@@ -3091,19 +3104,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
-          "start": 0,
-          "duration": 111.2,
-          "title": "Fox December 1994 Commercial Collection",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_202303"
         },
         {
           "kind": "video",
@@ -3120,6 +3120,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "start": 0,
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
           "start": 0,
           "duration": 30.12,
@@ -3130,19 +3143,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/31_20200125/35.mp4",
-          "start": 0,
-          "duration": 30.03,
-          "title": "New Orleans TV Ads and Promos - 1994",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/31_20200125"
         },
         {
           "kind": "card",
