@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-09",
   "title": "This Day in History — December 9",
-  "publishedAt": "2026-12-07T09:13:00.642Z",
+  "publishedAt": "2026-12-08T09:10:46.268Z",
   "channels": [
     {
       "number": 2,
@@ -334,7 +334,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1965,
-      "totalDuration": 475.56,
+      "totalDuration": 476.63,
       "items": [
         {
           "kind": "card",
@@ -367,19 +367,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ClassicCommercialPolaroidInstantPhotoCamera1965goodQuality/Polaroid1965_512kb.mp4",
-          "start": 0,
-          "duration": 62.06,
-          "title": "Classic commercial: Polaroid Instant Photo Camera",
-          "year": 1965,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/ClassicCommercialPolaroidInstantPhotoCamera1965goodQuality"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1965Tv-commercialForbrylcreemmensHairGroomingProduct/Brylcreem_512kb.mp4",
           "start": 0,
           "duration": 30.5,
@@ -390,6 +377,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1965Tv-commercialForbrylcreemmensHairGroomingProduct"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1965CommercialFordietDelightCannedFruit/DietDelightCannedFruit1965_512kb.mp4",
+          "start": 0,
+          "duration": 63.13,
+          "title": "1965 commercial for Diet Delight canned fruit",
+          "year": 1965,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1965CommercialFordietDelightCannedFruit"
         },
         {
           "kind": "card",
@@ -422,7 +422,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1972,
-      "totalDuration": 698.76,
+      "totalDuration": 707.14,
       "items": [
         {
           "kind": "card",
@@ -468,16 +468,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/swiss-chalet-salad-dressing-01/SwissChaletSaladDressing-01.mp4",
+          "src": "https://archive.org/download/1972-plymouth-gold-duster-commercial-arthur-godfrey-better-quality/1972%20Plymouth%20Gold%20Duster%20Commercial%20Arthur%20Godfrey%20BETTER%20QUALITY.mp4",
           "start": 0,
-          "duration": 33.37,
-          "title": "Wichita TV Commercial, Swiss Chalet Salad Dressing 01 - 16mm film",
+          "duration": 41.75,
+          "title": "1972 Plymouth Gold Duster Commercial Arthur Godfrey BETTER QUALITY",
           "year": 1972,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/swiss-chalet-salad-dressing-01"
+          "credit": "archive.org/details/1972-plymouth-gold-duster-commercial-arthur-godfrey-better-quality"
         },
         {
           "kind": "card",
@@ -494,7 +494,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1977,
-      "totalDuration": 4139.762,
+      "totalDuration": 4129.302,
       "items": [
         {
           "kind": "card",
@@ -527,29 +527,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
+          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
           "start": 0,
-          "duration": 54,
-          "title": "Eight Is Enough promos",
+          "duration": 31.15,
+          "title": "Purina Puppy Chow with Sterling Holloway",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977EightIsEnoughPromos"
+          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977GoldenGrahamsCereal/1977%20Golden%20Grahams%20Cereal.mp4",
+          "src": "https://archive.org/download/1977CarnationInstantMilkWithVickiLawrence/1977%20Carnation%20Instant%20Milk%20with%20Vicki%20Lawrence.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "Oh, Those Golden Grahams!",
+          "duration": 31.34,
+          "title": "Carnation Instant Milk with Vicki Lawrence",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977GoldenGrahamsCereal"
+          "credit": "archive.org/details/1977CarnationInstantMilkWithVickiLawrence"
         },
         {
           "kind": "video",
@@ -574,29 +574,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977FutureCopThreesCompanyPromo/1977%20Future%20Cop%20Three's%20Company%20promo.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 24.33,
+          "title": "Future Cop/Three's Company promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977FutureCopThreesCompanyPromo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977CarnationInstantMilkWithVickiLawrence/1977%20Carnation%20Instant%20Milk%20with%20Vicki%20Lawrence.mp4",
+          "src": "https://archive.org/download/1977HappyDaysFonzieLovesPinkyPromo/1977%20Happy%20Days-Fonzie%20Loves%20Pinky%20promo.mp4",
           "start": 0,
-          "duration": 31.34,
-          "title": "Carnation Instant Milk with Vicki Lawrence",
+          "duration": 30.62,
+          "title": "Happy Days/Fonzie Loves Pinky promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977CarnationInstantMilkWithVickiLawrence"
+          "credit": "archive.org/details/1977HappyDaysFonzieLovesPinkyPromo"
         },
         {
           "kind": "video",
@@ -621,29 +621,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977SingerSewingMachinesWithDebbieReynolds/1977%20Singer%20Sewing%20Machines%20with%20Debbie%20Reynolds.mp4",
+          "src": "https://archive.org/download/1977AlmondJoyMounds/1977%20Almond%20Joy%20Mounds.mp4",
           "start": 0,
-          "duration": 30.58,
-          "title": "Singer Sewing Machines sale with Debbie Reynolds",
+          "duration": 60.86,
+          "title": "Almond Joy and Mounds Candy Bars",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977SingerSewingMachinesWithDebbieReynolds"
+          "credit": "archive.org/details/1977AlmondJoyMounds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977GentlemenPreferHanesPantyhose/1977%20Gentlemen%20Prefer%20Hanes%20Pantyhose.mp4",
+          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
           "start": 0,
-          "duration": 29.62,
-          "title": "Hanes Pantyhose",
+          "duration": 23.18,
+          "title": "The Boy Scouts Of America",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977GentlemenPreferHanesPantyhose"
+          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
         },
         {
           "kind": "video",
@@ -655,53 +655,6 @@
           "airDate": "1977-12-09",
           "category": "news",
           "part": 4,
-          "parts": 6,
-          "credit": "archive.org/details/WJZ-EYE-002-009"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
-          "start": 0,
-          "duration": 54,
-          "title": "Eight Is Enough promos",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1977EightIsEnoughPromos"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1977GoldenGrahamsCereal/1977%20Golden%20Grahams%20Cereal.mp4",
-          "start": 0,
-          "duration": 30.02,
-          "title": "Oh, Those Golden Grahams!",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1977GoldenGrahamsCereal"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/WJZ-EYE-002-009/WJZ-EYE-002-009.mp4",
-          "start": 2460.227,
-          "duration": 615.057,
-          "title": "Eyewitness News Library: December 9, 1977",
-          "year": 1977,
-          "airDate": "1977-12-09",
-          "category": "news",
-          "part": 5,
           "parts": 6,
           "credit": "archive.org/details/WJZ-EYE-002-009"
         },
@@ -742,6 +695,53 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/WJZ-EYE-002-009/WJZ-EYE-002-009.mp4",
+          "start": 2460.227,
+          "duration": 615.057,
+          "title": "Eyewitness News Library: December 9, 1977",
+          "year": 1977,
+          "airDate": "1977-12-09",
+          "category": "news",
+          "part": 5,
+          "parts": 6,
+          "credit": "archive.org/details/WJZ-EYE-002-009"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1977FutureCopThreesCompanyPromo/1977%20Future%20Cop%20Three's%20Company%20promo.mp4",
+          "start": 0,
+          "duration": 24.33,
+          "title": "Future Cop/Three's Company promo",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1977FutureCopThreesCompanyPromo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1977HappyDaysFonzieLovesPinkyPromo/1977%20Happy%20Days-Fonzie%20Loves%20Pinky%20promo.mp4",
+          "start": 0,
+          "duration": 30.62,
+          "title": "Happy Days/Fonzie Loves Pinky promo",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1977HappyDaysFonzieLovesPinkyPromo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/WJZ-EYE-002-009/WJZ-EYE-002-009.mp4",
           "start": 3075.283,
           "duration": 615.057,
           "title": "Eyewitness News Library: December 9, 1977",
@@ -754,29 +754,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977SingerSewingMachinesWithDebbieReynolds/1977%20Singer%20Sewing%20Machines%20with%20Debbie%20Reynolds.mp4",
+          "src": "https://archive.org/download/1977AlmondJoyMounds/1977%20Almond%20Joy%20Mounds.mp4",
           "start": 0,
-          "duration": 30.58,
-          "title": "Singer Sewing Machines sale with Debbie Reynolds",
+          "duration": 60.86,
+          "title": "Almond Joy and Mounds Candy Bars",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977SingerSewingMachinesWithDebbieReynolds"
+          "credit": "archive.org/details/1977AlmondJoyMounds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977GentlemenPreferHanesPantyhose/1977%20Gentlemen%20Prefer%20Hanes%20Pantyhose.mp4",
+          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
           "start": 0,
-          "duration": 29.62,
-          "title": "Hanes Pantyhose",
+          "duration": 23.18,
+          "title": "The Boy Scouts Of America",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977GentlemenPreferHanesPantyhose"
+          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
         },
         {
           "kind": "card",
@@ -793,7 +793,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1978,
-      "totalDuration": 4184.97,
+      "totalDuration": 4305.81,
       "items": [
         {
           "kind": "card",
@@ -826,29 +826,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/k-tel-lets-disco-album-commercial-1978/K-Tel%20Let's%20Disco%20album%20commercial%201978.mp4",
+          "src": "https://archive.org/download/1978-benihana-of-tokyo-maybe-we-should-have-gone-to-benihana-tv-commercial/1978%20Benihana%20of%20Tokyo%20Maybe%20we%20should%20have%20gone%20to%20Benihana%20TV%20Commercial.mp4",
           "start": 0,
-          "duration": 30.76,
-          "title": "K-Tel Let's Disco album commercial 1978",
+          "duration": 31,
+          "title": "1978 Benihana Of Tokyo Maybe We Should Have Gone To Benihana TV Commercial",
           "year": 1978,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/k-tel-lets-disco-album-commercial-1978"
+          "credit": "archive.org/details/1978-benihana-of-tokyo-maybe-we-should-have-gone-to-benihana-tv-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/PolavisionDannyKaye_October_23rd_1978/PolavisionDannyKaye%20October%2023rd%2C%201978.mp4",
+          "src": "https://archive.org/download/1978-iran-air-new-747-jet-from-new-york-to-tehran-tv-commercial/1978%20Iran%20Air%20_New%20747%20jet%20from%20New%20York%20to%20Tehran_%20TV%20Commercial.mp4",
           "start": 0,
-          "duration": 30.56,
-          "title": "Polavision commercial (USA, 1978)",
+          "duration": 61.58,
+          "title": "1978 Iran Air New 747 Jet From New York To Tehran TV Commercial",
           "year": 1978,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/PolavisionDannyKaye_October_23rd_1978"
+          "credit": "archive.org/details/1978-iran-air-new-747-jet-from-new-york-to-tehran-tv-commercial"
         },
         {
           "kind": "video",
@@ -873,19 +873,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/lets-disco-instructional-music-album-book-ad-1978-low-quality/Let's%20Disco%20Instructional%20Music%20Album%20%26%20Book%20Ad%20(1978)%20(low%20quality).mp4",
-          "start": 0,
-          "duration": 31,
-          "title": "Let's Disco Instructional Music Album & Book Ad ( 1978) (low Quality)",
-          "year": 1978,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/lets-disco-instructional-music-album-book-ad-1978-low-quality"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1978-commercial-for-9-lives-cat-food/1978%20commercial%20for%209%20Lives%20Cat%20Food.mp4",
           "start": 0,
           "duration": 29.5,
@@ -899,6 +886,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/Radioshack_09-27-1978/Radioshack_09-27-1978.mp4",
+          "start": 0,
+          "duration": 30.06,
+          "title": "Radioshack commercial (USA, 1978)",
+          "year": 1978,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Radioshack_09-27-1978"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/rockpalast-nina-hagen-band-westfalenhalle-2-dortmund-1978-120-9/Nina%20Hagen%20Band%20-%20Westfalenhalle%202%2C%20Dortmund%201978-120-9%20.mp4",
           "start": 1407.224,
           "duration": 703.612,
@@ -907,53 +907,6 @@
           "airDate": "1978-12-09",
           "category": "program",
           "part": 3,
-          "parts": 5,
-          "credit": "archive.org/details/rockpalast-nina-hagen-band-westfalenhalle-2-dortmund-1978-120-9"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Betamax_12-3-78/Betamax_12-3-78.mp4",
-          "start": 0,
-          "duration": 30.06,
-          "title": "Sony Betamax commercial (USA, 1978)",
-          "year": 1978,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Betamax_12-3-78"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/toys-r-us-commercial-from-1978-disco/Toys%20R%20Us%20Commercial%20from%201978%20Disco.mp4",
-          "start": 0,
-          "duration": 30.09,
-          "title": "Toys R Us Commercial From 1978 Disco",
-          "year": 1978,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/toys-r-us-commercial-from-1978-disco"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/rockpalast-nina-hagen-band-westfalenhalle-2-dortmund-1978-120-9/Nina%20Hagen%20Band%20-%20Westfalenhalle%202%2C%20Dortmund%201978-120-9%20.mp4",
-          "start": 2110.836,
-          "duration": 703.612,
-          "title": "Rockpalast - Nina Hagen Band - Westfalenhalle, Dortmund;",
-          "year": 1978,
-          "airDate": "1978-12-09",
-          "category": "program",
-          "part": 4,
           "parts": 5,
           "credit": "archive.org/details/rockpalast-nina-hagen-band-westfalenhalle-2-dortmund-1978-120-9"
         },
@@ -980,16 +933,63 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/PolavisionDannyKaye_October_23rd_1978/PolavisionDannyKaye%20October%2023rd%2C%201978.mp4",
+          "src": "https://archive.org/download/1978-travel-leisure-magazine-gunther-less-loves-t-l-magazine-tv-commercial/1978%20Travel%20%26%20Leisure%20Magazine%20_Gunther%20Less%20loves%20T%26L%20magazine_%20TV%20Commercial.mp4",
           "start": 0,
-          "duration": 30.56,
-          "title": "Polavision commercial (USA, 1978)",
+          "duration": 59.49,
+          "title": "1978 Travel & Leisure Magazine Gunther Less Loves T& L Magazine TV Commercial",
           "year": 1978,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/PolavisionDannyKaye_October_23rd_1978"
+          "credit": "archive.org/details/1978-travel-leisure-magazine-gunther-less-loves-t-l-magazine-tv-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/rockpalast-nina-hagen-band-westfalenhalle-2-dortmund-1978-120-9/Nina%20Hagen%20Band%20-%20Westfalenhalle%202%2C%20Dortmund%201978-120-9%20.mp4",
+          "start": 2110.836,
+          "duration": 703.612,
+          "title": "Rockpalast - Nina Hagen Band - Westfalenhalle, Dortmund;",
+          "year": 1978,
+          "airDate": "1978-12-09",
+          "category": "program",
+          "part": 4,
+          "parts": 5,
+          "credit": "archive.org/details/rockpalast-nina-hagen-band-westfalenhalle-2-dortmund-1978-120-9"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1978-benihana-of-tokyo-maybe-we-should-have-gone-to-benihana-tv-commercial/1978%20Benihana%20of%20Tokyo%20Maybe%20we%20should%20have%20gone%20to%20Benihana%20TV%20Commercial.mp4",
+          "start": 0,
+          "duration": 31,
+          "title": "1978 Benihana Of Tokyo Maybe We Should Have Gone To Benihana TV Commercial",
+          "year": 1978,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1978-benihana-of-tokyo-maybe-we-should-have-gone-to-benihana-tv-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1978-iran-air-new-747-jet-from-new-york-to-tehran-tv-commercial/1978%20Iran%20Air%20_New%20747%20jet%20from%20New%20York%20to%20Tehran_%20TV%20Commercial.mp4",
+          "start": 0,
+          "duration": 61.58,
+          "title": "1978 Iran Air New 747 Jet From New York To Tehran TV Commercial",
+          "year": 1978,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1978-iran-air-new-747-jet-from-new-york-to-tehran-tv-commercial"
         },
         {
           "kind": "video",
@@ -1006,19 +1006,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/lets-disco-instructional-music-album-book-ad-1978-low-quality/Let's%20Disco%20Instructional%20Music%20Album%20%26%20Book%20Ad%20(1978)%20(low%20quality).mp4",
-          "start": 0,
-          "duration": 31,
-          "title": "Let's Disco Instructional Music Album & Book Ad ( 1978) (low Quality)",
-          "year": 1978,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/lets-disco-instructional-music-album-book-ad-1978-low-quality"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1978-commercial-for-9-lives-cat-food/1978%20commercial%20for%209%20Lives%20Cat%20Food.mp4",
           "start": 0,
           "duration": 29.5,
@@ -1029,6 +1016,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1978-commercial-for-9-lives-cat-food"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Radioshack_09-27-1978/Radioshack_09-27-1978.mp4",
+          "start": 0,
+          "duration": 30.06,
+          "title": "Radioshack commercial (USA, 1978)",
+          "year": 1978,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Radioshack_09-27-1978"
         },
         {
           "kind": "video",
@@ -1045,29 +1045,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Betamax_12-3-78/Betamax_12-3-78.mp4",
+          "src": "https://archive.org/download/k-tel-lets-disco-album-commercial-1978/K-Tel%20Let's%20Disco%20album%20commercial%201978.mp4",
           "start": 0,
-          "duration": 30.06,
-          "title": "Sony Betamax commercial (USA, 1978)",
+          "duration": 30.76,
+          "title": "K-Tel Let's Disco album commercial 1978",
           "year": 1978,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Betamax_12-3-78"
+          "credit": "archive.org/details/k-tel-lets-disco-album-commercial-1978"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/toys-r-us-commercial-from-1978-disco/Toys%20R%20Us%20Commercial%20from%201978%20Disco.mp4",
+          "src": "https://archive.org/download/1978-travel-leisure-magazine-gunther-less-loves-t-l-magazine-tv-commercial/1978%20Travel%20%26%20Leisure%20Magazine%20_Gunther%20Less%20loves%20T%26L%20magazine_%20TV%20Commercial.mp4",
           "start": 0,
-          "duration": 30.09,
-          "title": "Toys R Us Commercial From 1978 Disco",
+          "duration": 59.49,
+          "title": "1978 Travel & Leisure Magazine Gunther Less Loves T& L Magazine TV Commercial",
           "year": 1978,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/toys-r-us-commercial-from-1978-disco"
+          "credit": "archive.org/details/1978-travel-leisure-magazine-gunther-less-loves-t-l-magazine-tv-commercial"
         },
         {
           "kind": "card",
@@ -1414,7 +1414,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1982,
-      "totalDuration": 4700.572,
+      "totalDuration": 4681.832,
       "items": [
         {
           "kind": "card",
@@ -1549,6 +1549,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/WizardOfOdysseyCommercials/02_wizard_pete.mp4",
+          "start": 0,
+          "duration": 30.43,
+          "title": "Wizard of Odyssey Commercials",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/WizardOfOdysseyCommercials"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
           "start": 0,
           "duration": 30,
@@ -1559,19 +1572,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/cleanjapan82"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
-          "start": 0,
-          "duration": 39.8,
-          "title": "1982 advert for Pine Fresh Flash",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Flash1982"
         },
         {
           "kind": "video",
@@ -1682,6 +1682,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/WizardOfOdysseyCommercials/02_wizard_pete.mp4",
+          "start": 0,
+          "duration": 30.43,
+          "title": "Wizard of Odyssey Commercials",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/WizardOfOdysseyCommercials"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/cleanjapan82/cleanjapan82.mp4",
           "start": 0,
           "duration": 30,
@@ -1692,19 +1705,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/cleanjapan82"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
-          "start": 0,
-          "duration": 39.8,
-          "title": "1982 advert for Pine Fresh Flash",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Flash1982"
         },
         {
           "kind": "card",
@@ -3064,7 +3064,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1996,
-      "totalDuration": 3245.151,
+      "totalDuration": 3310.451,
       "items": [
         {
           "kind": "card",
@@ -3105,16 +3105,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "src": "https://archive.org/download/kvbc-ch-3-1996-the-good-guys-wow-multimedia-superstore/KVBC%20Ch%203%20-%201996%20-%20The%20Good%20Guys!-WOW!%20Multimedia%20Superstore.mp4",
           "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "duration": 30.04,
+          "title": "KVBC Ch. 3 - (1996) The Good Guys! WOW! Multimedia Superstore Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+          "credit": "archive.org/details/kvbc-ch-3-1996-the-good-guys-wow-multimedia-superstore"
         },
         {
           "kind": "video",
@@ -3144,6 +3144,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "start": 0,
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-nick-jr-1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
           "start": 0,
           "duration": 13.62,
@@ -3154,19 +3167,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/0124-144046"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
-          "start": 0,
-          "duration": 29.93,
-          "title": "1996 Chevy Blazer Commercial",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1995-chevy-blazer-commercial"
         },
         {
           "kind": "card",
@@ -3199,6 +3199,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/kvbc-ch-3-1996-the-good-guys-wow-multimedia-superstore/KVBC%20Ch%203%20-%201996%20-%20The%20Good%20Guys!-WOW!%20Multimedia%20Superstore.mp4",
           "start": 0,
           "duration": 30.04,
@@ -3209,19 +3222,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/kvbc-ch-3-1996-the-good-guys-wow-multimedia-superstore"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
-          "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -3246,19 +3246,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
-          "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
           "duration": 14.96,
@@ -3269,6 +3256,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "start": 0,
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -3298,16 +3298,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1995-chevy-blazer-commercial/1995%20Chevy%20Blazer%20Commercial.mp4",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
           "start": 0,
-          "duration": 29.93,
-          "title": "1996 Chevy Blazer Commercial",
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1995-chevy-blazer-commercial"
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
         },
         {
           "kind": "card",
