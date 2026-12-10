@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-11",
   "title": "This Day in History — December 11",
-  "publishedAt": "2026-12-09T09:13:18.395Z",
+  "publishedAt": "2026-12-10T09:12:50.785Z",
   "channels": [
     {
       "number": 2,
@@ -641,7 +641,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1972,
-      "totalDuration": 2260.019,
+      "totalDuration": 2259.949,
       "items": [
         {
           "kind": "card",
@@ -682,6 +682,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/total-cereal-commcial/Total-CerealCommcial.mp4",
+          "start": 0,
+          "duration": 33.27,
+          "title": "Total Cereal - Television Commercial, 16mm",
+          "year": 1972,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/total-cereal-commcial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/kraft-noodle-and-cheese-dinner-commercial/KraftNoodleAndCheeseDinner-Commercial.mp4",
           "start": 0,
           "duration": 32.17,
@@ -692,19 +705,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/kraft-noodle-and-cheese-dinner-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1972CampbellsSoupCommercials/CampbellSoup1972.mp4",
-          "start": 0,
-          "duration": 28.84,
-          "title": "1972 Campbell's Soup commercials",
-          "year": 1972,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1972CampbellsSoupCommercials"
         },
         {
           "kind": "video",
@@ -729,29 +729,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/total-cereal-commcial/Total-CerealCommcial.mp4",
+          "src": "https://archive.org/download/1972CampbellsSoupCommercials/CampbellSoup1972.mp4",
           "start": 0,
-          "duration": 33.27,
-          "title": "Total Cereal - Television Commercial, 16mm",
+          "duration": 28.84,
+          "title": "1972 Campbell's Soup commercials",
           "year": 1972,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/total-cereal-commcial"
+          "credit": "archive.org/details/1972CampbellsSoupCommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/blue-bonnet-margarine-commercial/BlueBonnetMargarine-Commercial.mp4",
+          "src": "https://archive.org/download/axion-detergent-commercial/AxionDetergent-Commercial.mp4",
           "start": 0,
-          "duration": 32,
-          "title": "Blue Bonnet Margarine - Television Commercial, 16mm",
+          "duration": 31.93,
+          "title": "Axion Detergent - Television Commercial, 16mm",
           "year": 1972,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/blue-bonnet-margarine-commercial"
+          "credit": "archive.org/details/axion-detergent-commercial"
         },
         {
           "kind": "video",
@@ -1053,19 +1053,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SearsVideoGames1981-12-02/SearsVideoGames1981-12-02.mp4",
-          "start": 0,
-          "duration": 32.07,
-          "title": "Sears Video Games Commercial (USA, 1981)",
-          "year": 1981,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SearsVideoGames1981-12-02"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/SergioValenteJeansKoreaCommercials1981/Sergio%20Valente%20Jeans%20%20%20Korea%20Commercials%201981.mp4",
           "start": 0,
           "duration": 31.37,
@@ -1076,6 +1063,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/SergioValenteJeansKoreaCommercials1981"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/SearsVideoGames1981-12-02/SearsVideoGames1981-12-02.mp4",
+          "start": 0,
+          "duration": 32.07,
+          "title": "Sears Video Games Commercial (USA, 1981)",
+          "year": 1981,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SearsVideoGames1981-12-02"
         },
         {
           "kind": "video",
@@ -1194,19 +1194,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SearsVideoGames1981-12-02/SearsVideoGames1981-12-02.mp4",
-          "start": 0,
-          "duration": 32.07,
-          "title": "Sears Video Games Commercial (USA, 1981)",
-          "year": 1981,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SearsVideoGames1981-12-02"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/SergioValenteJeansKoreaCommercials1981/Sergio%20Valente%20Jeans%20%20%20Korea%20Commercials%201981.mp4",
           "start": 0,
           "duration": 31.37,
@@ -1217,6 +1204,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/SergioValenteJeansKoreaCommercials1981"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/SearsVideoGames1981-12-02/SearsVideoGames1981-12-02.mp4",
+          "start": 0,
+          "duration": 32.07,
+          "title": "Sears Video Games Commercial (USA, 1981)",
+          "year": 1981,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SearsVideoGames1981-12-02"
         },
         {
           "kind": "video",
@@ -1313,6 +1313,53 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
+          "start": 0,
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SCV_07-28-84"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/aapb-cpb-aacip-514-zp3vt1hp54/cpb-aacip-514-zp3vt1hp54_Is%20There%20A%20Liberal%20Crack-up_.mp4",
+          "start": 701.08,
+          "duration": 701.08,
+          "title": "Is There A Liberal Crack-up?",
+          "year": 1984,
+          "airDate": "1984-12-11",
+          "category": "program",
+          "part": 2,
+          "parts": 5,
+          "credit": "archive.org/details/aapb-cpb-aacip-514-zp3vt1hp54"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
           "start": 0,
           "duration": 30,
@@ -1340,13 +1387,13 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/aapb-cpb-aacip-514-zp3vt1hp54/cpb-aacip-514-zp3vt1hp54_Is%20There%20A%20Liberal%20Crack-up_.mp4",
-          "start": 701.08,
+          "start": 1402.16,
           "duration": 701.08,
           "title": "Is There A Liberal Crack-up?",
           "year": 1984,
           "airDate": "1984-12-11",
           "category": "program",
-          "part": 2,
+          "part": 3,
           "parts": 5,
           "credit": "archive.org/details/aapb-cpb-aacip-514-zp3vt1hp54"
         },
@@ -1357,19 +1404,6 @@
           "title": "We'll be right back",
           "text": "Stay tuned!",
           "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
-          "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
         },
         {
           "kind": "video",
@@ -1386,14 +1420,27 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
+          "start": 0,
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-hbo-1984"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/aapb-cpb-aacip-514-zp3vt1hp54/cpb-aacip-514-zp3vt1hp54_Is%20There%20A%20Liberal%20Crack-up_.mp4",
-          "start": 1402.16,
+          "start": 2103.24,
           "duration": 701.08,
           "title": "Is There A Liberal Crack-up?",
           "year": 1984,
           "airDate": "1984-12-11",
           "category": "program",
-          "part": 3,
+          "part": 4,
           "parts": 5,
           "credit": "archive.org/details/aapb-cpb-aacip-514-zp3vt1hp54"
         },
@@ -1434,23 +1481,15 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/aapb-cpb-aacip-514-zp3vt1hp54/cpb-aacip-514-zp3vt1hp54_Is%20There%20A%20Liberal%20Crack-up_.mp4",
-          "start": 2103.24,
+          "start": 2804.32,
           "duration": 701.08,
           "title": "Is There A Liberal Crack-up?",
           "year": 1984,
           "airDate": "1984-12-11",
           "category": "program",
-          "part": 4,
+          "part": 5,
           "parts": 5,
           "credit": "archive.org/details/aapb-cpb-aacip-514-zp3vt1hp54"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
         },
         {
           "kind": "video",
@@ -1477,45 +1516,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/NissanDavenport"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/aapb-cpb-aacip-514-zp3vt1hp54/cpb-aacip-514-zp3vt1hp54_Is%20There%20A%20Liberal%20Crack-up_.mp4",
-          "start": 2804.32,
-          "duration": 701.08,
-          "title": "Is There A Liberal Crack-up?",
-          "year": 1984,
-          "airDate": "1984-12-11",
-          "category": "program",
-          "part": 5,
-          "parts": 5,
-          "credit": "archive.org/details/aapb-cpb-aacip-514-zp3vt1hp54"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
-          "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
-          "start": 0,
-          "duration": 29.28,
-          "title": "K-Tel Breakdance Album & Video",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
         },
         {
           "kind": "card",
@@ -1548,6 +1548,53 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
+          "start": 0,
+          "duration": 29.28,
+          "title": "K-Tel Breakdance Album & Video",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
+          "start": 0,
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-hbo-1984"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/late-night-with-david-letterman-december-11-1984-most/Late%20Night%20with%20David%20Letterman-%20December%2011%2C%201984%20(most).mp4",
+          "start": 584.09,
+          "duration": 584.09,
+          "title": "Late Night With David Letterman- December 11, 1984 (most)",
+          "year": 1984,
+          "airDate": "1984-12-11",
+          "category": "program",
+          "part": 2,
+          "parts": 4,
+          "credit": "archive.org/details/late-night-with-david-letterman-december-11-1984-most"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
           "duration": 30.02,
@@ -1575,13 +1622,13 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/late-night-with-david-letterman-december-11-1984-most/Late%20Night%20with%20David%20Letterman-%20December%2011%2C%201984%20(most).mp4",
-          "start": 584.09,
+          "start": 1168.18,
           "duration": 584.09,
           "title": "Late Night With David Letterman- December 11, 1984 (most)",
           "year": 1984,
           "airDate": "1984-12-11",
           "category": "program",
-          "part": 2,
+          "part": 3,
           "parts": 4,
           "credit": "archive.org/details/late-night-with-david-letterman-december-11-1984-most"
         },
@@ -1622,36 +1669,15 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/late-night-with-david-letterman-december-11-1984-most/Late%20Night%20with%20David%20Letterman-%20December%2011%2C%201984%20(most).mp4",
-          "start": 1168.18,
+          "start": 1752.27,
           "duration": 584.09,
           "title": "Late Night With David Letterman- December 11, 1984 (most)",
           "year": 1984,
           "airDate": "1984-12-11",
           "category": "program",
-          "part": 3,
+          "part": 4,
           "parts": 4,
           "credit": "archive.org/details/late-night-with-david-letterman-december-11-1984-most"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
-          "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
         },
         {
           "kind": "video",
@@ -1668,42 +1694,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/late-night-with-david-letterman-december-11-1984-most/Late%20Night%20with%20David%20Letterman-%20December%2011%2C%201984%20(most).mp4",
-          "start": 1752.27,
-          "duration": 584.09,
-          "title": "Late Night With David Letterman- December 11, 1984 (most)",
-          "year": 1984,
-          "airDate": "1984-12-11",
-          "category": "program",
-          "part": 4,
-          "parts": 4,
-          "credit": "archive.org/details/late-night-with-david-letterman-december-11-1984-most"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SCV_07-28-84"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
-          "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/commercials-hbo-1984"
         },
         {
           "kind": "card",

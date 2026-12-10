@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-10",
   "title": "This Day in History — December 10",
-  "publishedAt": "2026-12-09T09:12:19.872Z",
+  "publishedAt": "2026-12-10T09:11:27.063Z",
   "channels": [
     {
       "number": 2,
@@ -177,7 +177,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1968,
-      "totalDuration": 3357.37,
+      "totalDuration": 3867.54,
       "items": [
         {
           "kind": "card",
@@ -377,18 +377,57 @@
         },
         {
           "kind": "card",
-          "style": "custom",
-          "duration": 5,
-          "title": "News Roundup",
-          "text": "More of the news on December 10, 1968…",
-          "year": 1968
-        },
-        {
-          "kind": "card",
           "style": "headline",
           "duration": 10,
           "title": "December 10, 1968",
           "text": "Died today: Karl Barth, Swiss theologian and author (born 1886)",
+          "year": 1968
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/match_your_mood/match_your_mood.mp4",
+          "start": 0,
+          "duration": 389.57,
+          "title": "Match Your Mood",
+          "year": 1968,
+          "airDate": "1968-12-10",
+          "category": "program",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/match_your_mood"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1968TalkingBarbieAndStaceyDolls/1968%20Talking%20Barbie%20and%20Stacey%20Dolls.mp4",
+          "start": 0,
+          "duration": 61.39,
+          "title": "Talking Barbie & Stacey Dolls with Eve Plumb",
+          "year": 1968,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1968TalkingBarbieAndStaceyDolls"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/BorisKarloffRonsonCometLighter1968/Boris%20Karloff%20Ronson%20Comet%20Lighter%201968.mp4",
+          "start": 0,
+          "duration": 59.21,
+          "title": "Ronson Comet Lighter with Boris Karloff",
+          "year": 1968,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/BorisKarloffRonsonCometLighter1968"
+        },
+        {
+          "kind": "card",
+          "style": "custom",
+          "duration": 5,
+          "title": "News Roundup",
+          "text": "More of the news on December 10, 1968…",
           "year": 1968
         },
         {
@@ -997,7 +1036,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1982,
-      "totalDuration": 4503.962,
+      "totalDuration": 4547.102,
       "items": [
         {
           "kind": "card",
@@ -1145,16 +1184,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DiscoverAtari2_Feb8_82/DiscoverAtari2_Feb8_82.mp4",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
-          "duration": 60.09,
-          "title": "Atari - Discover Atari (USA, 1982)",
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DiscoverAtari2_Feb8_82"
+          "credit": "archive.org/details/circus-world-championships-1980s"
         },
         {
           "kind": "video",
@@ -1278,16 +1317,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DiscoverAtari2_Feb8_82/DiscoverAtari2_Feb8_82.mp4",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
-          "duration": 60.09,
-          "title": "Atari - Discover Atari (USA, 1982)",
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DiscoverAtari2_Feb8_82"
+          "credit": "archive.org/details/circus-world-championships-1980s"
         },
         {
           "kind": "card",
@@ -3562,6 +3601,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "start": 0,
+          "duration": 56.53,
+          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -3572,19 +3624,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3609,16 +3648,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3703,6 +3742,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "start": 0,
+          "duration": 56.53,
+          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -3713,19 +3765,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3742,16 +3781,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
