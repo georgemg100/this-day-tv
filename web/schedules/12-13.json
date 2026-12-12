@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-13",
   "title": "This Day in History — December 13",
-  "publishedAt": "2026-12-11T09:14:39.792Z",
+  "publishedAt": "2026-12-12T09:19:53.374Z",
   "channels": [
     {
       "number": 2,
@@ -871,7 +871,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1979,
-      "totalDuration": 2134.881,
+      "totalDuration": 2250.601,
       "items": [
         {
           "kind": "card",
@@ -912,6 +912,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/headstart-vitamins-with-glenn-braswell-partial-commercials-1979/Headstart%20Vitamins%20with%20Glenn%20Braswell%20-%20Partial%20Commercials%20(1979).mp4",
+          "start": 0,
+          "duration": 55.46,
+          "title": "Headstart Vitamins with Glenn Braswell - Partial Commercials",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/headstart-vitamins-with-glenn-braswell-partial-commercials-1979"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/jcpenney-christmas-commercial-1979/JCPenney%20Christmas%20Commercial%20(1979).mp4",
           "start": 0,
           "duration": 34.83,
@@ -922,19 +935,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/jcpenney-christmas-commercial-1979"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/JordacheJeansCommercial1979/Jordache%20Jeans%20commercial%201979.mp4",
-          "start": 0,
-          "duration": 30.16,
-          "title": "Jordache jeans commercial (USA, 1979)",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/JordacheJeansCommercial1979"
         },
         {
           "kind": "video",
@@ -959,6 +959,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1979-pabst-disco-commercial-with-patrick-swayze/1979%20Pabst%20Commercial%20with%20Patrick%20Swayze.mp4",
+          "start": 0,
+          "duration": 60.91,
+          "title": "1979 Pabst Disco Commercial With Patrick Swayze",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1979-pabst-disco-commercial-with-patrick-swayze"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
           "start": 0,
           "duration": 29.56,
@@ -969,19 +982,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/ComputerPerfection_Dec79"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/toys-us-discotheque-commercial-1979/Toys%20%D0%AF%20Us%20-%20Discotheque%20(Commercial%2C%201979).mp4",
-          "start": 0,
-          "duration": 30.73,
-          "title": "Toys \"Я\" Us - \"Discotheque\" (Commercial, 1979)",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/toys-us-discotheque-commercial-1979"
         },
         {
           "kind": "video",
@@ -998,29 +998,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cadburys-caramel-rabbit-1979-tv-advert/Cadburys%20Caramel%20Rabbit%201979%20TV%20Advert.mp4",
+          "src": "https://archive.org/download/sega_gremlin_tape_archive/19%20-%201983%20Star%20Trek%20Home%20Game%20Commercial.mp4",
           "start": 0,
-          "duration": 31.57,
-          "title": "Cadbury's Caramel - Take It Easy (1979) TV Advert",
+          "duration": 30.63,
+          "title": "The Sega-Gremlin Tape Archive",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/cadburys-caramel-rabbit-1979-tv-advert"
+          "credit": "archive.org/details/sega_gremlin_tape_archive"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1979-pabst-disco-commercial-with-patrick-swayze/1979%20Pabst%20Commercial%20with%20Patrick%20Swayze.mp4",
+          "src": "https://archive.org/download/mickey-mouse-disco-record-offer-1979/Mickey%20Mouse%20Disco%20(Record%20Offer%2C%201979).mp4",
           "start": 0,
-          "duration": 60.91,
-          "title": "1979 Pabst Disco Commercial With Patrick Swayze",
+          "duration": 122.09,
+          "title": "Mickey Mouse Disco ( Record Offer, 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1979-pabst-disco-commercial-with-patrick-swayze"
+          "credit": "archive.org/details/mickey-mouse-disco-record-offer-1979"
         },
         {
           "kind": "card",
@@ -1360,7 +1360,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1984,
-      "totalDuration": 4473.578,
+      "totalDuration": 4473.738,
       "items": [
         {
           "kind": "card",
@@ -1393,29 +1393,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
-          "duration": 30.2,
-          "title": "Commercials from mid-1980s VHS tape",
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-vhs1"
+          "credit": "archive.org/details/commercials-hbo-1984"
         },
         {
           "kind": "video",
@@ -1440,29 +1440,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
           "start": 0,
-          "duration": 29.28,
-          "title": "K-Tel Breakdance Album & Video",
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
+          "credit": "archive.org/details/commercials-disney-channel-1983"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
+          "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
           "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
+          "duration": 30.2,
+          "title": "Commercials from mid-1980s VHS tape",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
+          "credit": "archive.org/details/commercials-vhs1"
         },
         {
           "kind": "video",
@@ -1487,16 +1487,50 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
+          "src": "https://archive.org/download/TVC_K-Tel_Breakdance_album_and_video/TVC%20K-Tel%20Breakdance%20album%20and%20video.mp4",
           "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
+          "duration": 29.28,
+          "title": "K-Tel Breakdance Album & Video",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
+          "credit": "archive.org/details/TVC_K-Tel_Breakdance_album_and_video"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
+          "start": 0,
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/NissanDavenport"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/WMAR_RAW_088_006_DIG/WMAR_RAW_088_006_DIG.mp4",
+          "start": 1872.55,
+          "duration": 624.183,
+          "title": "News Storage: December 13-15, 1984",
+          "year": 1984,
+          "airDate": "1984-12-13",
+          "category": "news",
+          "part": 4,
+          "parts": 6,
+          "credit": "archive.org/details/WMAR_RAW_088_006_DIG"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
         },
         {
           "kind": "video",
@@ -1513,14 +1547,27 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
+          "start": 0,
+          "duration": 177.47,
+          "title": "Commercials - HBO - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-hbo-1984"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/WMAR_RAW_088_006_DIG/WMAR_RAW_088_006_DIG.mp4",
-          "start": 1872.55,
+          "start": 2496.733,
           "duration": 624.183,
           "title": "News Storage: December 13-15, 1984",
           "year": 1984,
           "airDate": "1984-12-13",
           "category": "news",
-          "part": 4,
+          "part": 5,
           "parts": 6,
           "credit": "archive.org/details/WMAR_RAW_088_006_DIG"
         },
@@ -1561,23 +1608,15 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/WMAR_RAW_088_006_DIG/WMAR_RAW_088_006_DIG.mp4",
-          "start": 2496.733,
+          "start": 3120.917,
           "duration": 624.183,
           "title": "News Storage: December 13-15, 1984",
           "year": 1984,
           "airDate": "1984-12-13",
           "category": "news",
-          "part": 5,
+          "part": 6,
           "parts": 6,
           "credit": "archive.org/details/WMAR_RAW_088_006_DIG"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
         },
         {
           "kind": "video",
@@ -1594,55 +1633,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
+          "src": "https://archive.org/download/NissanDavenport/nissan-davenport.mp4",
           "start": 0,
-          "duration": 177.47,
-          "title": "Commercials - HBO - 1984 (fragment)",
+          "duration": 30.08,
+          "title": "\"A Little Racy\" starring Lisa Davenport",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/WMAR_RAW_088_006_DIG/WMAR_RAW_088_006_DIG.mp4",
-          "start": 3120.917,
-          "duration": 624.183,
-          "title": "News Storage: December 13-15, 1984",
-          "year": 1984,
-          "airDate": "1984-12-13",
-          "category": "news",
-          "part": 6,
-          "parts": 6,
-          "credit": "archive.org/details/WMAR_RAW_088_006_DIG"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
-          "start": 0,
-          "duration": 30.02,
-          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SCV_07-28-84"
+          "credit": "archive.org/details/NissanDavenport"
         },
         {
           "kind": "card",
@@ -2750,7 +2750,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1996,
-      "totalDuration": 8284.61,
+      "totalDuration": 8285.95,
       "items": [
         {
           "kind": "card",
@@ -2791,6 +2791,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "start": 0,
+          "duration": 14.96,
+          "title": "1996 commercial for Athlete's Foot",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
           "duration": 95.12,
@@ -2801,19 +2814,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-nick-jr-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
-          "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/0124-144046"
         },
         {
           "kind": "video",
@@ -2838,6 +2838,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
+          "start": 0,
+          "duration": 13.62,
+          "title": "1996 japanese toy commercials",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/0124-144046"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
           "start": 0,
           "duration": 59.98,
@@ -2848,19 +2861,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
-          "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
         },
         {
           "kind": "video",
@@ -2932,6 +2932,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "start": 0,
+          "duration": 14.96,
+          "title": "1996 commercial for Athlete's Foot",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
           "duration": 95.12,
@@ -2942,19 +2955,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-nick-jr-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
-          "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/0124-144046"
         },
         {
           "kind": "video",
@@ -2979,6 +2979,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
+          "start": 0,
+          "duration": 13.62,
+          "title": "1996 japanese toy commercials",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/0124-144046"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
           "start": 0,
           "duration": 59.98,
@@ -2989,19 +3002,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
-          "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
         },
         {
           "kind": "video",
@@ -3073,6 +3073,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "start": 0,
+          "duration": 14.96,
+          "title": "1996 commercial for Athlete's Foot",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
           "duration": 95.12,
@@ -3083,19 +3096,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-nick-jr-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
-          "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/0124-144046"
         },
         {
           "kind": "video",
@@ -3120,6 +3120,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
+          "start": 0,
+          "duration": 13.62,
+          "title": "1996 japanese toy commercials",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/0124-144046"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
           "start": 0,
           "duration": 59.98,
@@ -3130,19 +3143,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
-          "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
         },
         {
           "kind": "video",
@@ -3206,6 +3206,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "start": 0,
+          "duration": 14.96,
+          "title": "1996 commercial for Athlete's Foot",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
           "duration": 95.12,
@@ -3216,19 +3229,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-nick-jr-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
-          "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/0124-144046"
         },
         {
           "kind": "card",
@@ -3245,7 +3245,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1999,
-      "totalDuration": 9678.616,
+      "totalDuration": 9605.186,
       "items": [
         {
           "kind": "card",
@@ -3283,16 +3283,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
+          "duration": 14.88,
+          "title": "TDK - Woman",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -3317,29 +3317,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
+          "duration": 10.33,
+          "title": "Digimon Promos",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/s2whose"
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3377,6 +3377,40 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "start": 0,
+          "duration": 10.33,
+          "title": "Digimon Promos",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Selectmen19991213/Selectmen%201999%2012%2013.mp4",
+          "start": 1400.577,
+          "duration": 700.288,
+          "title": "Chelmsford Selectmen: December 13, 1999",
+          "year": 1999,
+          "airDate": "1999-12-13",
+          "category": "program",
+          "part": 3,
+          "parts": 12,
+          "credit": "archive.org/details/Selectmen19991213"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
           "duration": 60.12,
@@ -3390,14 +3424,27 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "TDK - Woman",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Selectmen19991213/Selectmen%201999%2012%2013.mp4",
-          "start": 1400.577,
+          "start": 2100.865,
           "duration": 700.288,
           "title": "Chelmsford Selectmen: December 13, 1999",
           "year": 1999,
           "airDate": "1999-12-13",
           "category": "program",
-          "part": 3,
+          "part": 4,
           "parts": 12,
           "credit": "archive.org/details/Selectmen19991213"
         },
@@ -3424,63 +3471,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/s2whose"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Selectmen19991213/Selectmen%201999%2012%2013.mp4",
-          "start": 2100.865,
-          "duration": 700.288,
-          "title": "Chelmsford Selectmen: December 13, 1999",
-          "year": 1999,
-          "airDate": "1999-12-13",
-          "category": "program",
-          "part": 4,
-          "parts": 12,
-          "credit": "archive.org/details/Selectmen19991213"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
-          "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3505,16 +3505,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 14.88,
+          "title": "TDK - Woman",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -3552,29 +3552,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/s2whose"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "duration": 14.88,
+          "title": "TDK - Woman",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -3599,16 +3599,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
+          "duration": 10.33,
+          "title": "Digimon Promos",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
@@ -3646,6 +3646,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "TDK - Woman",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
           "duration": 10.33,
@@ -3656,19 +3669,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
-          "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/s2whose"
         },
         {
           "kind": "video",
@@ -3693,16 +3693,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3740,19 +3740,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
-          "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
           "duration": 10.33,
@@ -3763,6 +3750,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3787,29 +3787,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
+          "duration": 14.88,
+          "title": "TDK - Woman",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/s2whose"
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
+          "duration": 10.33,
+          "title": "Digimon Promos",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
@@ -3826,19 +3826,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
-          "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
           "duration": 60.12,
@@ -3849,6 +3836,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "start": 0,
+          "duration": 14.88,
+          "title": "TDK - Woman",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "card",
