@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-15",
   "title": "This Day in History — December 15",
-  "publishedAt": "2026-12-14T09:13:52.086Z",
+  "publishedAt": "2026-12-15T09:11:19.538Z",
   "channels": [
     {
       "number": 2,
@@ -2170,7 +2170,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1992,
-      "totalDuration": 5522.881,
+      "totalDuration": 5546.171,
       "items": [
         {
           "kind": "card",
@@ -2250,19 +2250,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
-          "start": 0,
-          "duration": 86.19,
-          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
           "start": 0,
           "duration": 109.48,
@@ -2273,6 +2260,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/crookandchase-1992"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
+          "start": 0,
+          "duration": 86.19,
+          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
         },
         {
           "kind": "video",
@@ -2341,16 +2341,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
           "start": 0,
-          "duration": 86.19,
-          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
+          "credit": "archive.org/details/crookandchase-1992"
         },
         {
           "kind": "card",
