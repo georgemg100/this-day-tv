@@ -3,164 +3,20 @@
   "target": "web",
   "date": "12-16",
   "title": "This Day in History — December 16",
-  "publishedAt": "2026-12-15T09:12:39.585Z",
+  "publishedAt": "2026-12-16T09:12:08.194Z",
   "channels": [
     {
       "number": 2,
       "name": "WTDI",
       "tagline": "Your window to yesterday",
-      "year": 1960,
-      "totalDuration": 697.39,
+      "year": 1963,
+      "totalDuration": 2250.399,
       "items": [
         {
           "kind": "card",
           "style": "station-id",
           "duration": 8,
           "title": "WTDI · CHANNEL 2",
-          "text": "Good evening. It's December 16, 1960. Stay tuned.",
-          "year": 1960
-        },
-        {
-          "kind": "card",
-          "style": "headline",
-          "duration": 10,
-          "title": "December 16, 1960",
-          "text": "A United Air Lines Douglas DC-8 and a TWA Lockheed Super Constellation collide over Staten Island, New York and crash, killing all 128 people aboard both aircraft and six more on the ground.",
-          "year": 1960
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/e_history_StreamRoot_DH_0293_19601216_01/e_history_StreamRoot_DH_0293_19601216_01.mp4",
-          "start": 0,
-          "duration": 550.2,
-          "title": "In Korean: 대한뉴스 제 293호 신앙촌의 신도들이 동아일보사 피습. -신앙촌의 수많은 신도들이 서울 광화문에 있는…",
-          "year": 1960,
-          "airDate": "1960-12-16",
-          "category": "program",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/e_history_StreamRoot_DH_0293_19601216_01"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Circa1960CommercialForCanadaDryGingerAle/canadadrygingerale.mp4",
-          "start": 0,
-          "duration": 58.87,
-          "title": "Circa 1960 commercial for Canada Dry Ginger Ale",
-          "year": 1960,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Circa1960CommercialForCanadaDryGingerAle"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1960CommercialForMazolaCornOilMazolaMargarine/mazola1960.mp4",
-          "start": 0,
-          "duration": 62.32,
-          "title": "1960 commercial for Mazola corn oil & Mazola Margarine",
-          "year": 1960,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1960CommercialForMazolaCornOilMazolaMargarine"
-        },
-        {
-          "kind": "card",
-          "style": "sign-off",
-          "duration": 8,
-          "title": "That concludes our broadcast day",
-          "text": "WTDI thanks you for watching. Our programming will now repeat.",
-          "year": 1960
-        }
-      ]
-    },
-    {
-      "number": 3,
-      "name": "WKTV",
-      "tagline": "Seven on your dial",
-      "year": 1961,
-      "totalDuration": 663.8,
-      "items": [
-        {
-          "kind": "card",
-          "style": "station-id",
-          "duration": 8,
-          "title": "WKTV · CHANNEL 3",
-          "text": "Good evening. It's December 16, 1961. Stay tuned.",
-          "year": 1961
-        },
-        {
-          "kind": "card",
-          "style": "headline",
-          "duration": 10,
-          "title": "December 16, 1961",
-          "text": "Died today: Hans Rebane, Estonian journalist and politician, 8th Minister of Foreign Affairs (born 1882)",
-          "year": 1961
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/e_history_StreamRoot_DH_0344_19611216_01/e_history_StreamRoot_DH_0344_19611216_01.mp4",
-          "start": 0,
-          "duration": 513.31,
-          "title": "In Korean: 대한뉴스 제 344호 제13회 세계인권선언일 기념식. -13회 세계인권선언일 기념식이 서울시민회관에서 거행.…",
-          "year": 1961,
-          "airDate": "1961-12-16",
-          "category": "program",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/e_history_StreamRoot_DH_0344_19611216_01"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1961CommercialForFrenchsMustardBarbequeSauce/frenchsmustard1961.mp4",
-          "start": 0,
-          "duration": 64.31,
-          "title": "1961 commercial for French's Mustard + Barbeque sauce",
-          "year": 1961,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1961CommercialForFrenchsMustardBarbequeSauce"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Kent1961/Kent1961.mp4",
-          "start": 0,
-          "duration": 60.18,
-          "title": "1961 commercial for Kent cigarettes",
-          "year": 1961,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Kent1961"
-        },
-        {
-          "kind": "card",
-          "style": "sign-off",
-          "duration": 8,
-          "title": "That concludes our broadcast day",
-          "text": "WKTV thanks you for watching. Our programming will now repeat.",
-          "year": 1961
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "name": "WNTW",
-      "tagline": "The way it was",
-      "year": 1963,
-      "totalDuration": 2160.849,
-      "items": [
-        {
-          "kind": "card",
-          "style": "station-id",
-          "duration": 8,
-          "title": "WNTW · CHANNEL 4",
           "text": "Good evening. It's December 16, 1963. Stay tuned.",
           "year": 1963
         },
@@ -187,29 +43,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DutchMasters1963Ad2/DutchMasters1963-Ad2.mp4",
+          "src": "https://archive.org/download/1963PepsodentBreeze/pepsodentbreeze.mp4",
           "start": 0,
-          "duration": 60.41,
-          "title": "1963 commercial: Dutch Masters (Ad 2)",
+          "duration": 70.17,
+          "title": "1963 Commercial Break: Pepsodent toothpaste/Breeze detergent",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DutchMasters1963Ad2"
+          "credit": "archive.org/details/1963PepsodentBreeze"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ExLax1963/exlax1963.mp4",
+          "src": "https://archive.org/download/The-Mighty-Hercules-Theme-Song/The%20Mighty%20Hercules%20Trailer.mp4",
           "start": 0,
-          "duration": 68.38,
-          "title": "1963 commercial for Ex-Lax laxative",
+          "duration": 62.16,
+          "title": "The Mighty Hercules Theme Song",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ExLax1963"
+          "credit": "archive.org/details/The-Mighty-Hercules-Theme-Song"
         },
         {
           "kind": "video",
@@ -234,6 +90,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/JoopGeesinksKoolCigarettesCommercial1963/Joop%20Geesink's%20Kool%20Cigarettes%20Commercial%201963.mp4",
+          "start": 0,
+          "duration": 60.31,
+          "title": "Stop-Motion Kool Cigarettes Commercial",
+          "year": 1963,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/JoopGeesinksKoolCigarettesCommercial1963"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/Cascade19631962/Cascade1963-1962.mp4",
           "start": 0,
           "duration": 36.82,
@@ -244,19 +113,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Cascade19631962"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/HooverWalkOnAirConstellation1963TVCommercialXvid/Hoover%20Constellation%201963%20TV%20commercial_xvid.mp4",
-          "start": 0,
-          "duration": 10.36,
-          "title": "Hoover Walk On Air Constellation 1963 TV Commercials",
-          "year": 1963,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/HooverWalkOnAirConstellation1963TVCommercialXvid"
         },
         {
           "kind": "video",
@@ -273,52 +129,163 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Muriel1963Ad2/Muriel1963-ad2.mp4",
+          "src": "https://archive.org/download/1963BufferinTvCommercialAd/Bufferin.mp4",
           "start": 0,
-          "duration": 60.57,
-          "title": "1963 commercial: Muriel cigars (Ad 2)",
+          "duration": 94.06,
+          "title": "1963 Bufferin TV commercial ad",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Muriel1963Ad2"
+          "credit": "archive.org/details/1963BufferinTvCommercialAd"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MurielCigars1963Ad6/MurielCigars1963-ad6.mp4",
+          "src": "https://archive.org/download/ChexMates1963/Chex-Mates1963.mp4",
           "start": 0,
-          "duration": 59.26,
-          "title": "1963 commercial: Muriel cigars (Ad 6)",
+          "duration": 61.83,
+          "title": "1963 commercial for Chex Mates",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MurielCigars1963Ad6"
+          "credit": "archive.org/details/ChexMates1963"
         },
         {
           "kind": "card",
           "style": "sign-off",
           "duration": 8,
           "title": "That concludes our broadcast day",
-          "text": "WNTW thanks you for watching. Our programming will now repeat.",
+          "text": "WTDI thanks you for watching. Our programming will now repeat.",
           "year": 1963
         }
       ]
     },
     {
-      "number": 5,
-      "name": "WYRS",
-      "tagline": "Tonight, back then",
-      "year": 1972,
-      "totalDuration": 1526.12,
+      "number": 3,
+      "name": "WKTV",
+      "tagline": "Seven on your dial",
+      "year": 1964,
+      "totalDuration": 1495.82,
       "items": [
         {
           "kind": "card",
           "style": "station-id",
           "duration": 8,
-          "title": "WYRS · CHANNEL 5",
+          "title": "WKTV · CHANNEL 3",
+          "text": "Good evening. It's December 16, 1964. Stay tuned.",
+          "year": 1964
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/OzzieHarriet--Chess_Set/OzzieHarriet1314_Chess_Set.mp4",
+          "start": 0,
+          "duration": 663.585,
+          "title": "The Adventures of Ozzie and Harriet: Chess Set",
+          "year": 1964,
+          "airDate": "1964-12-16",
+          "category": "program",
+          "part": 1,
+          "parts": 2,
+          "credit": "archive.org/details/OzzieHarriet--Chess_Set"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1964DutchMasters/1964DutchMasters.mp4",
+          "start": 0,
+          "duration": 60.98,
+          "title": "1964 commercial: Dutch Masters",
+          "year": 1964,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1964DutchMasters"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1964-commercial-break-chef-boy-ar-dee-pizza-aero-shave/1964%20commercial%20break%20-%20Chef%20Boy-ar-dee%20Pizza%2C%20Aero%20Shave.mp4",
+          "start": 0,
+          "duration": 61.5,
+          "title": "1964 commercial break - Chef Boy-Ar-Dee Pizza, Aero Shave",
+          "year": 1964,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1964-commercial-break-chef-boy-ar-dee-pizza-aero-shave"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/OzzieHarriet--Chess_Set/OzzieHarriet1314_Chess_Set.mp4",
+          "start": 663.585,
+          "duration": 663.585,
+          "title": "The Adventures of Ozzie and Harriet: Chess Set",
+          "year": 1964,
+          "airDate": "1964-12-16",
+          "category": "program",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/OzzieHarriet--Chess_Set"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/FosterClarkSTomatoSoup1964TVCommercial1Xvid/Foster%20Clark_s%20Soup%20Cubes%201964%20TV%20commercial_xvid.mp4",
+          "start": 0,
+          "duration": 13.44,
+          "title": "Foster Clark's Soup 1964 TV Commercial",
+          "year": 1964,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/FosterClarkSTomatoSoup1964TVCommercial1Xvid"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1964SponsorTagForPhilips/1964%20sponsor%20tag%20for%20Philips.mp4",
+          "start": 0,
+          "duration": 12.73,
+          "title": "1964 sponsor tag for Philips",
+          "year": 1964,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1964SponsorTagForPhilips"
+        },
+        {
+          "kind": "card",
+          "style": "sign-off",
+          "duration": 8,
+          "title": "That concludes our broadcast day",
+          "text": "WKTV thanks you for watching. Our programming will now repeat.",
+          "year": 1964
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "WNTW",
+      "tagline": "The way it was",
+      "year": 1972,
+      "totalDuration": 788.77,
+      "items": [
+        {
+          "kind": "card",
+          "style": "station-id",
+          "duration": 8,
+          "title": "WNTW · CHANNEL 4",
           "text": "Good evening. It's December 16, 1972. Stay tuned.",
           "year": 1972
         },
@@ -329,45 +296,6 @@
           "title": "December 16, 1972",
           "text": "The Constitution of the People's Republic of Bangladesh is enacted.",
           "year": 1972
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/e_history_StreamRoot_DH_0910_19721216_01/e_history_StreamRoot_DH_0910_19721216_01.mp4",
-          "start": 0,
-          "duration": 652.67,
-          "title": "News No 0910",
-          "year": 1972,
-          "airDate": "1972-12-16",
-          "category": "program",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/e_history_StreamRoot_DH_0910_19721216_01"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/malt-o-meal-1970/Malt-O-Meal-1970.mp4",
-          "start": 0,
-          "duration": 65.33,
-          "title": "Malt-O-Meal - Television Commercial, 16mm",
-          "year": 1972,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/malt-o-meal-1970"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/jenos-pizza-rolls-commercial-lone-ranger/JenosPizzaRolls-Commercial-LoneRanger.mp4",
-          "start": 0,
-          "duration": 64.57,
-          "title": "Jeno's Pizza Rolls - Television Commercial, 16mm",
-          "year": 1972,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/jenos-pizza-rolls-commercial-lone-ranger"
         },
         {
           "kind": "video",
@@ -384,52 +312,52 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1972-oldsmobile-cutlass-supreme-commercial-with-james-hampton-alternative-version/1972%20Oldsmobile%20Cutlass%20Supreme%20Commercial%20with%20James%20Hampton%20(alternative%20version).mp4",
+          "src": "https://archive.org/download/pillsbury-dough-boy-pop-n-fresh-dough-commercial-1972/Pillsbury%20Dough%20Boy%20-%20Pop%20n'%20Fresh%20Dough%20Commercial%201972.mp4",
           "start": 0,
-          "duration": 36.15,
-          "title": "1972 Oldsmobile Cutlass Supreme Commercial With James Hampton (alternative Version)",
+          "duration": 28.77,
+          "title": "Pillsbury Dough Boy Pop N' Fresh Dough Commercial 1972",
           "year": 1972,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1972-oldsmobile-cutlass-supreme-commercial-with-james-hampton-alternative-version"
+          "credit": "archive.org/details/pillsbury-dough-boy-pop-n-fresh-dough-commercial-1972"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/nicholas-lyndhurst-toffo/Nicholas%20Lyndhurst%20Toffo.mp4",
+          "src": "https://archive.org/download/jenos-pizza-rolls-commercial-lone-ranger/JenosPizzaRolls-Commercial-LoneRanger.mp4",
           "start": 0,
-          "duration": 11.97,
-          "title": "Nicholas Lyndhurst - Toffo sweets (1972) TV Commercial",
+          "duration": 64.57,
+          "title": "Jeno's Pizza Rolls - Television Commercial, 16mm",
           "year": 1972,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/nicholas-lyndhurst-toffo"
+          "credit": "archive.org/details/jenos-pizza-rolls-commercial-lone-ranger"
         },
         {
           "kind": "card",
           "style": "sign-off",
           "duration": 8,
           "title": "That concludes our broadcast day",
-          "text": "WYRS thanks you for watching. Our programming will now repeat.",
+          "text": "WNTW thanks you for watching. Our programming will now repeat.",
           "year": 1972
         }
       ]
     },
     {
-      "number": 6,
-      "name": "WHEN",
-      "tagline": "Stay tuned",
+      "number": 5,
+      "name": "WYRS",
+      "tagline": "Tonight, back then",
       "year": 1976,
-      "totalDuration": 1532.82,
+      "totalDuration": 1414.88,
       "items": [
         {
           "kind": "card",
           "style": "station-id",
           "duration": 8,
-          "title": "WHEN · CHANNEL 6",
+          "title": "WYRS · CHANNEL 5",
           "text": "Good evening. It's December 16, 1976. Stay tuned.",
           "year": 1976
         },
@@ -464,6 +392,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1976-commercial-for-outline-spread/1976%20commercial%20for%20Outline%20spread.mp4",
+          "start": 0,
+          "duration": 30.4,
+          "title": "1976 commercial for Outline spread",
+          "year": 1976,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1976-commercial-for-outline-spread"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1976-commercial-for-dark-secrets/1976%20commercial%20for%20Dark%20Secrets.mp4",
           "start": 0,
           "duration": 33.4,
@@ -474,19 +415,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1976-commercial-for-dark-secrets"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1976-commercial-for-liquid-gumption/1976%20commercial%20for%20Liquid%20Gumption.mp4",
-          "start": 0,
-          "duration": 29.71,
-          "title": "1976 commercial for Liquid Gumption",
-          "year": 1976,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1976-commercial-for-liquid-gumption"
         },
         {
           "kind": "video",
@@ -503,52 +431,52 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/comercials/Ideal%20Games%20Ad%20-%20Water%20Games%20And%20Jaws%20(1981%20UK).mp4",
+          "src": "https://archive.org/download/1976KFCCommercial/1976%20KFC%20Commercial.mp4",
           "start": 0,
-          "duration": 30.53,
-          "title": "Ideal Games Commercial Jaws",
+          "duration": 30.46,
+          "title": "Real Goodness from Kentucky Fried Chicken",
           "year": 1976,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/comercials"
+          "credit": "archive.org/details/1976KFCCommercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/randallparkerunbcommerialrawfootage/RandallParker-UNB-CommerialRawFootage.mp4",
+          "src": "https://archive.org/download/TriscuitsBettyBuckley/Triscuits%20-%20Betty%20Buckley.mp4",
           "start": 0,
-          "duration": 149.38,
-          "title": "Parker, Randall - UNB Commercial raw footage, 16mm film",
+          "duration": 30.82,
+          "title": "Triscuits with Betty Buckley",
           "year": 1976,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/randallparkerunbcommerialrawfootage"
+          "credit": "archive.org/details/TriscuitsBettyBuckley"
         },
         {
           "kind": "card",
           "style": "sign-off",
           "duration": 8,
           "title": "That concludes our broadcast day",
-          "text": "WHEN thanks you for watching. Our programming will now repeat.",
+          "text": "WYRS thanks you for watching. Our programming will now repeat.",
           "year": 1976
         }
       ]
     },
     {
-      "number": 7,
-      "name": "WOLD",
-      "tagline": "Your evening companion",
+      "number": 6,
+      "name": "WHEN",
+      "tagline": "Stay tuned",
       "year": 1977,
-      "totalDuration": 2001.071,
+      "totalDuration": 1991.611,
       "items": [
         {
           "kind": "card",
           "style": "station-id",
           "duration": 8,
-          "title": "WOLD · CHANNEL 7",
+          "title": "WHEN · CHANNEL 6",
           "text": "Good evening. It's December 16, 1977. Stay tuned.",
           "year": 1977
         },
@@ -583,29 +511,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
+          "src": "https://archive.org/download/TheSixMillionDollarManDannysInfernoPromo/The%20Six%20Million%20Dollar%20Man%20-%20Danny's%20Inferno%20promo.mp4",
           "start": 0,
-          "duration": 23.18,
-          "title": "The Boy Scouts Of America",
+          "duration": 21.38,
+          "title": "The Six Million Dollar Man - \"Danny's Inferno\" promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
+          "credit": "archive.org/details/TheSixMillionDollarManDannysInfernoPromo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977FutureCopThreesCompanyPromo/1977%20Future%20Cop%20Three's%20Company%20promo.mp4",
+          "src": "https://archive.org/download/1977AlmondJoyMounds/1977%20Almond%20Joy%20Mounds.mp4",
           "start": 0,
-          "duration": 24.33,
-          "title": "Future Cop/Three's Company promo",
+          "duration": 60.86,
+          "title": "Almond Joy and Mounds Candy Bars",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977FutureCopThreesCompanyPromo"
+          "credit": "archive.org/details/1977AlmondJoyMounds"
         },
         {
           "kind": "video",
@@ -630,29 +558,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
+          "src": "https://archive.org/download/star-wars-posters-retrto/70-s%20Commercials%20Vol.%2068_Segment_0_x264_003.mp4",
           "start": 0,
-          "duration": 30.29,
-          "title": "Have a Pepsi Day",
+          "duration": 30.6,
+          "title": "Star Wars Posters at Burger Chef (70's Commercial)",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HaveAPepsiDay"
+          "credit": "archive.org/details/star-wars-posters-retrto"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HappyDaysFonzieLovesPinkyPromo/1977%20Happy%20Days-Fonzie%20Loves%20Pinky%20promo.mp4",
+          "src": "https://archive.org/download/1977GoldenGrahamsCereal/1977%20Golden%20Grahams%20Cereal.mp4",
           "start": 0,
-          "duration": 30.62,
-          "title": "Happy Days/Fonzie Loves Pinky promo",
+          "duration": 30.02,
+          "title": "Oh, Those Golden Grahams!",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HappyDaysFonzieLovesPinkyPromo"
+          "credit": "archive.org/details/1977GoldenGrahamsCereal"
         },
         {
           "kind": "video",
@@ -669,29 +597,164 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
+          "src": "https://archive.org/download/CuprinolTVAdDucksBack/Cuprinol%20TV%20ad%20%20Hourglass.mp4",
           "start": 0,
-          "duration": 54,
-          "title": "Eight Is Enough promos",
+          "duration": 10.05,
+          "title": "Cuprinol Man TV Ads",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977EightIsEnoughPromos"
+          "credit": "archive.org/details/CuprinolTVAdDucksBack"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BlanskysBeautiesFishStarskyHutch/1977%20Blansky's%20Beauties%20Fish%20Starsky%20Hutch.mp4",
+          "src": "https://archive.org/download/1977PlaytexSeamlessSupportCanBeBeautifulBra/1977%20Playtex%20Seamless%20Support%20Can%20Be%20Beautiful%20Bra.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Blansky's Beauties/Fish/Starsky & Hutch promo",
+          "duration": 31.2,
+          "title": "Playtex Seamless Support Can Be Beautiful Bra",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977BlanskysBeautiesFishStarskyHutch"
+          "credit": "archive.org/details/1977PlaytexSeamlessSupportCanBeBeautifulBra"
+        },
+        {
+          "kind": "card",
+          "style": "sign-off",
+          "duration": 8,
+          "title": "That concludes our broadcast day",
+          "text": "WHEN thanks you for watching. Our programming will now repeat.",
+          "year": 1977
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "WOLD",
+      "tagline": "Your evening companion",
+      "year": 1980,
+      "totalDuration": 1533.89,
+      "items": [
+        {
+          "kind": "card",
+          "style": "station-id",
+          "duration": 8,
+          "title": "WOLD · CHANNEL 7",
+          "text": "Good evening. It's December 16, 1980. Stay tuned.",
+          "year": 1980
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 16, 1980",
+          "text": "Died today: Colonel Sanders, American businessman, founded KFC (born 1890)",
+          "year": 1980
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/password-plus-12-16-80/Password%20Plus%20-%2012%3A16%3A80.mp4",
+          "start": 0,
+          "duration": 669.1,
+          "title": "Password Plus - Suzanne/Bette",
+          "year": 1980,
+          "airDate": "1980-12-16",
+          "category": "program",
+          "part": 1,
+          "parts": 2,
+          "credit": "archive.org/details/password-plus-12-16-80"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/sinutab_commercial/sinutab_commercial_512kb.mp4",
+          "start": 0,
+          "duration": 29.99,
+          "title": "Sinutab Commercial",
+          "year": 1980,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/sinutab_commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TVGuide1980/TVGuide1980.mp4",
+          "start": 0,
+          "duration": 20.34,
+          "title": "1980 commercial for TV Guide",
+          "year": 1980,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TVGuide1980"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/password-plus-12-16-80/Password%20Plus%20-%2012%3A16%3A80.mp4",
+          "start": 669.1,
+          "duration": 669.1,
+          "title": "Password Plus - Suzanne/Bette",
+          "year": 1980,
+          "airDate": "1980-12-16",
+          "category": "program",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/password-plus-12-16-80"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/crunch_and_munch_commercial/crunch_and_munch_commercial_512kb.mp4",
+          "start": 0,
+          "duration": 30.09,
+          "title": "Crunch and Munch Commercial",
+          "year": 1980,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/crunch_and_munch_commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1980TVGuideFirePreventionNews4/1980%20-%20TV%20Guide%2C%20Fire%20Prevention%2C%20News%204.mp4",
+          "start": 0,
+          "duration": 70.27,
+          "title": "1980 commercials: TV Guide, Fire Prevention, News 4",
+          "year": 1980,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1980TVGuideFirePreventionNews4"
+        },
+        {
+          "kind": "card",
+          "style": "custom",
+          "duration": 5,
+          "title": "News Roundup",
+          "text": "More of the news on December 16, 1980…",
+          "year": 1980
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 16, 1980",
+          "text": "Died today: Hellmuth Walter, German-American engineer (born 1900)",
+          "year": 1980
         },
         {
           "kind": "card",
@@ -699,7 +762,7 @@
           "duration": 8,
           "title": "That concludes our broadcast day",
           "text": "WOLD thanks you for watching. Our programming will now repeat.",
-          "year": 1977
+          "year": 1980
         }
       ]
     },
@@ -707,446 +770,6 @@
       "number": 8,
       "name": "WPST",
       "tagline": "Your window to yesterday",
-      "year": 1982,
-      "totalDuration": 6558.543,
-      "items": [
-        {
-          "kind": "card",
-          "style": "station-id",
-          "duration": 8,
-          "title": "WPST · CHANNEL 8",
-          "text": "Good evening. It's December 16, 1982. Stay tuned.",
-          "year": 1982
-        },
-        {
-          "kind": "card",
-          "style": "headline",
-          "duration": 10,
-          "title": "December 16, 1982",
-          "text": "Died today: Colin Chapman, English engineer and businessman, founded Lotus Cars (born 1928)",
-          "year": 1982
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/WMAR_JACKA_1213_004_DIG/WMAR_JACKA_1213_004_DIG.mp4",
-          "start": 0,
-          "duration": 598.107,
-          "title": "Jack Anderson Confidential",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "news",
-          "part": 1,
-          "parts": 3,
-          "credit": "archive.org/details/WMAR_JACKA_1213_004_DIG"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
-          "start": 0,
-          "duration": 22.96,
-          "title": "1982 commercial: Top'n'Fill cake topping & filling",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
-          "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/WMAR_JACKA_1213_004_DIG/WMAR_JACKA_1213_004_DIG.mp4",
-          "start": 598.107,
-          "duration": 598.107,
-          "title": "Jack Anderson Confidential",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "news",
-          "part": 2,
-          "parts": 3,
-          "credit": "archive.org/details/WMAR_JACKA_1213_004_DIG"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ultra-brite-roller-disco-commercial-1982/Ultra%20Brite%20Roller%20Disco%20Commercial%20-%201982.mp4",
-          "start": 0,
-          "duration": 30.35,
-          "title": "Ultra Brite Roller Disco Commercial 1982",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/ultra-brite-roller-disco-commercial-1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
-          "start": 0,
-          "duration": 10.84,
-          "title": "1982 commercial: Computer Fair",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/ComputerFair1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/WMAR_JACKA_1213_004_DIG/WMAR_JACKA_1213_004_DIG.mp4",
-          "start": 1196.213,
-          "duration": 598.107,
-          "title": "Jack Anderson Confidential",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "news",
-          "part": 3,
-          "parts": 3,
-          "credit": "archive.org/details/WMAR_JACKA_1213_004_DIG"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
-          "start": 0,
-          "duration": 30.32,
-          "title": "1982 commercial: Denclen",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Denclen1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/greatscoutcathouse-ads-1982/09%20-%20ad%20break%20between%20programs.mp4",
-          "start": 0,
-          "duration": 125.23,
-          "title": "Channel Seven - ad breaks etc. from \"The Great Scout & Cathouse Thursday\" (30/06/1982)",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/greatscoutcathouse-ads-1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tpir-4714d_202204/tpir-4714d.mp4",
-          "start": 0,
-          "duration": 600.002,
-          "title": "The Price is Right (December 16, 1982)",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "program",
-          "part": 1,
-          "parts": 6,
-          "credit": "archive.org/details/tpir-4714d_202204"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
-          "start": 0,
-          "duration": 22.96,
-          "title": "1982 commercial: Top'n'Fill cake topping & filling",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
-          "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tpir-4714d_202204/tpir-4714d.mp4",
-          "start": 600.002,
-          "duration": 600.002,
-          "title": "The Price is Right (December 16, 1982)",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "program",
-          "part": 2,
-          "parts": 6,
-          "credit": "archive.org/details/tpir-4714d_202204"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ultra-brite-roller-disco-commercial-1982/Ultra%20Brite%20Roller%20Disco%20Commercial%20-%201982.mp4",
-          "start": 0,
-          "duration": 30.35,
-          "title": "Ultra Brite Roller Disco Commercial 1982",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/ultra-brite-roller-disco-commercial-1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
-          "start": 0,
-          "duration": 10.84,
-          "title": "1982 commercial: Computer Fair",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/ComputerFair1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tpir-4714d_202204/tpir-4714d.mp4",
-          "start": 1200.003,
-          "duration": 600.002,
-          "title": "The Price is Right (December 16, 1982)",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "program",
-          "part": 3,
-          "parts": 6,
-          "credit": "archive.org/details/tpir-4714d_202204"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
-          "start": 0,
-          "duration": 30.32,
-          "title": "1982 commercial: Denclen",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Denclen1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/greatscoutcathouse-ads-1982/09%20-%20ad%20break%20between%20programs.mp4",
-          "start": 0,
-          "duration": 125.23,
-          "title": "Channel Seven - ad breaks etc. from \"The Great Scout & Cathouse Thursday\" (30/06/1982)",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/greatscoutcathouse-ads-1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tpir-4714d_202204/tpir-4714d.mp4",
-          "start": 1800.005,
-          "duration": 600.002,
-          "title": "The Price is Right (December 16, 1982)",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "program",
-          "part": 4,
-          "parts": 6,
-          "credit": "archive.org/details/tpir-4714d_202204"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
-          "start": 0,
-          "duration": 22.96,
-          "title": "1982 commercial: Top'n'Fill cake topping & filling",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
-          "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tpir-4714d_202204/tpir-4714d.mp4",
-          "start": 2400.007,
-          "duration": 600.002,
-          "title": "The Price is Right (December 16, 1982)",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "program",
-          "part": 5,
-          "parts": 6,
-          "credit": "archive.org/details/tpir-4714d_202204"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ultra-brite-roller-disco-commercial-1982/Ultra%20Brite%20Roller%20Disco%20Commercial%20-%201982.mp4",
-          "start": 0,
-          "duration": 30.35,
-          "title": "Ultra Brite Roller Disco Commercial 1982",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/ultra-brite-roller-disco-commercial-1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
-          "start": 0,
-          "duration": 10.84,
-          "title": "1982 commercial: Computer Fair",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/ComputerFair1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tpir-4714d_202204/tpir-4714d.mp4",
-          "start": 3000.008,
-          "duration": 600.002,
-          "title": "The Price is Right (December 16, 1982)",
-          "year": 1982,
-          "airDate": "1982-12-16",
-          "category": "program",
-          "part": 6,
-          "parts": 6,
-          "credit": "archive.org/details/tpir-4714d_202204"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
-          "start": 0,
-          "duration": 30.32,
-          "title": "1982 commercial: Denclen",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Denclen1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/greatscoutcathouse-ads-1982/09%20-%20ad%20break%20between%20programs.mp4",
-          "start": 0,
-          "duration": 125.23,
-          "title": "Channel Seven - ad breaks etc. from \"The Great Scout & Cathouse Thursday\" (30/06/1982)",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/greatscoutcathouse-ads-1982"
-        },
-        {
-          "kind": "card",
-          "style": "sign-off",
-          "duration": 8,
-          "title": "That concludes our broadcast day",
-          "text": "WPST thanks you for watching. Our programming will now repeat.",
-          "year": 1982
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "name": "WDAY",
-      "tagline": "Seven on your dial",
       "year": 1983,
       "totalDuration": 4431.832,
       "items": [
@@ -1154,7 +777,7 @@
           "kind": "card",
           "style": "station-id",
           "duration": 8,
-          "title": "WDAY · CHANNEL 9",
+          "title": "WPST · CHANNEL 8",
           "text": "Good evening. It's December 16, 1983. Stay tuned.",
           "year": 1983
         },
@@ -1461,15 +1084,15 @@
           "style": "sign-off",
           "duration": 8,
           "title": "That concludes our broadcast day",
-          "text": "WDAY thanks you for watching. Our programming will now repeat.",
+          "text": "WPST thanks you for watching. Our programming will now repeat.",
           "year": 1983
         }
       ]
     },
     {
-      "number": 10,
-      "name": "WNOW",
-      "tagline": "The way it was",
+      "number": 9,
+      "name": "WDAY",
+      "tagline": "Seven on your dial",
       "year": 1989,
       "totalDuration": 5496.23,
       "items": [
@@ -1477,7 +1100,7 @@
           "kind": "card",
           "style": "station-id",
           "duration": 8,
-          "title": "WNOW · CHANNEL 10",
+          "title": "WDAY · CHANNEL 9",
           "text": "Good evening. It's December 16, 1989. Stay tuned.",
           "year": 1989
         },
@@ -1933,8 +1556,456 @@
           "style": "sign-off",
           "duration": 8,
           "title": "That concludes our broadcast day",
-          "text": "WNOW thanks you for watching. Our programming will now repeat.",
+          "text": "WDAY thanks you for watching. Our programming will now repeat.",
           "year": 1989
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "WNOW",
+      "tagline": "The way it was",
+      "year": 1993,
+      "totalDuration": 6847.012,
+      "items": [
+        {
+          "kind": "card",
+          "style": "station-id",
+          "duration": 8,
+          "title": "WNOW · CHANNEL 10",
+          "text": "Good evening. It's December 16, 1993. Stay tuned.",
+          "year": 1993
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 16, 1993",
+          "text": "Died today: Moses Gunn, American actor (born 1929)",
+          "year": 1993
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1993-12-16/tagesschau-20-clock-evening-news-1993-12-16.mp4",
+          "start": 0,
+          "duration": 434.835,
+          "title": "Tagesschau 20-clock Evening News",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "news",
+          "part": 1,
+          "parts": 2,
+          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1993-12-16"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1993-12-16/tagesschau-20-clock-evening-news-1993-12-16.mp4",
+          "start": 434.835,
+          "duration": 434.835,
+          "title": "Tagesschau 20-clock Evening News",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "news",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1993-12-16"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 16, 1993",
+          "text": "Died today: Kakuei Tanaka, Japanese soldier and politician, 64th Prime Minister of Japan (born 1918)",
+          "year": 1993
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993-12-16-romans-chapter-2/1993-12-16%20Romans%20Chapter%202.mp4",
+          "start": 0,
+          "duration": 673.446,
+          "title": "New Wine Church of Fullerton Ca 1993 12 16 Romans Chapter 2",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "program",
+          "part": 1,
+          "parts": 7,
+          "credit": "archive.org/details/1993-12-16-romans-chapter-2"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993-12-16-romans-chapter-2/1993-12-16%20Romans%20Chapter%202.mp4",
+          "start": 673.446,
+          "duration": 673.446,
+          "title": "New Wine Church of Fullerton Ca 1993 12 16 Romans Chapter 2",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "program",
+          "part": 2,
+          "parts": 7,
+          "credit": "archive.org/details/1993-12-16-romans-chapter-2"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993-12-16-romans-chapter-2/1993-12-16%20Romans%20Chapter%202.mp4",
+          "start": 1346.891,
+          "duration": 673.446,
+          "title": "New Wine Church of Fullerton Ca 1993 12 16 Romans Chapter 2",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "program",
+          "part": 3,
+          "parts": 7,
+          "credit": "archive.org/details/1993-12-16-romans-chapter-2"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993-12-16-romans-chapter-2/1993-12-16%20Romans%20Chapter%202.mp4",
+          "start": 2020.337,
+          "duration": 673.446,
+          "title": "New Wine Church of Fullerton Ca 1993 12 16 Romans Chapter 2",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "program",
+          "part": 4,
+          "parts": 7,
+          "credit": "archive.org/details/1993-12-16-romans-chapter-2"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993-12-16-romans-chapter-2/1993-12-16%20Romans%20Chapter%202.mp4",
+          "start": 2693.783,
+          "duration": 673.446,
+          "title": "New Wine Church of Fullerton Ca 1993 12 16 Romans Chapter 2",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "program",
+          "part": 5,
+          "parts": 7,
+          "credit": "archive.org/details/1993-12-16-romans-chapter-2"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993-12-16-romans-chapter-2/1993-12-16%20Romans%20Chapter%202.mp4",
+          "start": 3367.229,
+          "duration": 673.446,
+          "title": "New Wine Church of Fullerton Ca 1993 12 16 Romans Chapter 2",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "program",
+          "part": 6,
+          "parts": 7,
+          "credit": "archive.org/details/1993-12-16-romans-chapter-2"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/thesimpsonskfccommercialscanadaonly1993/The%20Simpsons%20-%20KFC%20Commercials%20-%20Canada%20Only%20(1993).mp4",
+          "start": 0,
+          "duration": 82.8,
+          "title": "The Simpsons KFC Commercials Canada Only",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/thesimpsonskfccommercialscanadaonly1993"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993-12-16-romans-chapter-2/1993-12-16%20Romans%20Chapter%202.mp4",
+          "start": 4040.674,
+          "duration": 673.446,
+          "title": "New Wine Church of Fullerton Ca 1993 12 16 Romans Chapter 2",
+          "year": 1993,
+          "airDate": "1993-12-16",
+          "category": "program",
+          "part": 7,
+          "parts": 7,
+          "credit": "archive.org/details/1993-12-16-romans-chapter-2"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1993variouscommercials/1993%20Oreo%20Cookie%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.78,
+          "title": "Various 1993 Commercials/Promos",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1993variouscommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vts-01-1_20230709_0957/CBS%20Saturday%20Mornings%20VHS%20(1992-93)/VTS_01_6.mp4",
+          "start": 0,
+          "duration": 87.29,
+          "title": "CBS Saturday Mornings VHS (1992-93)",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vts-01-1_20230709_0957"
+        },
+        {
+          "kind": "card",
+          "style": "sign-off",
+          "duration": 8,
+          "title": "That concludes our broadcast day",
+          "text": "WNOW thanks you for watching. Our programming will now repeat.",
+          "year": 1993
         }
       ]
     },
@@ -1943,7 +2014,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1994,
-      "totalDuration": 8736.49,
+      "totalDuration": 10234.22,
       "items": [
         {
           "kind": "card",
@@ -1965,92 +2036,6 @@
           "part": 1,
           "parts": 2,
           "credit": "archive.org/details/tagesschau-20-clock-evening-news-1994-12-16"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
-          "start": 0,
-          "duration": 61.65,
-          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
-          "start": 0,
-          "duration": 30.12,
-          "title": "VHS Commercial: CIVIC DENTAL",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1994-12-16/tagesschau-20-clock-evening-news-1994-12-16.mp4",
-          "start": 392.855,
-          "duration": 392.855,
-          "title": "Tagesschau 20-clock Evening News",
-          "year": 1994,
-          "airDate": "1994-12-16",
-          "category": "news",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1994-12-16"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
-          "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
-          "start": 0,
-          "duration": 65.75,
-          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/secret-place-promo-1"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/12-16-94.dvd/12-16-94.dvd.mp4",
-          "start": 0,
-          "duration": 691.231,
-          "title": "RINGS - 1994/12/16 - FIGHTING NETWORK RINGS 1994 TOURNAMENT SEMI-FINAL",
-          "year": 1994,
-          "airDate": "1994-12-16",
-          "category": "program",
-          "part": 1,
-          "parts": 10,
-          "credit": "archive.org/details/12-16-94.dvd"
         },
         {
           "kind": "card",
@@ -2088,16 +2073,55 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/12-16-94.dvd/12-16-94.dvd.mp4",
-          "start": 691.231,
-          "duration": 691.231,
-          "title": "RINGS - 1994/12/16 - FIGHTING NETWORK RINGS 1994 TOURNAMENT SEMI-FINAL",
+          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1994-12-16/tagesschau-20-clock-evening-news-1994-12-16.mp4",
+          "start": 392.855,
+          "duration": 392.855,
+          "title": "Tagesschau 20-clock Evening News",
+          "year": 1994,
+          "airDate": "1994-12-16",
+          "category": "news",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1994-12-16"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
+          "start": 0,
+          "duration": 65.75,
+          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/secret-place-promo-1"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "start": 0,
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/supermarket-sweep-12-16-94/Supermarket%20Sweep%20-%2012%3A16%3A94.mp4",
+          "start": 0,
+          "duration": 653.135,
+          "title": "Supermarket Sweep - Karen & Pam/Steven & Wendy/Michelle & Debbie",
           "year": 1994,
           "airDate": "1994-12-16",
           "category": "program",
-          "part": 2,
-          "parts": 10,
-          "credit": "archive.org/details/12-16-94.dvd"
+          "part": 1,
+          "parts": 2,
+          "credit": "archive.org/details/supermarket-sweep-12-16-94"
         },
         {
           "kind": "card",
@@ -2122,6 +2146,79 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "start": 0,
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/31_20200125"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/supermarket-sweep-12-16-94/Supermarket%20Sweep%20-%2012%3A16%3A94.mp4",
+          "start": 653.135,
+          "duration": 653.135,
+          "title": "Supermarket Sweep - Karen & Pam/Steven & Wendy/Michelle & Debbie",
+          "year": 1994,
+          "airDate": "1994-12-16",
+          "category": "program",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/supermarket-sweep-12-16-94"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
+          "start": 0,
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
+          "start": 0,
+          "duration": 65.75,
+          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/secret-place-promo-1"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/12-16-94.dvd/12-16-94.dvd.mp4",
+          "start": 0,
+          "duration": 691.231,
+          "title": "RINGS - 1994/12/16 - FIGHTING NETWORK RINGS 1994 TOURNAMENT SEMI-FINAL",
+          "year": 1994,
+          "airDate": "1994-12-16",
+          "category": "program",
+          "part": 1,
+          "parts": 10,
+          "credit": "archive.org/details/12-16-94.dvd"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
           "duration": 14.95,
@@ -2132,6 +2229,66 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "start": 0,
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/12-16-94.dvd/12-16-94.dvd.mp4",
+          "start": 691.231,
+          "duration": 691.231,
+          "title": "RINGS - 1994/12/16 - FIGHTING NETWORK RINGS 1994 TOURNAMENT SEMI-FINAL",
+          "year": 1994,
+          "airDate": "1994-12-16",
+          "category": "program",
+          "part": 2,
+          "parts": 10,
+          "credit": "archive.org/details/12-16-94.dvd"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "start": 0,
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/31_20200125"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
+          "start": 0,
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "video",
@@ -2169,16 +2326,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
-          "duration": 30.03,
-          "title": "New Orleans TV Ads and Promos - 1994",
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/31_20200125"
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
         },
         {
           "kind": "video",
@@ -2203,19 +2360,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
-          "start": 0,
-          "duration": 61.65,
-          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
           "start": 0,
           "duration": 30.12,
@@ -2226,6 +2370,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "start": 0,
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/31_20200125"
         },
         {
           "kind": "video",
@@ -2250,16 +2407,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "video",
@@ -2297,29 +2454,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
-          "duration": 30.03,
-          "title": "New Orleans TV Ads and Promos - 1994",
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/31_20200125"
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
           "start": 0,
-          "duration": 61.65,
-          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
         },
         {
           "kind": "video",
@@ -2344,29 +2501,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
-          "duration": 30.12,
-          "title": "VHS Commercial: CIVIC DENTAL",
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+          "credit": "archive.org/details/31_20200125"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "video",
@@ -2404,16 +2561,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
-          "duration": 30.03,
-          "title": "New Orleans TV Ads and Promos - 1994",
+          "duration": 14.95,
+          "title": "1994 Speed Movie Videocasette Commercial",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/31_20200125"
+          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
         },
         {
           "kind": "video",
@@ -2438,19 +2595,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
-          "start": 0,
-          "duration": 61.65,
-          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
           "start": 0,
           "duration": 30.12,
@@ -2461,6 +2605,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/31_20200125/35.mp4",
+          "start": 0,
+          "duration": 30.03,
+          "title": "New Orleans TV Ads and Promos - 1994",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/31_20200125"
         },
         {
           "kind": "video",
@@ -2477,16 +2634,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
+          "src": "https://archive.org/download/trung-tam-bang-nhac-the-he-tre/TRUNG%20T%C3%82M%20B%C4%82NG%20NH%E1%BA%A0C%20TH%E1%BA%BE%20H%E1%BB%86%20TR%E1%BA%BA%20(DVD%20Version).mp4",
           "start": 0,
-          "duration": 14.95,
-          "title": "1994 Speed Movie Videocasette Commercial",
+          "duration": 61.65,
+          "title": "DVD Commercial: TRUNG TÂM BĂNG NHẠC THẾ HỆ TRẺ",
           "year": 1994,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+          "credit": "archive.org/details/trung-tam-bang-nhac-the-he-tre"
         },
         {
           "kind": "video",
@@ -2516,7 +2673,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1996,
-      "totalDuration": 9186.178,
+      "totalDuration": 5337.191,
       "items": [
         {
           "kind": "card",
@@ -2557,6 +2714,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
+          "start": 0,
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
           "duration": 95.12,
@@ -2567,19 +2737,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-nick-jr-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
-          "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
         },
         {
           "kind": "video",
@@ -2643,6 +2800,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
           "start": 0,
           "duration": 13.62,
@@ -2653,19 +2823,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/0124-144046"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -2690,6 +2847,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
+          "start": 0,
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
           "duration": 95.12,
@@ -2700,19 +2870,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-nick-jr-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
-          "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
         },
         {
           "kind": "video",
@@ -2755,16 +2912,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/19961216NSPRS043/1996-12-16_NSPRS_043_the-art-of-meditation.mp4",
+          "src": "https://archive.org/download/1996-12-16-jackie-contest-pt-1/1996-12-16%20Jackie%20Contest%20PT1.mp4",
           "start": 0,
-          "duration": 718.594,
-          "title": "1996-12-16 NSPRS 043 - The Art of Meditation",
+          "duration": 585.937,
+          "title": "1996 12 16 Jackie Contest PT 1",
           "year": 1996,
           "airDate": "1996-12-16",
           "category": "program",
           "part": 1,
-          "parts": 7,
-          "credit": "archive.org/details/19961216NSPRS043"
+          "parts": 3,
+          "credit": "archive.org/details/1996-12-16-jackie-contest-pt-1"
         },
         {
           "kind": "card",
@@ -2773,6 +2930,19 @@
           "title": "We'll be right back",
           "text": "Stay tuned!",
           "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
         },
         {
           "kind": "video",
@@ -2789,29 +2959,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/19961216NSPRS043/1996-12-16_NSPRS_043_the-art-of-meditation.mp4",
-          "start": 718.594,
-          "duration": 718.594,
-          "title": "1996-12-16 NSPRS 043 - The Art of Meditation",
+          "src": "https://archive.org/download/1996-12-16-jackie-contest-pt-1/1996-12-16%20Jackie%20Contest%20PT1.mp4",
+          "start": 585.937,
+          "duration": 585.937,
+          "title": "1996 12 16 Jackie Contest PT 1",
           "year": 1996,
           "airDate": "1996-12-16",
           "category": "program",
           "part": 2,
-          "parts": 7,
-          "credit": "archive.org/details/19961216NSPRS043"
+          "parts": 3,
+          "credit": "archive.org/details/1996-12-16-jackie-contest-pt-1"
         },
         {
           "kind": "card",
@@ -2820,6 +2977,19 @@
           "title": "We'll be right back",
           "text": "Stay tuned!",
           "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
+          "start": 0,
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
         },
         {
           "kind": "video",
@@ -2836,37 +3006,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
-          "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/19961216NSPRS043/1996-12-16_NSPRS_043_the-art-of-meditation.mp4",
-          "start": 1437.189,
-          "duration": 718.594,
-          "title": "1996-12-16 NSPRS 043 - The Art of Meditation",
+          "src": "https://archive.org/download/1996-12-16-jackie-contest-pt-1/1996-12-16%20Jackie%20Contest%20PT1.mp4",
+          "start": 1171.873,
+          "duration": 585.937,
+          "title": "1996 12 16 Jackie Contest PT 1",
           "year": 1996,
           "airDate": "1996-12-16",
           "category": "program",
           "part": 3,
-          "parts": 7,
-          "credit": "archive.org/details/19961216NSPRS043"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
+          "parts": 3,
+          "credit": "archive.org/details/1996-12-16-jackie-contest-pt-1"
         },
         {
           "kind": "video",
@@ -2893,186 +3042,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/19961216NSPRS043/1996-12-16_NSPRS_043_the-art-of-meditation.mp4",
-          "start": 2155.783,
-          "duration": 718.594,
-          "title": "1996-12-16 NSPRS 043 - The Art of Meditation",
-          "year": 1996,
-          "airDate": "1996-12-16",
-          "category": "program",
-          "part": 4,
-          "parts": 7,
-          "credit": "archive.org/details/19961216NSPRS043"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
-          "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/0124-144046"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/19961216NSPRS043/1996-12-16_NSPRS_043_the-art-of-meditation.mp4",
-          "start": 2874.377,
-          "duration": 718.594,
-          "title": "1996-12-16 NSPRS 043 - The Art of Meditation",
-          "year": 1996,
-          "airDate": "1996-12-16",
-          "category": "program",
-          "part": 5,
-          "parts": 7,
-          "credit": "archive.org/details/19961216NSPRS043"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
-          "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
-          "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/19961216NSPRS043/1996-12-16_NSPRS_043_the-art-of-meditation.mp4",
-          "start": 3592.971,
-          "duration": 718.594,
-          "title": "1996-12-16 NSPRS 043 - The Art of Meditation",
-          "year": 1996,
-          "airDate": "1996-12-16",
-          "category": "program",
-          "part": 6,
-          "parts": 7,
-          "credit": "archive.org/details/19961216NSPRS043"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/kvbc-ch-3-1996-the-good-guys-wow-multimedia-superstore/KVBC%20Ch%203%20-%201996%20-%20The%20Good%20Guys!-WOW!%20Multimedia%20Superstore.mp4",
-          "start": 0,
-          "duration": 30.04,
-          "title": "KVBC Ch. 3 - (1996) The Good Guys! WOW! Multimedia Superstore Commercial",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/kvbc-ch-3-1996-the-good-guys-wow-multimedia-superstore"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
-          "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/19961216NSPRS043/1996-12-16_NSPRS_043_the-art-of-meditation.mp4",
-          "start": 4311.566,
-          "duration": 718.594,
-          "title": "1996-12-16 NSPRS 043 - The Art of Meditation",
-          "year": 1996,
-          "airDate": "1996-12-16",
-          "category": "program",
-          "part": 7,
-          "parts": 7,
-          "credit": "archive.org/details/19961216NSPRS043"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
-          "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/0124-144046"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "card",
