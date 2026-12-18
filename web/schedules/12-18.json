@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-18",
   "title": "This Day in History — December 18",
-  "publishedAt": "2026-12-17T09:11:13.014Z",
+  "publishedAt": "2026-12-18T09:08:35.795Z",
   "channels": [
     {
       "number": 2,
@@ -855,7 +855,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1979,
-      "totalDuration": 3779.33,
+      "totalDuration": 3690.15,
       "items": [
         {
           "kind": "card",
@@ -935,19 +935,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/battlestargalacticatoys/Mattel%20Battlestar%20Galactica%20Cylon%20toy%20commercial%201979_Segment_0_x264_001.mp4",
-          "start": 0,
-          "duration": 30.01,
-          "title": "Mattel Battlestar Galactica Cylon Toy Commercial",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/battlestargalacticatoys"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
           "start": 0,
           "duration": 29.56,
@@ -958,6 +945,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/ComputerPerfection_Dec79"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/toys-us-discotheque-commercial-1979/Toys%20%D0%AF%20Us%20-%20Discotheque%20(Commercial%2C%201979).mp4",
+          "start": 0,
+          "duration": 30.73,
+          "title": "Toys \"Я\" Us - \"Discotheque\" (Commercial, 1979)",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/toys-us-discotheque-commercial-1979"
         },
         {
           "kind": "video",
@@ -982,29 +982,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/mickey-mouse-disco-record-offer-1979/Mickey%20Mouse%20Disco%20(Record%20Offer%2C%201979).mp4",
+          "src": "https://archive.org/download/sega_gremlin_tape_archive/19%20-%201983%20Star%20Trek%20Home%20Game%20Commercial.mp4",
           "start": 0,
-          "duration": 122.09,
-          "title": "Mickey Mouse Disco ( Record Offer, 1979)",
+          "duration": 30.63,
+          "title": "The Sega-Gremlin Tape Archive",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/mickey-mouse-disco-record-offer-1979"
+          "credit": "archive.org/details/sega_gremlin_tape_archive"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/toys-us-discotheque-commercial-1979/Toys%20%D0%AF%20Us%20-%20Discotheque%20(Commercial%2C%201979).mp4",
+          "src": "https://archive.org/download/cadburys-caramel-rabbit-1979-tv-advert/Cadburys%20Caramel%20Rabbit%201979%20TV%20Advert.mp4",
           "start": 0,
-          "duration": 30.73,
-          "title": "Toys \"Я\" Us - \"Discotheque\" (Commercial, 1979)",
+          "duration": 31.57,
+          "title": "Cadbury's Caramel - Take It Easy (1979) TV Advert",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/toys-us-discotheque-commercial-1979"
+          "credit": "archive.org/details/cadburys-caramel-rabbit-1979-tv-advert"
         },
         {
           "kind": "video",
@@ -1068,19 +1068,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/battlestargalacticatoys/Mattel%20Battlestar%20Galactica%20Cylon%20toy%20commercial%201979_Segment_0_x264_001.mp4",
-          "start": 0,
-          "duration": 30.01,
-          "title": "Mattel Battlestar Galactica Cylon Toy Commercial",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/battlestargalacticatoys"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
           "start": 0,
           "duration": 29.56,
@@ -1091,6 +1078,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/ComputerPerfection_Dec79"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/toys-us-discotheque-commercial-1979/Toys%20%D0%AF%20Us%20-%20Discotheque%20(Commercial%2C%201979).mp4",
+          "start": 0,
+          "duration": 30.73,
+          "title": "Toys \"Я\" Us - \"Discotheque\" (Commercial, 1979)",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/toys-us-discotheque-commercial-1979"
         },
         {
           "kind": "card",
@@ -1855,7 +1855,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1992,
-      "totalDuration": 6409.491,
+      "totalDuration": 6558.421,
       "items": [
         {
           "kind": "card",
@@ -1896,6 +1896,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
+          "start": 0,
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/crookandchase-1992"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
           "start": 0,
           "duration": 86.19,
@@ -1906,19 +1919,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
-          "start": 0,
-          "duration": 16.07,
-          "title": "Sonic Commercials",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/sonikku"
         },
         {
           "kind": "video",
@@ -1943,16 +1943,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
+          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
           "start": 0,
-          "duration": 109.48,
-          "title": "Crook & Chase episode fragments (1991-1993)",
+          "duration": 165,
+          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/crookandchase-1992"
+          "credit": "archive.org/details/1992-uan-2"
         },
         {
           "kind": "video",
@@ -1990,29 +1990,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
+          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
           "start": 0,
-          "duration": 165,
-          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
+          "duration": 16.07,
+          "title": "Sonic Commercials",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-uan-2"
+          "credit": "archive.org/details/sonikku"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
           "start": 0,
-          "duration": 86.19,
-          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
+          "credit": "archive.org/details/crookandchase-1992"
         },
         {
           "kind": "video",
@@ -2037,29 +2037,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
+          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
           "start": 0,
-          "duration": 16.07,
-          "title": "Sonic Commercials",
+          "duration": 86.19,
+          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/sonikku"
+          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
+          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
           "start": 0,
-          "duration": 109.48,
-          "title": "Crook & Chase episode fragments (1991-1993)",
+          "duration": 165,
+          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/crookandchase-1992"
+          "credit": "archive.org/details/1992-uan-2"
         },
         {
           "kind": "video",
@@ -2097,16 +2097,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
+          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
           "start": 0,
-          "duration": 165,
-          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
+          "duration": 16.07,
+          "title": "Sonic Commercials",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-uan-2"
+          "credit": "archive.org/details/sonikku"
         },
         {
           "kind": "video",
@@ -2131,6 +2131,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
+          "start": 0,
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
+          "year": 1992,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/crookandchase-1992"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
           "start": 0,
           "duration": 86.19,
@@ -2141,19 +2154,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/sonikku/Sonic%20Spinball%20advert.mp4",
-          "start": 0,
-          "duration": 16.07,
-          "title": "Sonic Commercials",
-          "year": 1992,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/sonikku"
         },
         {
           "kind": "video",
@@ -2170,16 +2170,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
+          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
           "start": 0,
-          "duration": 109.48,
-          "title": "Crook & Chase episode fragments (1991-1993)",
+          "duration": 165,
+          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/crookandchase-1992"
+          "credit": "archive.org/details/1992-uan-2"
         },
         {
           "kind": "video",
@@ -2297,16 +2297,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -2336,16 +2336,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
+          "duration": 14.96,
+          "title": "1996 commercial for Athlete's Foot",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
+          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
         },
         {
           "kind": "video",
@@ -2438,16 +2438,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -2477,16 +2477,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
+          "duration": 14.96,
+          "title": "1996 commercial for Athlete's Foot",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
+          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
         },
         {
           "kind": "video",
