@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-21",
   "title": "This Day in History — December 21",
-  "publishedAt": "2026-12-19T09:09:43.138Z",
+  "publishedAt": "2026-12-20T09:08:34.782Z",
   "channels": [
     {
       "number": 2,
@@ -145,19 +145,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SHGreenStamps1963/S%26H%20Green%20Stamps%20(1963).mp4",
-          "start": 0,
-          "duration": 92.06,
-          "title": "1963 commercial: S&H Green Stamps",
-          "year": 1963,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SHGreenStamps1963"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/SHGreenStamps19633/S%26H%20Green%20Stamps%20(1963)%20(3).mp4",
           "start": 0,
           "duration": 94.55,
@@ -168,6 +155,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/SHGreenStamps19633"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/SHGreenStamps1963/S%26H%20Green%20Stamps%20(1963).mp4",
+          "start": 0,
+          "duration": 92.06,
+          "title": "1963 commercial: S&H Green Stamps",
+          "year": 1963,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/SHGreenStamps1963"
         },
         {
           "kind": "video",
@@ -768,7 +768,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1977,
-      "totalDuration": 4023.24,
+      "totalDuration": 4078.62,
       "items": [
         {
           "kind": "card",
@@ -801,29 +801,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977FutureCopThreesCompanyPromo/1977%20Future%20Cop%20Three's%20Company%20promo.mp4",
+          "src": "https://archive.org/download/1977ChevroletWithJerryOrbach/1977%20Chevrolet%20with%20Jerry%20Orbach.mp4",
           "start": 0,
-          "duration": 24.33,
-          "title": "Future Cop/Three's Company promo",
+          "duration": 30.7,
+          "title": "1977 Chevrolet with Jerry Orbach",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977FutureCopThreesCompanyPromo"
+          "credit": "archive.org/details/1977ChevroletWithJerryOrbach"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PillsburyPlusPuddingCake/1977%20Pillsbury%20Plus%20Pudding%20Cake.mp4",
+          "src": "https://archive.org/download/1977PlaytexSeamlessSupportCanBeBeautifulBra/1977%20Playtex%20Seamless%20Support%20Can%20Be%20Beautiful%20Bra.mp4",
           "start": 0,
-          "duration": 30.67,
-          "title": "Pillsbury Plus Pudding Cake Mix",
+          "duration": 31.2,
+          "title": "Playtex Seamless Support Can Be Beautiful Bra",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PillsburyPlusPuddingCake"
+          "credit": "archive.org/details/1977PlaytexSeamlessSupportCanBeBeautifulBra"
         },
         {
           "kind": "video",
@@ -848,29 +848,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977DelMonteCornWithBillCosby/1977%20Del%20Monte%20Corn%20with%20Bill%20Cosby.mp4",
+          "src": "https://archive.org/download/1977CarnationInstantMilkWithVickiLawrence/1977%20Carnation%20Instant%20Milk%20with%20Vicki%20Lawrence.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "Del Monte Corn with Bill Cosby",
+          "duration": 31.34,
+          "title": "Carnation Instant Milk with Vicki Lawrence",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977DelMonteCornWithBillCosby"
+          "credit": "archive.org/details/1977CarnationInstantMilkWithVickiLawrence"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BlanskysBeautiesFishStarskyHutch/1977%20Blansky's%20Beauties%20Fish%20Starsky%20Hutch.mp4",
+          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Blansky's Beauties/Fish/Starsky & Hutch promo",
+          "duration": 21.49,
+          "title": "The Easter Bunny's Comin' To Town promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977BlanskysBeautiesFishStarskyHutch"
+          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
         },
         {
           "kind": "video",
@@ -908,16 +908,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
           "start": 0,
-          "duration": 30.29,
-          "title": "Have a Pepsi Day",
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HaveAPepsiDay"
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "video",
@@ -942,29 +942,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977FutureCopThreesCompanyPromo/1977%20Future%20Cop%20Three's%20Company%20promo.mp4",
+          "src": "https://archive.org/download/1977ChevroletWithJerryOrbach/1977%20Chevrolet%20with%20Jerry%20Orbach.mp4",
           "start": 0,
-          "duration": 24.33,
-          "title": "Future Cop/Three's Company promo",
+          "duration": 30.7,
+          "title": "1977 Chevrolet with Jerry Orbach",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977FutureCopThreesCompanyPromo"
+          "credit": "archive.org/details/1977ChevroletWithJerryOrbach"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PillsburyPlusPuddingCake/1977%20Pillsbury%20Plus%20Pudding%20Cake.mp4",
+          "src": "https://archive.org/download/1977PlaytexSeamlessSupportCanBeBeautifulBra/1977%20Playtex%20Seamless%20Support%20Can%20Be%20Beautiful%20Bra.mp4",
           "start": 0,
-          "duration": 30.67,
-          "title": "Pillsbury Plus Pudding Cake Mix",
+          "duration": 31.2,
+          "title": "Playtex Seamless Support Can Be Beautiful Bra",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PillsburyPlusPuddingCake"
+          "credit": "archive.org/details/1977PlaytexSeamlessSupportCanBeBeautifulBra"
         },
         {
           "kind": "video",
@@ -989,29 +989,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977DelMonteCornWithBillCosby/1977%20Del%20Monte%20Corn%20with%20Bill%20Cosby.mp4",
+          "src": "https://archive.org/download/1977CarnationInstantMilkWithVickiLawrence/1977%20Carnation%20Instant%20Milk%20with%20Vicki%20Lawrence.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "Del Monte Corn with Bill Cosby",
+          "duration": 31.34,
+          "title": "Carnation Instant Milk with Vicki Lawrence",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977DelMonteCornWithBillCosby"
+          "credit": "archive.org/details/1977CarnationInstantMilkWithVickiLawrence"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BlanskysBeautiesFishStarskyHutch/1977%20Blansky's%20Beauties%20Fish%20Starsky%20Hutch.mp4",
+          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Blansky's Beauties/Fish/Starsky & Hutch promo",
+          "duration": 21.49,
+          "title": "The Easter Bunny's Comin' To Town promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977BlanskysBeautiesFishStarskyHutch"
+          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
         },
         {
           "kind": "video",
@@ -1041,16 +1041,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
           "start": 0,
-          "duration": 30.29,
-          "title": "Have a Pepsi Day",
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HaveAPepsiDay"
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "card",
@@ -1067,7 +1067,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1979,
-      "totalDuration": 1412.03,
+      "totalDuration": 1382.21,
       "items": [
         {
           "kind": "card",
@@ -1108,16 +1108,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1979-pabst-disco-commercial-with-patrick-swayze/1979%20Pabst%20Commercial%20with%20Patrick%20Swayze.mp4",
+          "src": "https://archive.org/download/1979-disco-dance-machine-commercial/1979%20Disco%20Dance%20Machine%20Commercial.mp4",
           "start": 0,
-          "duration": 60.91,
-          "title": "1979 Pabst Disco Commercial With Patrick Swayze",
+          "duration": 31.09,
+          "title": "1979 Disco Dance Machine Commercial",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1979-pabst-disco-commercial-with-patrick-swayze"
+          "credit": "archive.org/details/1979-disco-dance-machine-commercial"
         },
         {
           "kind": "video",
@@ -1147,19 +1147,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/michelle-pfeiffer-lux/Michelle%20Pfeiffer%20LUX.mp4",
-          "start": 0,
-          "duration": 28.8,
-          "title": "Michelle Pfeiffer - LUX Soap (1979) TV Commercial",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/michelle-pfeiffer-lux"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/sega_gremlin_tape_archive/19%20-%201983%20Star%20Trek%20Home%20Game%20Commercial.mp4",
           "start": 0,
           "duration": 30.63,
@@ -1170,6 +1157,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/sega_gremlin_tape_archive"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/michelle-pfeiffer-lux/Michelle%20Pfeiffer%20LUX.mp4",
+          "start": 0,
+          "duration": 28.8,
+          "title": "Michelle Pfeiffer - LUX Soap (1979) TV Commercial",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/michelle-pfeiffer-lux"
         },
         {
           "kind": "card",
@@ -1186,7 +1186,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1982,
-      "totalDuration": 4093.172,
+      "totalDuration": 4106.852,
       "items": [
         {
           "kind": "card",
@@ -1287,16 +1287,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 42.68,
+          "title": "1982 commercial: Milk",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "video",
@@ -1321,29 +1321,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DatsunCallahan/datsun-callahan.mp4",
+          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
           "start": 0,
-          "duration": 30.08,
-          "title": "\"Disappearing Trucks\" starring John Callahan",
+          "duration": 10.84,
+          "title": "1982 commercial: Computer Fair",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DatsunCallahan"
+          "credit": "archive.org/details/ComputerFair1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultra-brite-roller-disco-commercial-1982/Ultra%20Brite%20Roller%20Disco%20Commercial%20-%201982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 30.35,
-          "title": "Ultra Brite Roller Disco Commercial 1982",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultra-brite-roller-disco-commercial-1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -1428,16 +1428,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 42.68,
+          "title": "1982 commercial: Milk",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "video",
@@ -1454,29 +1454,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DatsunCallahan/datsun-callahan.mp4",
+          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
           "start": 0,
-          "duration": 30.08,
-          "title": "\"Disappearing Trucks\" starring John Callahan",
+          "duration": 10.84,
+          "title": "1982 commercial: Computer Fair",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DatsunCallahan"
+          "credit": "archive.org/details/ComputerFair1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultra-brite-roller-disco-commercial-1982/Ultra%20Brite%20Roller%20Disco%20Commercial%20-%201982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 30.35,
-          "title": "Ultra Brite Roller Disco Commercial 1982",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultra-brite-roller-disco-commercial-1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "card",
@@ -1493,7 +1493,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1983,
-      "totalDuration": 4438.268,
+      "totalDuration": 4563.028,
       "items": [
         {
           "kind": "card",
@@ -1534,6 +1534,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/Lotus123Rocks1983/Lotus%201-2-3%20Rocks%2C%201983.mp4",
+          "start": 0,
+          "duration": 177.41,
+          "title": "Lotus 1-2-3 Rocks, 1983",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Lotus123Rocks1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
           "start": 0,
           "duration": 24.04,
@@ -1544,19 +1557,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
-          "start": 0,
-          "duration": 13.18,
-          "title": "Channel Nine - ad breaks etc. from 3 movies",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
         },
         {
           "kind": "video",
@@ -1641,16 +1641,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
+          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
           "start": 0,
-          "duration": 115.03,
-          "title": "Channel Ten - ad breaks from \"Close Encounters of the Third Kind\" and \"War of the Worlds\" (03/1983)",
+          "duration": 13.18,
+          "title": "Channel Nine - ad breaks etc. from 3 movies",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
+          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
         },
         {
           "kind": "video",
@@ -1675,6 +1675,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/Lotus123Rocks1983/Lotus%201-2-3%20Rocks%2C%201983.mp4",
+          "start": 0,
+          "duration": 177.41,
+          "title": "Lotus 1-2-3 Rocks, 1983",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Lotus123Rocks1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
           "start": 0,
           "duration": 24.04,
@@ -1685,19 +1698,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
-          "start": 0,
-          "duration": 13.18,
-          "title": "Channel Nine - ad breaks etc. from 3 movies",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
         },
         {
           "kind": "video",
@@ -1774,16 +1774,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
+          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
           "start": 0,
-          "duration": 115.03,
-          "title": "Channel Ten - ad breaks from \"Close Encounters of the Third Kind\" and \"War of the Worlds\" (03/1983)",
+          "duration": 13.18,
+          "title": "Channel Nine - ad breaks etc. from 3 movies",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
+          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
         },
         {
           "kind": "card",
@@ -1841,19 +1841,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
-          "start": 0,
-          "duration": 14.68,
-          "title": "Various 1988 Commercials/Promos",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1988variouscommercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
           "start": 0,
           "duration": 30.02,
@@ -1864,6 +1851,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1988-colors-movie-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
+          "start": 0,
+          "duration": 14.68,
+          "title": "Various 1988 Commercials/Promos",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1988variouscommercials"
         },
         {
           "kind": "video",
@@ -1880,6 +1880,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.55,
+          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/USATVCommercialCollection/1996%20-%20Lifes%20Work%20Promo03.mp4",
           "start": 0,
           "duration": 13.37,
@@ -1890,19 +1903,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/USATVCommercialCollection"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
-          "start": 0,
-          "duration": 153.98,
-          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CUSA19880827"
         },
         {
           "kind": "card",
@@ -1935,6 +1935,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
+          "start": 0,
+          "duration": 153.98,
+          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CUSA19880827"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
           "start": 0,
           "duration": 30.72,
@@ -1945,19 +1958,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
         },
         {
           "kind": "video",
@@ -1974,19 +1974,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
-          "start": 0,
-          "duration": 14.68,
-          "title": "Various 1988 Commercials/Promos",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1988variouscommercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
           "start": 0,
           "duration": 30.02,
@@ -1997,6 +1984,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1988-colors-movie-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
+          "start": 0,
+          "duration": 14.68,
+          "title": "Various 1988 Commercials/Promos",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1988variouscommercials"
         },
         {
           "kind": "video",
@@ -2021,6 +2021,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.55,
+          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/USATVCommercialCollection/1996%20-%20Lifes%20Work%20Promo03.mp4",
           "start": 0,
           "duration": 13.37,
@@ -2031,19 +2044,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/USATVCommercialCollection"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
-          "start": 0,
-          "duration": 153.98,
-          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CUSA19880827"
         },
         {
           "kind": "video",
@@ -2060,6 +2060,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
+          "start": 0,
+          "duration": 153.98,
+          "title": "Commander USA - 1988-08-27 - The Beast From 20000 Fathoms (DVD) WOC",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/CUSA19880827"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
           "start": 0,
           "duration": 30.72,
@@ -2070,19 +2083,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
         },
         {
           "kind": "card",
@@ -2805,7 +2805,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1997,
-      "totalDuration": 6596.31,
+      "totalDuration": 6483.96,
       "items": [
         {
           "kind": "card",
@@ -2830,6 +2830,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.02,
+          "title": "1997 Amistad Film Commercial",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1997-amistad-film-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/dariacommercials1997/daria2.mp4",
           "start": 0,
           "duration": 15.02,
@@ -2840,19 +2853,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/dariacommercials1997"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
-          "start": 0,
-          "duration": 10.64,
-          "title": "Comet Teletext Christmas Sale 1997 Advert",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
         },
         {
           "kind": "video",
@@ -2877,29 +2877,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
+          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 166.23,
-          "title": "USA Network 1997 Commercial Collection",
+          "duration": 10.78,
+          "title": "PC World Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1997480p"
+          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Currysxmassale97Advert/Currys%20Boxing%20Day%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/1997commercialpack/TLC%20Bumper%202%20(1997).mp4",
           "start": 0,
-          "duration": 11.08,
-          "title": "Currys Christmas Sale 1997 Advert",
+          "duration": 15.12,
+          "title": "1997 Commercials & Bumpers",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Currysxmassale97Advert"
+          "credit": "archive.org/details/1997commercialpack"
         },
         {
           "kind": "video",
@@ -2929,16 +2929,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/Currysxmassale97Advert/Currys%20Boxing%20Day%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 10.78,
-          "title": "PC World Christmas Sale 1997 Advert",
+          "duration": 11.08,
+          "title": "Currys Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
+          "credit": "archive.org/details/Currysxmassale97Advert"
         },
         {
           "kind": "video",
@@ -2955,6 +2955,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.02,
+          "title": "1997 Amistad Film Commercial",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1997-amistad-film-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/dariacommercials1997/daria2.mp4",
           "start": 0,
           "duration": 15.02,
@@ -2965,19 +2978,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/dariacommercials1997"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
-          "start": 0,
-          "duration": 10.64,
-          "title": "Comet Teletext Christmas Sale 1997 Advert",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
         },
         {
           "kind": "card",

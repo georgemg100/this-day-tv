@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-20",
   "title": "This Day in History — December 20",
-  "publishedAt": "2026-12-19T09:08:34.252Z",
+  "publishedAt": "2026-12-20T09:07:41.261Z",
   "channels": [
     {
       "number": 2,
@@ -769,7 +769,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1977,
-      "totalDuration": 4128.84,
+      "totalDuration": 4174.74,
       "items": [
         {
           "kind": "card",
@@ -810,29 +810,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
+          "src": "https://archive.org/download/1977SingerSewingMachinesWithDebbieReynolds/1977%20Singer%20Sewing%20Machines%20with%20Debbie%20Reynolds.mp4",
           "start": 0,
-          "duration": 21.49,
-          "title": "The Easter Bunny's Comin' To Town promo",
+          "duration": 30.58,
+          "title": "Singer Sewing Machines sale with Debbie Reynolds",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
+          "credit": "archive.org/details/1977SingerSewingMachinesWithDebbieReynolds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 31.27,
+          "title": "US Savings Bonds: The Ant & The Grasshopper",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
         },
         {
           "kind": "video",
@@ -857,29 +857,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaCatChow/1977%20Purina%20Cat%20Chow.mp4",
+          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
           "start": 0,
-          "duration": 30.48,
-          "title": "Purina Cat Chow",
+          "duration": 31.15,
+          "title": "Purina Puppy Chow with Sterling Holloway",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaCatChow"
+          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
           "start": 0,
-          "duration": 30.29,
-          "title": "Have a Pepsi Day",
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HaveAPepsiDay"
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "video",
@@ -904,29 +904,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977SingerSewingMachinesWithDebbieReynolds/1977%20Singer%20Sewing%20Machines%20with%20Debbie%20Reynolds.mp4",
+          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
           "start": 0,
-          "duration": 30.58,
-          "title": "Singer Sewing Machines sale with Debbie Reynolds",
+          "duration": 23.18,
+          "title": "The Boy Scouts Of America",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977SingerSewingMachinesWithDebbieReynolds"
+          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HappyDaysFonzieLovesPinkyPromo/1977%20Happy%20Days-Fonzie%20Loves%20Pinky%20promo.mp4",
+          "src": "https://archive.org/download/TheSixMillionDollarManDannysInfernoPromo/The%20Six%20Million%20Dollar%20Man%20-%20Danny's%20Inferno%20promo.mp4",
           "start": 0,
-          "duration": 30.62,
-          "title": "Happy Days/Fonzie Loves Pinky promo",
+          "duration": 21.38,
+          "title": "The Six Million Dollar Man - \"Danny's Inferno\" promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HappyDaysFonzieLovesPinkyPromo"
+          "credit": "archive.org/details/TheSixMillionDollarManDannysInfernoPromo"
         },
         {
           "kind": "video",
@@ -951,29 +951,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
+          "src": "https://archive.org/download/1977SingerSewingMachinesWithDebbieReynolds/1977%20Singer%20Sewing%20Machines%20with%20Debbie%20Reynolds.mp4",
           "start": 0,
-          "duration": 21.49,
-          "title": "The Easter Bunny's Comin' To Town promo",
+          "duration": 30.58,
+          "title": "Singer Sewing Machines sale with Debbie Reynolds",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
+          "credit": "archive.org/details/1977SingerSewingMachinesWithDebbieReynolds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977USSavingsBondsTheAntTheGrasshopper/1977%20US%20Savings%20Bonds%20-%20The%20Ant%20%26%20The%20Grasshopper.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 31.27,
+          "title": "US Savings Bonds: The Ant & The Grasshopper",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977USSavingsBondsTheAntTheGrasshopper"
         },
         {
           "kind": "video",
@@ -998,29 +998,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaCatChow/1977%20Purina%20Cat%20Chow.mp4",
+          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
           "start": 0,
-          "duration": 30.48,
-          "title": "Purina Cat Chow",
+          "duration": 31.15,
+          "title": "Purina Puppy Chow with Sterling Holloway",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaCatChow"
+          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
           "start": 0,
-          "duration": 30.29,
-          "title": "Have a Pepsi Day",
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HaveAPepsiDay"
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "video",
@@ -1037,29 +1037,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977SingerSewingMachinesWithDebbieReynolds/1977%20Singer%20Sewing%20Machines%20with%20Debbie%20Reynolds.mp4",
+          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
           "start": 0,
-          "duration": 30.58,
-          "title": "Singer Sewing Machines sale with Debbie Reynolds",
+          "duration": 23.18,
+          "title": "The Boy Scouts Of America",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977SingerSewingMachinesWithDebbieReynolds"
+          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HappyDaysFonzieLovesPinkyPromo/1977%20Happy%20Days-Fonzie%20Loves%20Pinky%20promo.mp4",
+          "src": "https://archive.org/download/TheSixMillionDollarManDannysInfernoPromo/The%20Six%20Million%20Dollar%20Man%20-%20Danny's%20Inferno%20promo.mp4",
           "start": 0,
-          "duration": 30.62,
-          "title": "Happy Days/Fonzie Loves Pinky promo",
+          "duration": 21.38,
+          "title": "The Six Million Dollar Man - \"Danny's Inferno\" promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HappyDaysFonzieLovesPinkyPromo"
+          "credit": "archive.org/details/TheSixMillionDollarManDannysInfernoPromo"
         },
         {
           "kind": "card",
@@ -1563,7 +1563,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1983,
-      "totalDuration": 4313.842,
+      "totalDuration": 4461.302,
       "items": [
         {
           "kind": "card",
@@ -1596,6 +1596,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/Lotus123Rocks1983/Lotus%201-2-3%20Rocks%2C%201983.mp4",
+          "start": 0,
+          "duration": 177.41,
+          "title": "Lotus 1-2-3 Rocks, 1983",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Lotus123Rocks1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
           "start": 0,
           "duration": 115.03,
@@ -1606,19 +1619,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
-          "start": 0,
-          "duration": 24.04,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
         },
         {
           "kind": "video",
@@ -1643,6 +1643,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
+          "start": 0,
+          "duration": 24.04,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
           "start": 0,
           "duration": 13.18,
@@ -1653,19 +1666,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelnine-3-movies-ads-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
-          "start": 0,
-          "duration": 30.08,
-          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "video",
@@ -1703,16 +1703,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "duration": 30.08,
+          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
+          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "video",
@@ -1737,6 +1737,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/Lotus123Rocks1983/Lotus%201-2-3%20Rocks%2C%201983.mp4",
+          "start": 0,
+          "duration": 177.41,
+          "title": "Lotus 1-2-3 Rocks, 1983",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Lotus123Rocks1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
           "start": 0,
           "duration": 115.03,
@@ -1747,19 +1760,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
-          "start": 0,
-          "duration": 24.04,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
         },
         {
           "kind": "video",
@@ -1784,6 +1784,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
+          "start": 0,
+          "duration": 24.04,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
           "start": 0,
           "duration": 13.18,
@@ -1794,19 +1807,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelnine-3-movies-ads-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
-          "start": 0,
-          "duration": 30.08,
-          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "video",
@@ -1836,16 +1836,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "duration": 30.08,
+          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
+          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "card",
@@ -1862,7 +1862,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1984,
-      "totalDuration": 7107.15,
+      "totalDuration": 7197.51,
       "items": [
         {
           "kind": "card",
@@ -1903,16 +1903,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "video",
@@ -1950,6 +1950,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1984-pioneer-laser-disc-i-cant-see-it-with-ray-charles-commercial-480p/1984%20Pioneer%20LaserDisc%20I%20Cant%20See%20It%20with%20Ray%20Charles%20Commercial480p.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "Pioneer Laserdisc Commercials: \"Ray Charles\"",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1984-pioneer-laser-disc-i-cant-see-it-with-ray-charles-commercial-480p"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
           "duration": 177.47,
@@ -1960,19 +1973,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
-          "start": 0,
-          "duration": 30.02,
-          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "video",
@@ -1997,19 +1997,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
           "start": 0,
           "duration": 30.2,
@@ -2020,6 +2007,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-vhs1"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
         },
         {
           "kind": "video",
@@ -2044,16 +2044,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "video",
@@ -2083,6 +2083,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1984-pioneer-laser-disc-i-cant-see-it-with-ray-charles-commercial-480p/1984%20Pioneer%20LaserDisc%20I%20Cant%20See%20It%20with%20Ray%20Charles%20Commercial480p.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "Pioneer Laserdisc Commercials: \"Ray Charles\"",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1984-pioneer-laser-disc-i-cant-see-it-with-ray-charles-commercial-480p"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
           "duration": 177.47,
@@ -2093,19 +2106,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
-          "start": 0,
-          "duration": 30.02,
-          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "card",
@@ -2138,19 +2138,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
           "start": 0,
           "duration": 30.2,
@@ -2161,6 +2148,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-vhs1"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
         },
         {
           "kind": "video",
@@ -2185,16 +2185,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
           "start": 0,
-          "duration": 49.27,
-          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "duration": 30.02,
+          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
           "year": 1984,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-disney-channel-1983"
+          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "video",
@@ -2232,6 +2232,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1984-pioneer-laser-disc-i-cant-see-it-with-ray-charles-commercial-480p/1984%20Pioneer%20LaserDisc%20I%20Cant%20See%20It%20with%20Ray%20Charles%20Commercial480p.mp4",
+          "start": 0,
+          "duration": 60.12,
+          "title": "Pioneer Laserdisc Commercials: \"Ray Charles\"",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1984-pioneer-laser-disc-i-cant-see-it-with-ray-charles-commercial-480p"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-hbo-1984/commercials%20-%20HBO%20-%201984.mp4",
           "start": 0,
           "duration": 177.47,
@@ -2242,19 +2255,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-hbo-1984"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/SCV_07-28-84/SCV_07-28-84.mp4",
-          "start": 0,
-          "duration": 30.02,
-          "title": "CM エポック社スーパーカセットビジョン/Epoch Super Cassette Vision",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SCV_07-28-84"
         },
         {
           "kind": "video",
@@ -2271,19 +2271,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Roadshow84/Roadshow84.mp4",
-          "start": 0,
-          "duration": 30,
-          "title": "Roadshow Home Video - Silkwood & Angel",
-          "year": 1984,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Roadshow84"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/commercials-vhs1/Dumbo-Wizard-of-Oz-Pinochio-commericals-13.mp4",
           "start": 0,
           "duration": 30.2,
@@ -2294,6 +2281,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-vhs1"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/commercials-disney-channel-1983/Commercials%20-%20Disney%20Channel%20-%201983.mp4",
+          "start": 0,
+          "duration": 49.27,
+          "title": "Commercials - Disney Channel - 1984 (fragment)",
+          "year": 1984,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-disney-channel-1983"
         },
         {
           "kind": "card",
@@ -2860,7 +2860,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1996,
-      "totalDuration": 11346.712,
+      "totalDuration": 11142.222,
       "items": [
         {
           "kind": "card",
@@ -2901,6 +2901,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
           "duration": 14.96,
@@ -2911,19 +2924,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -2953,16 +2953,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
           "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
         },
         {
           "kind": "video",
@@ -2979,16 +2979,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/GMAChannel7EDSATOCMLAtestpattern1996/GMAChannel7EDSATOCMLA.mp4",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
-          "duration": 20.95,
-          "title": "GMA Channel 7 EDSA TOC MLA test pattern 1996",
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/GMAChannel7EDSATOCMLAtestpattern1996"
+          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -3026,6 +3026,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
           "duration": 14.96,
@@ -3036,19 +3049,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -3078,16 +3078,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
           "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
         },
         {
           "kind": "video",
@@ -3112,16 +3112,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/GMAChannel7EDSATOCMLAtestpattern1996/GMAChannel7EDSATOCMLA.mp4",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
-          "duration": 20.95,
-          "title": "GMA Channel 7 EDSA TOC MLA test pattern 1996",
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/GMAChannel7EDSATOCMLAtestpattern1996"
+          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -3159,6 +3159,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
           "duration": 14.96,
@@ -3169,19 +3182,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -3211,16 +3211,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
           "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
         },
         {
           "kind": "video",
@@ -3245,16 +3245,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/GMAChannel7EDSATOCMLAtestpattern1996/GMAChannel7EDSATOCMLA.mp4",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
-          "duration": 20.95,
-          "title": "GMA Channel 7 EDSA TOC MLA test pattern 1996",
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/GMAChannel7EDSATOCMLAtestpattern1996"
+          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -3292,6 +3292,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
           "duration": 14.96,
@@ -3302,19 +3315,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -3352,16 +3352,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
           "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
         },
         {
           "kind": "video",
@@ -3386,16 +3386,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/GMAChannel7EDSATOCMLAtestpattern1996/GMAChannel7EDSATOCMLA.mp4",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
-          "duration": 20.95,
-          "title": "GMA Channel 7 EDSA TOC MLA test pattern 1996",
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/GMAChannel7EDSATOCMLAtestpattern1996"
+          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -3433,6 +3433,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
           "duration": 14.96,
@@ -3443,19 +3456,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -3493,16 +3493,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
           "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
         },
         {
           "kind": "video",
@@ -3527,16 +3527,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/GMAChannel7EDSATOCMLAtestpattern1996/GMAChannel7EDSATOCMLA.mp4",
+          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
-          "duration": 20.95,
-          "title": "GMA Channel 7 EDSA TOC MLA test pattern 1996",
+          "duration": 95.12,
+          "title": "Commercials - Nick Jr - 1996",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/GMAChannel7EDSATOCMLAtestpattern1996"
+          "credit": "archive.org/details/commercials-nick-jr-1996"
         },
         {
           "kind": "video",
@@ -3574,6 +3574,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "start": 0,
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
           "start": 0,
           "duration": 14.96,
@@ -3584,19 +3597,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
-          "start": 0,
-          "duration": 91.07,
-          "title": "Commercials from an Outer Limits VHS broadcast recording",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -3626,16 +3626,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
+          "src": "https://archive.org/download/MicrosoftWindows95Advert1996/Microsoft%20Windows%2095%20Advert.mp4",
           "start": 0,
-          "duration": 95.12,
-          "title": "Commercials - Nick Jr - 1996",
+          "duration": 30.32,
+          "title": "Microsoft Windows 95 Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/commercials-nick-jr-1996"
+          "credit": "archive.org/details/MicrosoftWindows95Advert1996"
         },
         {
           "kind": "card",
@@ -3652,7 +3652,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1997,
-      "totalDuration": 6510.7,
+      "totalDuration": 6515.08,
       "items": [
         {
           "kind": "card",
@@ -3685,29 +3685,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
+          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1997 Amistad Film Commercial",
+          "duration": 10.64,
+          "title": "Comet Teletext Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997-amistad-film-commercial"
+          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/0124-154229/0124_154404.mp4",
           "start": 0,
-          "duration": 10.78,
-          "title": "PC World Christmas Sale 1997 Advert",
+          "duration": 16.58,
+          "title": "1997 japanese toy commercials",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
+          "credit": "archive.org/details/0124-154229"
         },
         {
           "kind": "card",
@@ -3740,42 +3740,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997commercialpack/TLC%20Bumper%202%20(1997).mp4",
+          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
           "start": 0,
-          "duration": 15.12,
-          "title": "1997 Commercials & Bumpers",
+          "duration": 30.02,
+          "title": "1997 Amistad Film Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997commercialpack"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
-          "start": 0,
-          "duration": 166.23,
-          "title": "USA Network 1997 Commercial Collection",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1997480p"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1997-12-20/tagesschau-20-clock-evening-news-1997-12-20.mp4",
-          "start": 440.725,
-          "duration": 440.725,
-          "title": "Tagesschau 20-clock Evening News",
-          "year": 1997,
-          "airDate": "1997-12-20",
-          "category": "news",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1997-12-20"
+          "credit": "archive.org/details/1997-amistad-film-commercial"
         },
         {
           "kind": "video",
@@ -3792,16 +3766,42 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1997-12-20/tagesschau-20-clock-evening-news-1997-12-20.mp4",
+          "start": 440.725,
+          "duration": 440.725,
+          "title": "Tagesschau 20-clock Evening News",
+          "year": 1997,
+          "airDate": "1997-12-20",
+          "category": "news",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1997-12-20"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 10.64,
-          "title": "Comet Teletext Christmas Sale 1997 Advert",
+          "duration": 10.78,
+          "title": "PC World Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
+          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
+          "start": 0,
+          "duration": 166.23,
+          "title": "USA Network 1997 Commercial Collection",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/90s-commercials-1997480p"
         },
         {
           "kind": "card",
@@ -3826,29 +3826,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
+          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1997 Amistad Film Commercial",
+          "duration": 10.64,
+          "title": "Comet Teletext Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997-amistad-film-commercial"
+          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/0124-154229/0124_154404.mp4",
           "start": 0,
-          "duration": 10.78,
-          "title": "PC World Christmas Sale 1997 Advert",
+          "duration": 16.58,
+          "title": "1997 japanese toy commercials",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
+          "credit": "archive.org/details/0124-154229"
         },
         {
           "kind": "video",
@@ -3873,29 +3873,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997commercialpack/TLC%20Bumper%202%20(1997).mp4",
+          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
           "start": 0,
-          "duration": 15.12,
-          "title": "1997 Commercials & Bumpers",
+          "duration": 30.02,
+          "title": "1997 Amistad Film Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997commercialpack"
+          "credit": "archive.org/details/1997-amistad-film-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
+          "src": "https://archive.org/download/1997variouscommercials/1997%20MasterCard%20Online%20Shopping%20Commercial.mp4",
           "start": 0,
-          "duration": 166.23,
-          "title": "USA Network 1997 Commercial Collection",
+          "duration": 30.02,
+          "title": "Various 1997 Commercials/Promos",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1997480p"
+          "credit": "archive.org/details/1997variouscommercials"
         },
         {
           "kind": "video",
@@ -3920,16 +3920,50 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997variouscommercials/1997%20MasterCard%20Online%20Shopping%20Commercial.mp4",
+          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "Various 1997 Commercials/Promos",
+          "duration": 10.78,
+          "title": "PC World Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997variouscommercials"
+          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
+          "start": 0,
+          "duration": 166.23,
+          "title": "USA Network 1997 Commercial Collection",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/90s-commercials-1997480p"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/ktsf-december-20-1997/KTSF%20December%2020%2C%201997.mp4",
+          "start": 1346.184,
+          "duration": 673.092,
+          "title": "KTSF December 20, 1997",
+          "year": 1997,
+          "airDate": "1997-12-20",
+          "category": "program",
+          "part": 3,
+          "parts": 5,
+          "credit": "archive.org/details/ktsf-december-20-1997"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
         },
         {
           "kind": "video",
@@ -3946,14 +3980,27 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/0124-154229/0124_154404.mp4",
+          "start": 0,
+          "duration": 16.58,
+          "title": "1997 japanese toy commercials",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/0124-154229"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/ktsf-december-20-1997/KTSF%20December%2020%2C%201997.mp4",
-          "start": 1346.184,
+          "start": 2019.276,
           "duration": 673.092,
           "title": "KTSF December 20, 1997",
           "year": 1997,
           "airDate": "1997-12-20",
           "category": "program",
-          "part": 3,
+          "part": 4,
           "parts": 5,
           "credit": "archive.org/details/ktsf-december-20-1997"
         },
@@ -3980,63 +4027,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/1997variouscommercials/1997%20MasterCard%20Online%20Shopping%20Commercial.mp4",
           "start": 0,
-          "duration": 10.78,
-          "title": "PC World Christmas Sale 1997 Advert",
+          "duration": 30.02,
+          "title": "Various 1997 Commercials/Promos",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ktsf-december-20-1997/KTSF%20December%2020%2C%201997.mp4",
-          "start": 2019.276,
-          "duration": 673.092,
-          "title": "KTSF December 20, 1997",
-          "year": 1997,
-          "airDate": "1997-12-20",
-          "category": "program",
-          "part": 4,
-          "parts": 5,
-          "credit": "archive.org/details/ktsf-december-20-1997"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1997commercialpack/TLC%20Bumper%202%20(1997).mp4",
-          "start": 0,
-          "duration": 15.12,
-          "title": "1997 Commercials & Bumpers",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1997commercialpack"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
-          "start": 0,
-          "duration": 166.23,
-          "title": "USA Network 1997 Commercial Collection",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1997480p"
+          "credit": "archive.org/details/1997variouscommercials"
         },
         {
           "kind": "video",
@@ -4053,29 +4053,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997variouscommercials/1997%20MasterCard%20Online%20Shopping%20Commercial.mp4",
+          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "Various 1997 Commercials/Promos",
+          "duration": 10.78,
+          "title": "PC World Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997variouscommercials"
+          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
           "start": 0,
-          "duration": 10.64,
-          "title": "Comet Teletext Christmas Sale 1997 Advert",
+          "duration": 166.23,
+          "title": "USA Network 1997 Commercial Collection",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
+          "credit": "archive.org/details/90s-commercials-1997480p"
         },
         {
           "kind": "card",
