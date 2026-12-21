@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-22",
   "title": "This Day in History — December 22",
-  "publishedAt": "2026-12-20T09:09:21.998Z",
+  "publishedAt": "2026-12-21T09:11:48.303Z",
   "channels": [
     {
       "number": 2,
@@ -586,7 +586,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1971,
-      "totalDuration": 2433.761,
+      "totalDuration": 2434.501,
       "items": [
         {
           "kind": "card",
@@ -687,16 +687,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor06Pies/VirginiaSlims_Humor_06_Pies.mp4",
+          "src": "https://archive.org/download/crying_indian_psa_hd/crying_indian_psa_hd.mp4",
           "start": 0,
-          "duration": 60.02,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 06 / Pies / 1968-1971",
+          "duration": 60.76,
+          "title": "Crying Indian • HD",
           "year": 1971,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor06Pies"
+          "credit": "archive.org/details/crying_indian_psa_hd"
         },
         {
           "kind": "video",
@@ -768,7 +768,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1977,
-      "totalDuration": 3946.2,
+      "totalDuration": 3943.06,
       "items": [
         {
           "kind": "card",
@@ -801,6 +801,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/dennys-restaurant-1977-commercial/Denny's%20Restaurant%201977%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.03,
+          "title": "Denny's Restaurant 1977 Commercial",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/dennys-restaurant-1977-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1977FutureCopThreesCompanyPromo/1977%20Future%20Cop%20Three's%20Company%20promo.mp4",
           "start": 0,
           "duration": 24.33,
@@ -811,19 +824,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977FutureCopThreesCompanyPromo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
-          "start": 0,
-          "duration": 54,
-          "title": "Eight Is Enough promos",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1977EightIsEnoughPromos"
         },
         {
           "kind": "video",
@@ -848,16 +848,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/star-wars-posters-retrto/70-s%20Commercials%20Vol.%2068_Segment_0_x264_003.mp4",
+          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "Star Wars Posters at Burger Chef (70's Commercial)",
+          "duration": 54,
+          "title": "Eight Is Enough promos",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/star-wars-posters-retrto"
+          "credit": "archive.org/details/1977EightIsEnoughPromos"
         },
         {
           "kind": "video",
@@ -942,6 +942,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/dennys-restaurant-1977-commercial/Denny's%20Restaurant%201977%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.03,
+          "title": "Denny's Restaurant 1977 Commercial",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/dennys-restaurant-1977-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1977FutureCopThreesCompanyPromo/1977%20Future%20Cop%20Three's%20Company%20promo.mp4",
           "start": 0,
           "duration": 24.33,
@@ -952,19 +965,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977FutureCopThreesCompanyPromo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
-          "start": 0,
-          "duration": 54,
-          "title": "Eight Is Enough promos",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1977EightIsEnoughPromos"
         },
         {
           "kind": "video",
@@ -981,16 +981,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/star-wars-posters-retrto/70-s%20Commercials%20Vol.%2068_Segment_0_x264_003.mp4",
+          "src": "https://archive.org/download/1977EightIsEnoughPromos/1977%20Eight%20is%20Enough%20promos.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "Star Wars Posters at Burger Chef (70's Commercial)",
+          "duration": 54,
+          "title": "Eight Is Enough promos",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/star-wars-posters-retrto"
+          "credit": "archive.org/details/1977EightIsEnoughPromos"
         },
         {
           "kind": "video",
@@ -1225,7 +1225,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1982,
-      "totalDuration": 6897.51,
+      "totalDuration": 6854.7,
       "items": [
         {
           "kind": "card",
@@ -1258,16 +1258,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
+          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
           "start": 0,
-          "duration": 10.76,
-          "title": "1982 advert for Nescafe",
+          "duration": 30.32,
+          "title": "1982 commercial: Denclen",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Nescafe1982"
+          "credit": "archive.org/details/Denclen1982"
         },
         {
           "kind": "video",
@@ -1305,29 +1305,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
+          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
           "start": 0,
-          "duration": 39.8,
-          "title": "1982 advert for Pine Fresh Flash",
+          "duration": 10.76,
+          "title": "1982 advert for Nescafe",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Flash1982"
+          "credit": "archive.org/details/Nescafe1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/greatscoutcathouse-ads-1982/09%20-%20ad%20break%20between%20programs.mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 125.23,
+          "title": "Channel Seven - ad breaks etc. from \"The Great Scout & Cathouse Thursday\" (30/06/1982)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/greatscoutcathouse-ads-1982"
         },
         {
           "kind": "video",
@@ -1352,29 +1352,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
+          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
           "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
+          "duration": 29.56,
+          "title": "Atari Computers commercial (USA, 1982)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
+          "credit": "archive.org/details/AtariComputers_Feb8_1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 22.96,
-          "title": "1982 commercial: Top'n'Fill cake topping & filling",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -1399,16 +1399,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
+          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
           "start": 0,
-          "duration": 10.76,
-          "title": "1982 advert for Nescafe",
+          "duration": 30.32,
+          "title": "1982 commercial: Denclen",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Nescafe1982"
+          "credit": "archive.org/details/Denclen1982"
         },
         {
           "kind": "video",
@@ -1438,29 +1438,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
+          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
           "start": 0,
-          "duration": 39.8,
-          "title": "1982 advert for Pine Fresh Flash",
+          "duration": 10.76,
+          "title": "1982 advert for Nescafe",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Flash1982"
+          "credit": "archive.org/details/Nescafe1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/greatscoutcathouse-ads-1982/09%20-%20ad%20break%20between%20programs.mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 125.23,
+          "title": "Channel Seven - ad breaks etc. from \"The Great Scout & Cathouse Thursday\" (30/06/1982)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/greatscoutcathouse-ads-1982"
         },
         {
           "kind": "video",
@@ -1485,29 +1485,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
+          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
           "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
+          "duration": 29.56,
+          "title": "Atari Computers commercial (USA, 1982)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
+          "credit": "archive.org/details/AtariComputers_Feb8_1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 22.96,
-          "title": "1982 commercial: Top'n'Fill cake topping & filling",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -1532,16 +1532,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
+          "src": "https://archive.org/download/Denclen1982/Denclen1982.mp4",
           "start": 0,
-          "duration": 10.76,
-          "title": "1982 advert for Nescafe",
+          "duration": 30.32,
+          "title": "1982 commercial: Denclen",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Nescafe1982"
+          "credit": "archive.org/details/Denclen1982"
         },
         {
           "kind": "video",
@@ -1579,29 +1579,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
+          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
           "start": 0,
-          "duration": 39.8,
-          "title": "1982 advert for Pine Fresh Flash",
+          "duration": 10.76,
+          "title": "1982 advert for Nescafe",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Flash1982"
+          "credit": "archive.org/details/Nescafe1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/greatscoutcathouse-ads-1982/09%20-%20ad%20break%20between%20programs.mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 125.23,
+          "title": "Channel Seven - ad breaks etc. from \"The Great Scout & Cathouse Thursday\" (30/06/1982)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/greatscoutcathouse-ads-1982"
         },
         {
           "kind": "video",
@@ -1618,29 +1618,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MAGISynthavisionDemoReel1982/MAGI%20Synthavision%20Demo%20Reel%201982.mp4",
+          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
           "start": 0,
-          "duration": 150.37,
-          "title": "MAGI Synthavision Demo Reel 1982",
+          "duration": 29.56,
+          "title": "Atari Computers commercial (USA, 1982)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MAGISynthavisionDemoReel1982"
+          "credit": "archive.org/details/AtariComputers_Feb8_1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 22.96,
-          "title": "1982 commercial: Top'n'Fill cake topping & filling",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "card",
@@ -1657,7 +1657,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1988,
-      "totalDuration": 8369.431,
+      "totalDuration": 8842.191,
       "items": [
         {
           "kind": "card",
@@ -1711,16 +1711,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
           "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "duration": 14.68,
+          "title": "Various 1988 Commercials/Promos",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+          "credit": "archive.org/details/1988variouscommercials"
         },
         {
           "kind": "video",
@@ -1758,16 +1758,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
+          "src": "https://archive.org/download/JPCM_55_JOCX-TV_04-27-88/JPCM_55_JOCX-TV_04-27-88.mp4",
           "start": 0,
-          "duration": 30.72,
-          "title": "Carlsberg 'Complaints Department' Advert",
+          "duration": 164.78,
+          "title": "1980年代CM集 (その55) 1988年04月27日/80s Japanese commercials #55 (JOCX-TV, 27/04/88)",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
+          "credit": "archive.org/details/JPCM_55_JOCX-TV_04-27-88"
         },
         {
           "kind": "video",
@@ -1844,16 +1844,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
           "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "duration": 14.68,
+          "title": "Various 1988 Commercials/Promos",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+          "credit": "archive.org/details/1988variouscommercials"
         },
         {
           "kind": "video",
@@ -1891,16 +1891,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
+          "src": "https://archive.org/download/JPCM_55_JOCX-TV_04-27-88/JPCM_55_JOCX-TV_04-27-88.mp4",
           "start": 0,
-          "duration": 30.72,
-          "title": "Carlsberg 'Complaints Department' Advert",
+          "duration": 164.78,
+          "title": "1980年代CM集 (その55) 1988年04月27日/80s Japanese commercials #55 (JOCX-TV, 27/04/88)",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
+          "credit": "archive.org/details/JPCM_55_JOCX-TV_04-27-88"
         },
         {
           "kind": "video",
@@ -1985,16 +1985,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
           "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "duration": 14.68,
+          "title": "Various 1988 Commercials/Promos",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+          "credit": "archive.org/details/1988variouscommercials"
         },
         {
           "kind": "video",
@@ -2032,16 +2032,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
+          "src": "https://archive.org/download/JPCM_55_JOCX-TV_04-27-88/JPCM_55_JOCX-TV_04-27-88.mp4",
           "start": 0,
-          "duration": 30.72,
-          "title": "Carlsberg 'Complaints Department' Advert",
+          "duration": 164.78,
+          "title": "1980年代CM集 (その55) 1988年04月27日/80s Japanese commercials #55 (JOCX-TV, 27/04/88)",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
+          "credit": "archive.org/details/JPCM_55_JOCX-TV_04-27-88"
         },
         {
           "kind": "video",
@@ -2126,16 +2126,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
           "start": 0,
-          "duration": 30.55,
-          "title": "1988 Chevy Chase - Funny Farm Movie Commercial",
+          "duration": 14.68,
+          "title": "Various 1988 Commercials/Promos",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
+          "credit": "archive.org/details/1988variouscommercials"
         },
         {
           "kind": "video",
@@ -2165,16 +2165,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
+          "src": "https://archive.org/download/JPCM_55_JOCX-TV_04-27-88/JPCM_55_JOCX-TV_04-27-88.mp4",
           "start": 0,
-          "duration": 30.72,
-          "title": "Carlsberg 'Complaints Department' Advert",
+          "duration": 164.78,
+          "title": "1980年代CM集 (その55) 1988年04月27日/80s Japanese commercials #55 (JOCX-TV, 27/04/88)",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
+          "credit": "archive.org/details/JPCM_55_JOCX-TV_04-27-88"
         },
         {
           "kind": "card",
@@ -2373,7 +2373,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1993,
-      "totalDuration": 8689.601,
+      "totalDuration": 8690.861,
       "items": [
         {
           "kind": "card",
@@ -2453,6 +2453,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "start": 0,
+          "duration": 127.92,
+          "title": "TBS Spring 1994 Commercial Collection",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CastlemaineXXXXAdvert/Castlemaine%20XXXX%20Advert.mp4",
           "start": 0,
           "duration": 30.4,
@@ -2463,19 +2476,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CastlemaineXXXXAdvert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pretty-polly-legacy-advert/Pretty%20Polly%20Legacy%20Advert%20-%20Short.mp4",
-          "start": 0,
-          "duration": 10.01,
-          "title": "Pretty Polly Legacy Advert",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pretty-polly-legacy-advert"
         },
         {
           "kind": "video",
@@ -2492,16 +2492,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/birds-eye-menu-master-advert/Birds%20Eye%20Menu%20Master%20-%20Prawn%20Short.mp4",
           "start": 0,
-          "duration": 127.92,
-          "title": "TBS Spring 1994 Commercial Collection",
+          "duration": 10.22,
+          "title": "Birds Eye Menu Master Advert",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+          "credit": "archive.org/details/birds-eye-menu-master-advert"
         },
         {
           "kind": "video",
@@ -2586,6 +2586,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "start": 0,
+          "duration": 127.92,
+          "title": "TBS Spring 1994 Commercial Collection",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CastlemaineXXXXAdvert/Castlemaine%20XXXX%20Advert.mp4",
           "start": 0,
           "duration": 30.4,
@@ -2596,19 +2609,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CastlemaineXXXXAdvert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pretty-polly-legacy-advert/Pretty%20Polly%20Legacy%20Advert%20-%20Short.mp4",
-          "start": 0,
-          "duration": 10.01,
-          "title": "Pretty Polly Legacy Advert",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pretty-polly-legacy-advert"
         },
         {
           "kind": "video",
@@ -2625,16 +2625,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/birds-eye-menu-master-advert/Birds%20Eye%20Menu%20Master%20-%20Prawn%20Short.mp4",
           "start": 0,
-          "duration": 127.92,
-          "title": "TBS Spring 1994 Commercial Collection",
+          "duration": 10.22,
+          "title": "Birds Eye Menu Master Advert",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+          "credit": "archive.org/details/birds-eye-menu-master-advert"
         },
         {
           "kind": "video",
@@ -2703,6 +2703,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "start": 0,
+          "duration": 127.92,
+          "title": "TBS Spring 1994 Commercial Collection",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CastlemaineXXXXAdvert/Castlemaine%20XXXX%20Advert.mp4",
           "start": 0,
           "duration": 30.4,
@@ -2713,19 +2726,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CastlemaineXXXXAdvert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pretty-polly-legacy-advert/Pretty%20Polly%20Legacy%20Advert%20-%20Short.mp4",
-          "start": 0,
-          "duration": 10.01,
-          "title": "Pretty Polly Legacy Advert",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pretty-polly-legacy-advert"
         },
         {
           "kind": "video",
@@ -2742,16 +2742,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/birds-eye-menu-master-advert/Birds%20Eye%20Menu%20Master%20-%20Prawn%20Short.mp4",
           "start": 0,
-          "duration": 127.92,
-          "title": "TBS Spring 1994 Commercial Collection",
+          "duration": 10.22,
+          "title": "Birds Eye Menu Master Advert",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+          "credit": "archive.org/details/birds-eye-menu-master-advert"
         },
         {
           "kind": "video",
@@ -2820,6 +2820,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "start": 0,
+          "duration": 127.92,
+          "title": "TBS Spring 1994 Commercial Collection",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CastlemaineXXXXAdvert/Castlemaine%20XXXX%20Advert.mp4",
           "start": 0,
           "duration": 30.4,
@@ -2830,19 +2843,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CastlemaineXXXXAdvert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pretty-polly-legacy-advert/Pretty%20Polly%20Legacy%20Advert%20-%20Short.mp4",
-          "start": 0,
-          "duration": 10.01,
-          "title": "Pretty Polly Legacy Advert",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pretty-polly-legacy-advert"
         },
         {
           "kind": "video",
@@ -2859,16 +2859,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/birds-eye-menu-master-advert/Birds%20Eye%20Menu%20Master%20-%20Prawn%20Short.mp4",
           "start": 0,
-          "duration": 127.92,
-          "title": "TBS Spring 1994 Commercial Collection",
+          "duration": 10.22,
+          "title": "Birds Eye Menu Master Advert",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+          "credit": "archive.org/details/birds-eye-menu-master-advert"
         },
         {
           "kind": "video",
@@ -2937,6 +2937,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "start": 0,
+          "duration": 127.92,
+          "title": "TBS Spring 1994 Commercial Collection",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CastlemaineXXXXAdvert/Castlemaine%20XXXX%20Advert.mp4",
           "start": 0,
           "duration": 30.4,
@@ -2947,19 +2960,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CastlemaineXXXXAdvert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pretty-polly-legacy-advert/Pretty%20Polly%20Legacy%20Advert%20-%20Short.mp4",
-          "start": 0,
-          "duration": 10.01,
-          "title": "Pretty Polly Legacy Advert",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pretty-polly-legacy-advert"
         },
         {
           "kind": "video",
@@ -2984,16 +2984,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/birds-eye-menu-master-advert/Birds%20Eye%20Menu%20Master%20-%20Prawn%20Short.mp4",
           "start": 0,
-          "duration": 127.92,
-          "title": "TBS Spring 1994 Commercial Collection",
+          "duration": 10.22,
+          "title": "Birds Eye Menu Master Advert",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+          "credit": "archive.org/details/birds-eye-menu-master-advert"
         },
         {
           "kind": "video",
@@ -3078,6 +3078,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "start": 0,
+          "duration": 127.92,
+          "title": "TBS Spring 1994 Commercial Collection",
+          "year": 1993,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CastlemaineXXXXAdvert/Castlemaine%20XXXX%20Advert.mp4",
           "start": 0,
           "duration": 30.4,
@@ -3088,19 +3101,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CastlemaineXXXXAdvert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/pretty-polly-legacy-advert/Pretty%20Polly%20Legacy%20Advert%20-%20Short.mp4",
-          "start": 0,
-          "duration": 10.01,
-          "title": "Pretty Polly Legacy Advert",
-          "year": 1993,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/pretty-polly-legacy-advert"
         },
         {
           "kind": "video",
@@ -3125,16 +3125,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_20230319/90s%20Commercials%201994480p.mp4",
+          "src": "https://archive.org/download/birds-eye-menu-master-advert/Birds%20Eye%20Menu%20Master%20-%20Prawn%20Short.mp4",
           "start": 0,
-          "duration": 127.92,
-          "title": "TBS Spring 1994 Commercial Collection",
+          "duration": 10.22,
+          "title": "Birds Eye Menu Master Advert",
           "year": 1993,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_20230319"
+          "credit": "archive.org/details/birds-eye-menu-master-advert"
         },
         {
           "kind": "video",
@@ -3203,7 +3203,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1998,
-      "totalDuration": 7647.18,
+      "totalDuration": 7709.94,
       "items": [
         {
           "kind": "card",
@@ -3228,19 +3228,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
-          "start": 0,
-          "duration": 120.43,
-          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
           "duration": 16.19,
@@ -3251,6 +3238,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
+          "start": 0,
+          "duration": 120.43,
+          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
         },
         {
           "kind": "video",
@@ -3267,6 +3267,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/cartoon-network.com-commercial-droopy/CartoonNetwork.com%20Commercial%20-%20Droopy.mp4",
+          "start": 0,
+          "duration": 30.6,
+          "title": "CartoonNetwork.com Commercial: Droopy",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/cartoon-network.com-commercial-droopy"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/JumpOffABuilding/JUMP_OFF_A_BUILDING3.mp4",
           "start": 0,
           "duration": 144.11,
@@ -3277,19 +3290,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/JumpOffABuilding"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.82,
-          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
         },
         {
           "kind": "video",
@@ -3306,6 +3306,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.82,
+          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
           "duration": 29.42,
@@ -3316,19 +3329,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-truman-show-promo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
-          "start": 0,
-          "duration": 14.91,
-          "title": "1998 Victoria's Secret Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-victorias-secret-commercial"
         },
         {
           "kind": "video",
@@ -3353,19 +3353,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
-          "start": 0,
-          "duration": 120.43,
-          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
           "duration": 16.19,
@@ -3376,6 +3363,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
+          "start": 0,
+          "duration": 120.43,
+          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
         },
         {
           "kind": "video",
@@ -3400,6 +3400,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/cartoon-network.com-commercial-droopy/CartoonNetwork.com%20Commercial%20-%20Droopy.mp4",
+          "start": 0,
+          "duration": 30.6,
+          "title": "CartoonNetwork.com Commercial: Droopy",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/cartoon-network.com-commercial-droopy"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/JumpOffABuilding/JUMP_OFF_A_BUILDING3.mp4",
           "start": 0,
           "duration": 144.11,
@@ -3410,19 +3423,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/JumpOffABuilding"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.82,
-          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
         },
         {
           "kind": "video",
@@ -3447,6 +3447,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.82,
+          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
           "duration": 29.42,
@@ -3457,19 +3470,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-truman-show-promo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
-          "start": 0,
-          "duration": 14.91,
-          "title": "1998 Victoria's Secret Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-victorias-secret-commercial"
         },
         {
           "kind": "video",
@@ -3494,19 +3494,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
-          "start": 0,
-          "duration": 120.43,
-          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
           "duration": 16.19,
@@ -3517,6 +3504,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
+          "start": 0,
+          "duration": 120.43,
+          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
         },
         {
           "kind": "video",
@@ -3541,6 +3541,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/cartoon-network.com-commercial-droopy/CartoonNetwork.com%20Commercial%20-%20Droopy.mp4",
+          "start": 0,
+          "duration": 30.6,
+          "title": "CartoonNetwork.com Commercial: Droopy",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/cartoon-network.com-commercial-droopy"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/JumpOffABuilding/JUMP_OFF_A_BUILDING3.mp4",
           "start": 0,
           "duration": 144.11,
@@ -3551,19 +3564,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/JumpOffABuilding"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.82,
-          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
         },
         {
           "kind": "video",
@@ -3588,6 +3588,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.82,
+          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
           "duration": 29.42,
@@ -3598,19 +3611,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-truman-show-promo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
-          "start": 0,
-          "duration": 14.91,
-          "title": "1998 Victoria's Secret Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-victorias-secret-commercial"
         },
         {
           "kind": "video",
@@ -3635,19 +3635,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
-          "start": 0,
-          "duration": 120.43,
-          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
           "duration": 16.19,
@@ -3658,6 +3645,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
+          "start": 0,
+          "duration": 120.43,
+          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
         },
         {
           "kind": "video",
@@ -3682,6 +3682,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/cartoon-network.com-commercial-droopy/CartoonNetwork.com%20Commercial%20-%20Droopy.mp4",
+          "start": 0,
+          "duration": 30.6,
+          "title": "CartoonNetwork.com Commercial: Droopy",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/cartoon-network.com-commercial-droopy"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/JumpOffABuilding/JUMP_OFF_A_BUILDING3.mp4",
           "start": 0,
           "duration": 144.11,
@@ -3692,19 +3705,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/JumpOffABuilding"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.82,
-          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
         },
         {
           "kind": "video",
@@ -3721,6 +3721,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial/1998%20Brave%20Little%20Toaster%20Goes%20to%20Mars%20VHS%20Release%20Commercial.mp4",
+          "start": 0,
+          "duration": 30.82,
+          "title": "1998 Brave Little Toaster Goes To Mars VHS Release Commercial",
+          "year": 1998,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1998-brave-little-toaster-goes-to-mars-vhs-release-commercial"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1998-truman-show-promo/1998%20Truman%20Show%20Promo.mp4",
           "start": 0,
           "duration": 29.42,
@@ -3731,19 +3744,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1998-truman-show-promo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1998-victorias-secret-commercial/1998%20Victoria's%20Secret%20Commercial.mp4",
-          "start": 0,
-          "duration": 14.91,
-          "title": "1998 Victoria's Secret Commercial",
-          "year": 1998,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1998-victorias-secret-commercial"
         },
         {
           "kind": "card",
@@ -3760,7 +3760,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1999,
-      "totalDuration": 7610.49,
+      "totalDuration": 7623.49,
       "items": [
         {
           "kind": "card",
@@ -3806,16 +3806,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0116-200102_202201/0116_200308.mp4",
+          "src": "https://archive.org/download/RareFrenchEiffel65Commercialsina.fr/europopLalbum_FrenchCommercial19991.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "1999 japanese toonami commercials",
+          "duration": 22.04,
+          "title": "Rare French Eiffel 65 commercials [Ina.fr]",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0116-200102_202201"
+          "credit": "archive.org/details/RareFrenchEiffel65Commercialsina.fr"
         },
         {
           "kind": "video",
@@ -3840,29 +3840,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
+          "duration": 12.33,
+          "title": "Whose Line Is It Anyway (Season 2)",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
+          "credit": "archive.org/details/s2whose"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -3887,29 +3887,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 10.33,
+          "title": "Digimon Promos",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
+          "duration": 14.88,
+          "title": "TDK - Woman",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/s2whose"
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -3947,16 +3947,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0116-200102_202201/0116_200308.mp4",
+          "src": "https://archive.org/download/RareFrenchEiffel65Commercialsina.fr/europopLalbum_FrenchCommercial19991.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "1999 japanese toonami commercials",
+          "duration": 22.04,
+          "title": "Rare French Eiffel 65 commercials [Ina.fr]",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0116-200102_202201"
+          "credit": "archive.org/details/RareFrenchEiffel65Commercialsina.fr"
         },
         {
           "kind": "video",
@@ -3981,29 +3981,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
+          "duration": 12.33,
+          "title": "Whose Line Is It Anyway (Season 2)",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
+          "credit": "archive.org/details/s2whose"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -4028,29 +4028,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 10.33,
+          "title": "Digimon Promos",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
+          "duration": 14.88,
+          "title": "TDK - Woman",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/s2whose"
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -4088,16 +4088,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0116-200102_202201/0116_200308.mp4",
+          "src": "https://archive.org/download/RareFrenchEiffel65Commercialsina.fr/europopLalbum_FrenchCommercial19991.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "1999 japanese toonami commercials",
+          "duration": 22.04,
+          "title": "Rare French Eiffel 65 commercials [Ina.fr]",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0116-200102_202201"
+          "credit": "archive.org/details/RareFrenchEiffel65Commercialsina.fr"
         },
         {
           "kind": "video",
@@ -4122,29 +4122,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
+          "duration": 12.33,
+          "title": "Whose Line Is It Anyway (Season 2)",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
+          "credit": "archive.org/details/s2whose"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "video",
@@ -4169,29 +4169,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 10.33,
+          "title": "Digimon Promos",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
+          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
-          "duration": 12.33,
-          "title": "Whose Line Is It Anyway (Season 2)",
+          "duration": 14.88,
+          "title": "TDK - Woman",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/s2whose"
+          "credit": "archive.org/details/TDKWoman_March99"
         },
         {
           "kind": "video",
@@ -4229,16 +4229,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0116-200102_202201/0116_200308.mp4",
+          "src": "https://archive.org/download/RareFrenchEiffel65Commercialsina.fr/europopLalbum_FrenchCommercial19991.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "1999 japanese toonami commercials",
+          "duration": 22.04,
+          "title": "Rare French Eiffel 65 commercials [Ina.fr]",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0116-200102_202201"
+          "credit": "archive.org/details/RareFrenchEiffel65Commercialsina.fr"
         },
         {
           "kind": "video",
@@ -4255,29 +4255,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
+          "src": "https://archive.org/download/s2whose/Whose%20Line%20Archive/S01E03%20clip%202.mp4",
           "start": 0,
-          "duration": 14.88,
-          "title": "TDK - Woman",
+          "duration": 12.33,
+          "title": "Whose Line Is It Anyway (Season 2)",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TDKWoman_March99"
+          "credit": "archive.org/details/s2whose"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
           "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
+          "duration": 60.12,
+          "title": "PBS Kids Danimals Bumpers",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
         },
         {
           "kind": "card",

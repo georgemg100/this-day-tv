@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-21",
   "title": "This Day in History — December 21",
-  "publishedAt": "2026-12-20T09:08:34.782Z",
+  "publishedAt": "2026-12-21T09:10:30.233Z",
   "channels": [
     {
       "number": 2,
@@ -270,7 +270,7 @@
       "name": "WKTV",
       "tagline": "Seven on your dial",
       "year": 1967,
-      "totalDuration": 833.91,
+      "totalDuration": 1109.52,
       "items": [
         {
           "kind": "card",
@@ -326,6 +326,45 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CommercialBreaksFrom1967hogansHeroesEpisode"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Consumin1967/Consumin1967.mp4",
+          "start": 0,
+          "duration": 206.07,
+          "title": "Consuming Women (Women as Consumers)",
+          "year": 1967,
+          "airDate": "1967-12-21",
+          "category": "program",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Consumin1967"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1967LMCigarettes/1967%20L%26M%20Cigarettes.mp4",
+          "start": 0,
+          "duration": 29.64,
+          "title": "L&M Menthol Cigarettes",
+          "year": 1967,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1967LMCigarettes"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/parliament1967/parliament1967.mp4",
+          "start": 0,
+          "duration": 39.9,
+          "title": "1967 commercial for Parliament cigarettes",
+          "year": 1967,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/parliament1967"
         },
         {
           "kind": "card",
@@ -1067,7 +1106,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1979,
-      "totalDuration": 1382.21,
+      "totalDuration": 1388.19,
       "items": [
         {
           "kind": "card",
@@ -1108,42 +1147,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1979-disco-dance-machine-commercial/1979%20Disco%20Dance%20Machine%20Commercial.mp4",
+          "src": "https://archive.org/download/banquet-fried-chicken-taste-test-commercial-1979/Banquet%20Fried%20Chicken%20'Taste%20Test'%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 31.09,
-          "title": "1979 Disco Dance Machine Commercial",
+          "duration": 34.78,
+          "title": "Banquet Fried Chicken ' Taste Test' Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1979-disco-dance-machine-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/JordacheJeansCommercial1979/Jordache%20Jeans%20commercial%201979.mp4",
-          "start": 0,
-          "duration": 30.16,
-          "title": "Jordache jeans commercial (USA, 1979)",
-          "year": 1979,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/JordacheJeansCommercial1979"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/password-plus-12-21-79/Password%20Plus%20-%2012%3A21%3A79.mp4",
-          "start": 615.765,
-          "duration": 615.765,
-          "title": "Password Plus - Rod @ Alphabetics",
-          "year": 1979,
-          "airDate": "1979-12-21",
-          "category": "program",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/password-plus-12-21-79"
+          "credit": "archive.org/details/banquet-fried-chicken-taste-test-commercial-1979"
         },
         {
           "kind": "video",
@@ -1160,16 +1173,42 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/michelle-pfeiffer-lux/Michelle%20Pfeiffer%20LUX.mp4",
+          "src": "https://archive.org/download/password-plus-12-21-79/Password%20Plus%20-%2012%3A21%3A79.mp4",
+          "start": 615.765,
+          "duration": 615.765,
+          "title": "Password Plus - Rod @ Alphabetics",
+          "year": 1979,
+          "airDate": "1979-12-21",
+          "category": "program",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/password-plus-12-21-79"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1979-holiday-inn-commercial/1979%20Holiday%20Inn%20Commercial.mp4",
           "start": 0,
-          "duration": 28.8,
-          "title": "Michelle Pfeiffer - LUX Soap (1979) TV Commercial",
+          "duration": 31.09,
+          "title": "1979 Holiday Inn Commercial",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/michelle-pfeiffer-lux"
+          "credit": "archive.org/details/1979-holiday-inn-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/JordacheJeansCommercial1979/Jordache%20Jeans%20commercial%201979.mp4",
+          "start": 0,
+          "duration": 30.16,
+          "title": "Jordache jeans commercial (USA, 1979)",
+          "year": 1979,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/JordacheJeansCommercial1979"
         },
         {
           "kind": "card",
@@ -1186,7 +1225,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1982,
-      "totalDuration": 4106.852,
+      "totalDuration": 4283.212,
       "items": [
         {
           "kind": "card",
@@ -1227,29 +1266,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
+          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
           "start": 0,
-          "duration": 10.76,
-          "title": "1982 advert for Nescafe",
+          "duration": 39.8,
+          "title": "1982 advert for Pine Fresh Flash",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Nescafe1982"
+          "credit": "archive.org/details/Flash1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 22.96,
-          "title": "1982 commercial: Top'n'Fill cake topping & filling",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -1274,29 +1313,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Atari Computers commercial (USA, 1982)",
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AtariComputers_Feb8_1982"
+          "credit": "archive.org/details/circus-world-championships-1980s"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
+          "src": "https://archive.org/download/DatsunCallahan/datsun-callahan.mp4",
           "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
+          "duration": 30.08,
+          "title": "\"Disappearing Trucks\" starring John Callahan",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
+          "credit": "archive.org/details/DatsunCallahan"
         },
         {
           "kind": "video",
@@ -1308,53 +1347,6 @@
           "airDate": "1982-12-21",
           "category": "news",
           "part": 3,
-          "parts": 6,
-          "credit": "archive.org/details/WMAR_RAW_054_005_DIG"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
-          "start": 0,
-          "duration": 10.84,
-          "title": "1982 commercial: Computer Fair",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/ComputerFair1982"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
-          "start": 0,
-          "duration": 95.41,
-          "title": "Halloween III Silver Shamrock Commercial",
-          "year": 1982,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/WMAR_RAW_054_005_DIG/WMAR_RAW_054_005_DIG.mp4",
-          "start": 1818.215,
-          "duration": 606.072,
-          "title": "News Storage: December 21-22, 1982",
-          "year": 1982,
-          "airDate": "1982-12-21",
-          "category": "news",
-          "part": 4,
           "parts": 6,
           "credit": "archive.org/details/WMAR_RAW_054_005_DIG"
         },
@@ -1381,16 +1373,63 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
+          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
-          "duration": 22.96,
-          "title": "1982 commercial: Top'n'Fill cake topping & filling",
+          "duration": 42.68,
+          "title": "1982 commercial: Milk",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
+          "credit": "archive.org/details/BottledMilk1982"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/WMAR_RAW_054_005_DIG/WMAR_RAW_054_005_DIG.mp4",
+          "start": 1818.215,
+          "duration": 606.072,
+          "title": "News Storage: December 21-22, 1982",
+          "year": 1982,
+          "airDate": "1982-12-21",
+          "category": "news",
+          "part": 4,
+          "parts": 6,
+          "credit": "archive.org/details/WMAR_RAW_054_005_DIG"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
+          "start": 0,
+          "duration": 39.8,
+          "title": "1982 advert for Pine Fresh Flash",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Flash1982"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
+          "start": 0,
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
+          "year": 1982,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
@@ -1415,29 +1454,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Atari Computers commercial (USA, 1982)",
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AtariComputers_Feb8_1982"
+          "credit": "archive.org/details/circus-world-championships-1980s"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
+          "src": "https://archive.org/download/DatsunCallahan/datsun-callahan.mp4",
           "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
+          "duration": 30.08,
+          "title": "\"Disappearing Trucks\" starring John Callahan",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
+          "credit": "archive.org/details/DatsunCallahan"
         },
         {
           "kind": "video",
@@ -1454,29 +1493,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
+          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
           "start": 0,
-          "duration": 10.84,
-          "title": "1982 commercial: Computer Fair",
+          "duration": 10.76,
+          "title": "1982 advert for Nescafe",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ComputerFair1982"
+          "credit": "archive.org/details/Nescafe1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
+          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
           "start": 0,
-          "duration": 95.41,
-          "title": "Halloween III Silver Shamrock Commercial",
+          "duration": 42.68,
+          "title": "1982 commercial: Milk",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
+          "credit": "archive.org/details/BottledMilk1982"
         },
         {
           "kind": "card",
@@ -1493,7 +1532,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1983,
-      "totalDuration": 4563.028,
+      "totalDuration": 4788.748,
       "items": [
         {
           "kind": "card",
@@ -1534,16 +1573,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Lotus123Rocks1983/Lotus%201-2-3%20Rocks%2C%201983.mp4",
+          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
           "start": 0,
-          "duration": 177.41,
-          "title": "Lotus 1-2-3 Rocks, 1983",
+          "duration": 103.68,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Lotus123Rocks1983"
+          "credit": "archive.org/details/channelten-superman-ads-198302"
         },
         {
           "kind": "video",
@@ -1581,29 +1620,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Celluloid-Animation-Studios_Reels/Nintendo%20-%20Mario%20Party.mp4",
+          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
-          "duration": 32.85,
-          "title": "Untitled",
+          "duration": 30.08,
+          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Celluloid-Animation-Studios_Reels"
+          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "src": "https://archive.org/download/channelten-the-voice-of-terror-ads/11%20-%20The%20Voice%20of%20Terror%20ads.mp4",
           "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "duration": 126.04,
+          "title": "Channel Ten - ad break from \"The Voice of Terror\" (03/1983)",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
+          "credit": "archive.org/details/channelten-the-voice-of-terror-ads"
         },
         {
           "kind": "video",
@@ -1628,29 +1667,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
+          "src": "https://archive.org/download/Celluloid-Animation-Studios_Reels/Nintendo%20-%20Mario%20Party.mp4",
           "start": 0,
-          "duration": 30.08,
-          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
+          "duration": 32.85,
+          "title": "Untitled",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/NissanReynolds"
+          "credit": "archive.org/details/Celluloid-Animation-Studios_Reels"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "src": "https://archive.org/download/Lotus123Rocks1983/Lotus%201-2-3%20Rocks%2C%201983.mp4",
           "start": 0,
-          "duration": 13.18,
-          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "duration": 177.41,
+          "title": "Lotus 1-2-3 Rocks, 1983",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+          "credit": "archive.org/details/Lotus123Rocks1983"
         },
         {
           "kind": "video",
@@ -1675,16 +1714,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Lotus123Rocks1983/Lotus%201-2-3%20Rocks%2C%201983.mp4",
+          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
           "start": 0,
-          "duration": 177.41,
-          "title": "Lotus 1-2-3 Rocks, 1983",
+          "duration": 103.68,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Lotus123Rocks1983"
+          "credit": "archive.org/details/channelten-superman-ads-198302"
         },
         {
           "kind": "video",
@@ -1722,29 +1761,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Celluloid-Animation-Studios_Reels/Nintendo%20-%20Mario%20Party.mp4",
+          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
-          "duration": 32.85,
-          "title": "Untitled",
+          "duration": 30.08,
+          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Celluloid-Animation-Studios_Reels"
+          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "src": "https://archive.org/download/channelten-the-voice-of-terror-ads/11%20-%20The%20Voice%20of%20Terror%20ads.mp4",
           "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "duration": 126.04,
+          "title": "Channel Ten - ad break from \"The Voice of Terror\" (03/1983)",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
+          "credit": "archive.org/details/channelten-the-voice-of-terror-ads"
         },
         {
           "kind": "video",
@@ -1761,29 +1800,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
+          "src": "https://archive.org/download/Celluloid-Animation-Studios_Reels/Nintendo%20-%20Mario%20Party.mp4",
           "start": 0,
-          "duration": 30.08,
-          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
+          "duration": 32.85,
+          "title": "Untitled",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/NissanReynolds"
+          "credit": "archive.org/details/Celluloid-Animation-Studios_Reels"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "src": "https://archive.org/download/Lotus123Rocks1983/Lotus%201-2-3%20Rocks%2C%201983.mp4",
           "start": 0,
-          "duration": 13.18,
-          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "duration": 177.41,
+          "title": "Lotus 1-2-3 Rocks, 1983",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+          "credit": "archive.org/details/Lotus123Rocks1983"
         },
         {
           "kind": "card",
@@ -1800,7 +1839,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1988,
-      "totalDuration": 4211.85,
+      "totalDuration": 4492.51,
       "items": [
         {
           "kind": "card",
@@ -1841,29 +1880,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/TWAImrpovementsAdvert/TWA%20'Imrpovements'%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1988 Colors Movie Commercial",
+          "duration": 13.12,
+          "title": "TWA ' Improvements' Advert",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-colors-movie-commercial"
+          "credit": "archive.org/details/TWAImrpovementsAdvert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
+          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
           "start": 0,
-          "duration": 14.68,
-          "title": "Various 1988 Commercials/Promos",
+          "duration": 30.72,
+          "title": "Carlsberg 'Complaints Department' Advert",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988variouscommercials"
+          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
         },
         {
           "kind": "video",
@@ -1880,6 +1919,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-wjar-1988-02/commercials%20-%20WJAR%20-%201988-02.mp4",
+          "start": 0,
+          "duration": 171.91,
+          "title": "Commercials - WJAR - 1988-02",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-wjar-1988-02"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
           "start": 0,
           "duration": 30.55,
@@ -1890,19 +1942,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/USATVCommercialCollection/1996%20-%20Lifes%20Work%20Promo03.mp4",
-          "start": 0,
-          "duration": 13.37,
-          "title": "American TV Commercials (1960s-2000s)",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/USATVCommercialCollection"
         },
         {
           "kind": "card",
@@ -1935,6 +1974,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/USATVCommercialCollection/1996%20-%20Lifes%20Work%20Promo03.mp4",
+          "start": 0,
+          "duration": 13.37,
+          "title": "American TV Commercials (1960s-2000s)",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/USATVCommercialCollection"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
           "start": 0,
           "duration": 153.98,
@@ -1945,19 +1997,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CUSA19880827"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
-          "start": 0,
-          "duration": 30.72,
-          "title": "Carlsberg 'Complaints Department' Advert",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
         },
         {
           "kind": "video",
@@ -1974,29 +2013,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988-colors-movie-commercial/1988%20Colors%20Movie%20Commercial.mp4",
+          "src": "https://archive.org/download/TWAImrpovementsAdvert/TWA%20'Imrpovements'%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1988 Colors Movie Commercial",
+          "duration": 13.12,
+          "title": "TWA ' Improvements' Advert",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988-colors-movie-commercial"
+          "credit": "archive.org/details/TWAImrpovementsAdvert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1988variouscommercials/1988%20Contac%20Allergy%20Meds%20Commercial.mp4",
+          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
           "start": 0,
-          "duration": 14.68,
-          "title": "Various 1988 Commercials/Promos",
+          "duration": 30.72,
+          "title": "Carlsberg 'Complaints Department' Advert",
           "year": 1988,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1988variouscommercials"
+          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
         },
         {
           "kind": "video",
@@ -2021,6 +2060,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/commercials-wjar-1988-02/commercials%20-%20WJAR%20-%201988-02.mp4",
+          "start": 0,
+          "duration": 171.91,
+          "title": "Commercials - WJAR - 1988-02",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/commercials-wjar-1988-02"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1988-chevy-chase-funny-farm-movie-commercial/1988%20Chevy%20Chase%20Funny%20Farm%20Movie%20Commercial.mp4",
           "start": 0,
           "duration": 30.55,
@@ -2031,19 +2083,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1988-chevy-chase-funny-farm-movie-commercial"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/USATVCommercialCollection/1996%20-%20Lifes%20Work%20Promo03.mp4",
-          "start": 0,
-          "duration": 13.37,
-          "title": "American TV Commercials (1960s-2000s)",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/USATVCommercialCollection"
         },
         {
           "kind": "video",
@@ -2060,6 +2099,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/USATVCommercialCollection/1996%20-%20Lifes%20Work%20Promo03.mp4",
+          "start": 0,
+          "duration": 13.37,
+          "title": "American TV Commercials (1960s-2000s)",
+          "year": 1988,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/USATVCommercialCollection"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/CUSA19880827/CUSA-1988-08-271.mp4",
           "start": 0,
           "duration": 153.98,
@@ -2070,19 +2122,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/CUSA19880827"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/CarlsbergComplaintsLineAdvert/Carlsberg%20'Complaints%20Line'%20Advert.mp4",
-          "start": 0,
-          "duration": 30.72,
-          "title": "Carlsberg 'Complaints Department' Advert",
-          "year": 1988,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CarlsbergComplaintsLineAdvert"
         },
         {
           "kind": "card",
@@ -2099,7 +2138,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1992,
-      "totalDuration": 10205.221,
+      "totalDuration": 9430.871,
       "items": [
         {
           "kind": "card",
@@ -2132,29 +2171,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
+          "src": "https://archive.org/download/coca-cola-advert/Coca%20Cola%20Advert.mp4",
           "start": 0,
-          "duration": 50.17,
-          "title": "1992 CBS Commercials (VHS)",
+          "duration": 30.68,
+          "title": "Coca Cola Advert",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-cbs-commercials-vhs"
+          "credit": "archive.org/details/coca-cola-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
           "start": 0,
-          "duration": 130.03,
-          "title": "Aerobics Oz Style - 7 episodes",
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/aerobicsozstyle-1992"
+          "credit": "archive.org/details/crookandchase-1992"
         },
         {
           "kind": "card",
@@ -2187,16 +2226,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
+          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
           "start": 0,
-          "duration": 165,
-          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
+          "duration": 86.19,
+          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-uan-2"
+          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
         },
         {
           "kind": "video",
@@ -2226,16 +2265,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
+          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
           "start": 0,
-          "duration": 86.19,
-          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
+          "duration": 50.17,
+          "title": "1992 CBS Commercials (VHS)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
+          "credit": "archive.org/details/1992-cbs-commercials-vhs"
         },
         {
           "kind": "video",
@@ -2281,29 +2320,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
+          "src": "https://archive.org/download/coca-cola-advert/Coca%20Cola%20Advert.mp4",
           "start": 0,
-          "duration": 50.17,
-          "title": "1992 CBS Commercials (VHS)",
+          "duration": 30.68,
+          "title": "Coca Cola Advert",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-cbs-commercials-vhs"
+          "credit": "archive.org/details/coca-cola-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
           "start": 0,
-          "duration": 130.03,
-          "title": "Aerobics Oz Style - 7 episodes",
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/aerobicsozstyle-1992"
+          "credit": "archive.org/details/crookandchase-1992"
         },
         {
           "kind": "video",
@@ -2328,16 +2367,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
+          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
           "start": 0,
-          "duration": 165,
-          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
+          "duration": 86.19,
+          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-uan-2"
+          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
         },
         {
           "kind": "video",
@@ -2367,16 +2406,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
+          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
           "start": 0,
-          "duration": 86.19,
-          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
+          "duration": 50.17,
+          "title": "1992 CBS Commercials (VHS)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
+          "credit": "archive.org/details/1992-cbs-commercials-vhs"
         },
         {
           "kind": "video",
@@ -2414,29 +2453,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
+          "src": "https://archive.org/download/coca-cola-advert/Coca%20Cola%20Advert.mp4",
           "start": 0,
-          "duration": 50.17,
-          "title": "1992 CBS Commercials (VHS)",
+          "duration": 30.68,
+          "title": "Coca Cola Advert",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-cbs-commercials-vhs"
+          "credit": "archive.org/details/coca-cola-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
           "start": 0,
-          "duration": 130.03,
-          "title": "Aerobics Oz Style - 7 episodes",
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/aerobicsozstyle-1992"
+          "credit": "archive.org/details/crookandchase-1992"
         },
         {
           "kind": "video",
@@ -2453,16 +2492,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
+          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
           "start": 0,
-          "duration": 165,
-          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
+          "duration": 86.19,
+          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-uan-2"
+          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
         },
         {
           "kind": "video",
@@ -2492,16 +2531,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
+          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
           "start": 0,
-          "duration": 86.19,
-          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
+          "duration": 50.17,
+          "title": "1992 CBS Commercials (VHS)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
+          "credit": "archive.org/details/1992-cbs-commercials-vhs"
         },
         {
           "kind": "video",
@@ -2539,29 +2578,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
+          "src": "https://archive.org/download/coca-cola-advert/Coca%20Cola%20Advert.mp4",
           "start": 0,
-          "duration": 50.17,
-          "title": "1992 CBS Commercials (VHS)",
+          "duration": 30.68,
+          "title": "Coca Cola Advert",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-cbs-commercials-vhs"
+          "credit": "archive.org/details/coca-cola-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
           "start": 0,
-          "duration": 130.03,
-          "title": "Aerobics Oz Style - 7 episodes",
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/aerobicsozstyle-1992"
+          "credit": "archive.org/details/crookandchase-1992"
         },
         {
           "kind": "video",
@@ -2586,16 +2625,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
+          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
           "start": 0,
-          "duration": 165,
-          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
+          "duration": 86.19,
+          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-uan-2"
+          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
         },
         {
           "kind": "video",
@@ -2633,16 +2672,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
+          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
           "start": 0,
-          "duration": 86.19,
-          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
+          "duration": 50.17,
+          "title": "1992 CBS Commercials (VHS)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
+          "credit": "archive.org/details/1992-cbs-commercials-vhs"
         },
         {
           "kind": "video",
@@ -2680,29 +2719,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
+          "src": "https://archive.org/download/coca-cola-advert/Coca%20Cola%20Advert.mp4",
           "start": 0,
-          "duration": 50.17,
-          "title": "1992 CBS Commercials (VHS)",
+          "duration": 30.68,
+          "title": "Coca Cola Advert",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-cbs-commercials-vhs"
+          "credit": "archive.org/details/coca-cola-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/aerobicsozstyle-1992/11%20-%20Aerobics%20Oz%20Style%202%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/crookandchase-1992/CrookandChase-May1993.mp4",
           "start": 0,
-          "duration": 130.03,
-          "title": "Aerobics Oz Style - 7 episodes",
+          "duration": 109.48,
+          "title": "Crook & Chase episode fragments (1991-1993)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/aerobicsozstyle-1992"
+          "credit": "archive.org/details/crookandchase-1992"
         },
         {
           "kind": "video",
@@ -2727,16 +2766,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1992-uan-2/1992%20UAN2.mp4",
+          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
           "start": 0,
-          "duration": 165,
-          "title": "More 1992 USA Up All Night Bumpers/Commercialz #tuneintrashout",
+          "duration": 86.19,
+          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1992-uan-2"
+          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
         },
         {
           "kind": "video",
@@ -2766,16 +2805,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-christmas-past-commercials/Saturday-Night-Live-Christmas-Past-commercials-4.mp4",
+          "src": "https://archive.org/download/1992-cbs-commercials-vhs/adverts4.mp4",
           "start": 0,
-          "duration": 86.19,
-          "title": "NBC10 Saturday Night Live Christmas Past Commercials December 22 1992",
+          "duration": 50.17,
+          "title": "1992 CBS Commercials (VHS)",
           "year": 1992,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-christmas-past-commercials"
+          "credit": "archive.org/details/1992-cbs-commercials-vhs"
         },
         {
           "kind": "video",
@@ -2805,7 +2844,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1997,
-      "totalDuration": 6483.96,
+      "totalDuration": 6572.43,
       "items": [
         {
           "kind": "card",
@@ -2830,29 +2869,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
+          "src": "https://archive.org/download/Currysxmassale97Advert/Currys%20Boxing%20Day%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1997 Amistad Film Commercial",
+          "duration": 11.08,
+          "title": "Currys Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997-amistad-film-commercial"
+          "credit": "archive.org/details/Currysxmassale97Advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/dariacommercials1997/daria2.mp4",
+          "src": "https://archive.org/download/earnest-movies-wb-17-commercials-3/Earnest-movies-wb17-commercials-8.mp4",
           "start": 0,
-          "duration": 15.02,
-          "title": "MTV's Daria Commercials from 1997",
+          "duration": 116.63,
+          "title": "WB17 PHL October 1997 Commercials",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/dariacommercials1997"
+          "credit": "archive.org/details/earnest-movies-wb-17-commercials-3"
         },
         {
           "kind": "video",
@@ -2877,84 +2916,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
-          "start": 0,
-          "duration": 10.78,
-          "title": "PC World Christmas Sale 1997 Advert",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1997commercialpack/TLC%20Bumper%202%20(1997).mp4",
-          "start": 0,
-          "duration": 15.12,
-          "title": "1997 Commercials & Bumpers",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1997commercialpack"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1997-12-21/tagesschau-20-clock-evening-news-1997-12-21.mp4",
-          "start": 443.245,
-          "duration": 443.245,
-          "title": "Tagesschau 20-clock Evening News",
-          "year": 1997,
-          "airDate": "1997-12-21",
-          "category": "news",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1997-12-21"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/earnest-movies-wb-17-commercials-3/Earnest-movies-wb17-commercials-8.mp4",
-          "start": 0,
-          "duration": 116.63,
-          "title": "WB17 PHL October 1997 Commercials",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/earnest-movies-wb-17-commercials-3"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/Currysxmassale97Advert/Currys%20Boxing%20Day%20Sale%20Advert.mp4",
-          "start": 0,
-          "duration": 11.08,
-          "title": "Currys Christmas Sale 1997 Advert",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/Currysxmassale97Advert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/broncos_chargers-12_21_1997_w_commercials/broncos_chargers-12_21_1997%2Bcommercials_hevc_nvenc.mp4",
-          "start": 0,
-          "duration": 4998.9,
-          "title": "Home VHS Recording - Broncos v Chargers - Dec 21, 1997 - NBC + Commercials",
-          "year": 1997,
-          "airDate": "1997-12-21",
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/broncos_chargers-12_21_1997_w_commercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
           "start": 0,
           "duration": 30.02,
@@ -2980,6 +2941,84 @@
           "credit": "archive.org/details/dariacommercials1997"
         },
         {
+          "kind": "video",
+          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1997-12-21/tagesschau-20-clock-evening-news-1997-12-21.mp4",
+          "start": 443.245,
+          "duration": 443.245,
+          "title": "Tagesschau 20-clock Evening News",
+          "year": 1997,
+          "airDate": "1997-12-21",
+          "category": "news",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1997-12-21"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/0124-154229/0124_154404.mp4",
+          "start": 0,
+          "duration": 16.58,
+          "title": "1997 japanese toy commercials",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/0124-154229"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1997commercialpack/TLC%20Bumper%202%20(1997).mp4",
+          "start": 0,
+          "duration": 15.12,
+          "title": "1997 Commercials & Bumpers",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1997commercialpack"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/broncos_chargers-12_21_1997_w_commercials/broncos_chargers-12_21_1997%2Bcommercials_hevc_nvenc.mp4",
+          "start": 0,
+          "duration": 4998.9,
+          "title": "Home VHS Recording - Broncos v Chargers - Dec 21, 1997 - NBC + Commercials",
+          "year": 1997,
+          "airDate": "1997-12-21",
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/broncos_chargers-12_21_1997_w_commercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Currysxmassale97Advert/Currys%20Boxing%20Day%20Sale%20Advert.mp4",
+          "start": 0,
+          "duration": 11.08,
+          "title": "Currys Christmas Sale 1997 Advert",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Currysxmassale97Advert"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/earnest-movies-wb-17-commercials-3/Earnest-movies-wb17-commercials-8.mp4",
+          "start": 0,
+          "duration": 116.63,
+          "title": "WB17 PHL October 1997 Commercials",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/earnest-movies-wb-17-commercials-3"
+        },
+        {
           "kind": "card",
           "style": "sign-off",
           "duration": 8,
@@ -2994,7 +3033,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1998,
-      "totalDuration": 7073.729,
+      "totalDuration": 7074.179,
       "items": [
         {
           "kind": "card",
@@ -3087,16 +3126,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
           "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "duration": 120.43,
+          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
         },
         {
           "kind": "video",
@@ -3121,29 +3160,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
-          "duration": 120.43,
-          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-sears-bikini-women-commercial/1998%20Sears%20Bikini%20Women%20Commercial.mp4",
+          "src": "https://archive.org/download/cartoon-network.com-commercial-droopy/CartoonNetwork.com%20Commercial%20-%20Droopy.mp4",
           "start": 0,
-          "duration": 30.45,
-          "title": "1998 Sears Bikini Women Commercial",
+          "duration": 30.6,
+          "title": "CartoonNetwork.com Commercial: Droopy",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-sears-bikini-women-commercial"
+          "credit": "archive.org/details/cartoon-network.com-commercial-droopy"
         },
         {
           "kind": "video",
@@ -3220,16 +3259,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
           "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "duration": 120.43,
+          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
         },
         {
           "kind": "video",
@@ -3246,29 +3285,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
-          "duration": 120.43,
-          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-sears-bikini-women-commercial/1998%20Sears%20Bikini%20Women%20Commercial.mp4",
+          "src": "https://archive.org/download/cartoon-network.com-commercial-droopy/CartoonNetwork.com%20Commercial%20-%20Droopy.mp4",
           "start": 0,
-          "duration": 30.45,
-          "title": "1998 Sears Bikini Women Commercial",
+          "duration": 30.6,
+          "title": "CartoonNetwork.com Commercial: Droopy",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-sears-bikini-women-commercial"
+          "credit": "archive.org/details/cartoon-network.com-commercial-droopy"
         },
         {
           "kind": "video",
@@ -3353,16 +3392,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
+          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
           "start": 0,
-          "duration": 16.19,
-          "title": "Pixar McDonald's Commercials (1998-2000)",
+          "duration": 120.43,
+          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
+          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
         },
         {
           "kind": "video",
@@ -3387,29 +3426,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/saturday-night-live-remembering-phil-hartman-commercials/Saturday-Night-Live-Remembering-Phil-Hartman-commercials-10.mp4",
+          "src": "https://archive.org/download/pixar-mcdonalds-commercials-1998-2000/McDonald's%20-%20%E2%80%9CNothing%20Good%20on%20TV%20Jr.%E2%80%9D%20(1998).mp4",
           "start": 0,
-          "duration": 120.43,
-          "title": "NBC10 Saturday Night Live Remembering Phil Hartman Commercials June 13 1998",
+          "duration": 16.19,
+          "title": "Pixar McDonald's Commercials (1998-2000)",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/saturday-night-live-remembering-phil-hartman-commercials"
+          "credit": "archive.org/details/pixar-mcdonalds-commercials-1998-2000"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1998-sears-bikini-women-commercial/1998%20Sears%20Bikini%20Women%20Commercial.mp4",
+          "src": "https://archive.org/download/cartoon-network.com-commercial-droopy/CartoonNetwork.com%20Commercial%20-%20Droopy.mp4",
           "start": 0,
-          "duration": 30.45,
-          "title": "1998 Sears Bikini Women Commercial",
+          "duration": 30.6,
+          "title": "CartoonNetwork.com Commercial: Droopy",
           "year": 1998,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1998-sears-bikini-women-commercial"
+          "credit": "archive.org/details/cartoon-network.com-commercial-droopy"
         },
         {
           "kind": "video",
