@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-24",
   "title": "This Day in History — December 24",
-  "publishedAt": "2026-12-22T09:10:55.576Z",
+  "publishedAt": "2026-12-23T09:10:20.633Z",
   "channels": [
     {
       "number": 2,
@@ -506,7 +506,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1972,
-      "totalDuration": 1834.6,
+      "totalDuration": 1877.62,
       "items": [
         {
           "kind": "card",
@@ -607,16 +607,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/nicholas-lyndhurst-toffo/Nicholas%20Lyndhurst%20Toffo.mp4",
+          "src": "https://archive.org/download/1972CommercialForWessonVegetableOil/Wesson1972.mp4",
           "start": 0,
-          "duration": 11.97,
-          "title": "Nicholas Lyndhurst - Toffo sweets (1972) TV Commercial",
+          "duration": 29.08,
+          "title": "1972 commercial for Wesson Vegetable Oil",
           "year": 1972,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/nicholas-lyndhurst-toffo"
+          "credit": "archive.org/details/1972CommercialForWessonVegetableOil"
         },
         {
           "kind": "video",
@@ -633,29 +633,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1972CommercialForWessonVegetableOil/Wesson1972.mp4",
+          "src": "https://archive.org/download/jenos-pizza-rolls-commercial-lone-ranger/JenosPizzaRolls-Commercial-LoneRanger.mp4",
           "start": 0,
-          "duration": 29.08,
-          "title": "1972 commercial for Wesson Vegetable Oil",
+          "duration": 64.57,
+          "title": "Jeno's Pizza Rolls - Television Commercial, 16mm",
           "year": 1972,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1972CommercialForWessonVegetableOil"
+          "credit": "archive.org/details/jenos-pizza-rolls-commercial-lone-ranger"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1972-plymouth-gold-duster-commercial-arthur-godfrey-better-quality/1972%20Plymouth%20Gold%20Duster%20Commercial%20Arthur%20Godfrey%20BETTER%20QUALITY.mp4",
+          "src": "https://archive.org/download/kraft-noodle-and-cheese-dinner-commercial/KraftNoodleAndCheeseDinner-Commercial.mp4",
           "start": 0,
-          "duration": 41.75,
-          "title": "1972 Plymouth Gold Duster Commercial Arthur Godfrey BETTER QUALITY",
+          "duration": 32.17,
+          "title": "Kraft, Noodle & Cheese Dinner - Television Commercial, 16mm",
           "year": 1972,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1972-plymouth-gold-duster-commercial-arthur-godfrey-better-quality"
+          "credit": "archive.org/details/kraft-noodle-and-cheese-dinner-commercial"
         },
         {
           "kind": "card",
@@ -672,7 +672,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1977,
-      "totalDuration": 4982.639,
+      "totalDuration": 5014.449,
       "items": [
         {
           "kind": "card",
@@ -713,19 +713,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/dennys-restaurant-1977-commercial/Denny's%20Restaurant%201977%20Commercial.mp4",
-          "start": 0,
-          "duration": 29.03,
-          "title": "Denny's Restaurant 1977 Commercial",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/dennys-restaurant-1977-commercial"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1977ChevroletConcours/1977%20Chevrolet%20Concours.mp4",
           "start": 0,
           "duration": 30.48,
@@ -736,6 +723,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977ChevroletConcours"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
+          "start": 0,
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "video",
@@ -760,19 +760,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
-          "start": 0,
-          "duration": 60,
-          "title": "Bell Telephone's Super-Switcher",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1977ChevroletWithJerryOrbach/1977%20Chevrolet%20with%20Jerry%20Orbach.mp4",
           "start": 0,
           "duration": 30.7,
@@ -783,19 +770,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977ChevroletWithJerryOrbach"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/WJZ-EYE-003-010/WJZ-EYE-003-010.mp4",
-          "start": 1133.927,
-          "duration": 566.963,
-          "title": "Eyewitness News Library: December 24, 1977",
-          "year": 1977,
-          "airDate": "1977-12-24",
-          "category": "news",
-          "part": 3,
-          "parts": 3,
-          "credit": "archive.org/details/WJZ-EYE-003-010"
         },
         {
           "kind": "video",
@@ -812,16 +786,42 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/star-wars-posters-retrto/70-s%20Commercials%20Vol.%2068_Segment_0_x264_003.mp4",
+          "src": "https://archive.org/download/WJZ-EYE-003-010/WJZ-EYE-003-010.mp4",
+          "start": 1133.927,
+          "duration": 566.963,
+          "title": "Eyewitness News Library: December 24, 1977",
+          "year": 1977,
+          "airDate": "1977-12-24",
+          "category": "news",
+          "part": 3,
+          "parts": 3,
+          "credit": "archive.org/details/WJZ-EYE-003-010"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1978-oldsmobile-cutlass-salon-commercial_202510/1978%20Oldsmobile%20Cutlass%20Salon%20Commercial.mp4",
           "start": 0,
-          "duration": 30.6,
-          "title": "Star Wars Posters at Burger Chef (70's Commercial)",
+          "duration": 31.02,
+          "title": "1978 Oldsmobile Cutlass Salon Commercial (Aired 1977)",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/star-wars-posters-retrto"
+          "credit": "archive.org/details/1978-oldsmobile-cutlass-salon-commercial_202510"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/dennys-restaurant-1977-commercial/Denny's%20Restaurant%201977%20Commercial.mp4",
+          "start": 0,
+          "duration": 29.03,
+          "title": "Denny's Restaurant 1977 Commercial",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/dennys-restaurant-1977-commercial"
         },
         {
           "kind": "video",
@@ -846,19 +846,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/dennys-restaurant-1977-commercial/Denny's%20Restaurant%201977%20Commercial.mp4",
-          "start": 0,
-          "duration": 29.03,
-          "title": "Denny's Restaurant 1977 Commercial",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/dennys-restaurant-1977-commercial"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1977ChevroletConcours/1977%20Chevrolet%20Concours.mp4",
           "start": 0,
           "duration": 30.48,
@@ -869,6 +856,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977ChevroletConcours"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
+          "start": 0,
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "video",
@@ -893,19 +893,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
-          "start": 0,
-          "duration": 60,
-          "title": "Bell Telephone's Super-Switcher",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1977ChevroletWithJerryOrbach/1977%20Chevrolet%20with%20Jerry%20Orbach.mp4",
           "start": 0,
           "duration": 30.7,
@@ -916,6 +903,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977ChevroletWithJerryOrbach"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/TheSixMillionDollarManDannysInfernoPromo/The%20Six%20Million%20Dollar%20Man%20-%20Danny's%20Inferno%20promo.mp4",
+          "start": 0,
+          "duration": 21.38,
+          "title": "The Six Million Dollar Man - \"Danny's Inferno\" promo",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/TheSixMillionDollarManDannysInfernoPromo"
         },
         {
           "kind": "video",
@@ -940,42 +940,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/TheSixMillionDollarManDannysInfernoPromo/The%20Six%20Million%20Dollar%20Man%20-%20Danny's%20Inferno%20promo.mp4",
+          "src": "https://archive.org/download/1978-oldsmobile-cutlass-salon-commercial_202510/1978%20Oldsmobile%20Cutlass%20Salon%20Commercial.mp4",
           "start": 0,
-          "duration": 21.38,
-          "title": "The Six Million Dollar Man - \"Danny's Inferno\" promo",
+          "duration": 31.02,
+          "title": "1978 Oldsmobile Cutlass Salon Commercial (Aired 1977)",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/TheSixMillionDollarManDannysInfernoPromo"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/star-wars-posters-retrto/70-s%20Commercials%20Vol.%2068_Segment_0_x264_003.mp4",
-          "start": 0,
-          "duration": 30.6,
-          "title": "Star Wars Posters at Burger Chef (70's Commercial)",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/star-wars-posters-retrto"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1977-12-24-interviews-video-clips-and-more-summer-special/1977-12-24%20Interviews%2C%20video%20clips%2C%20and%20more%20(Summer%20Special).mp4",
-          "start": 2078.895,
-          "duration": 692.965,
-          "title": "Countdown (December 24, 1977) Amazing 70s epidpdes",
-          "year": 1977,
-          "airDate": "1977-12-24",
-          "category": "program",
-          "part": 4,
-          "parts": 4,
-          "credit": "archive.org/details/1977-12-24-interviews-video-clips-and-more-summer-special"
+          "credit": "archive.org/details/1978-oldsmobile-cutlass-salon-commercial_202510"
         },
         {
           "kind": "video",
@@ -992,6 +966,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1977-12-24-interviews-video-clips-and-more-summer-special/1977-12-24%20Interviews%2C%20video%20clips%2C%20and%20more%20(Summer%20Special).mp4",
+          "start": 2078.895,
+          "duration": 692.965,
+          "title": "Countdown (December 24, 1977) Amazing 70s epidpdes",
+          "year": 1977,
+          "airDate": "1977-12-24",
+          "category": "program",
+          "part": 4,
+          "parts": 4,
+          "credit": "archive.org/details/1977-12-24-interviews-video-clips-and-more-summer-special"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1977ChevroletConcours/1977%20Chevrolet%20Concours.mp4",
           "start": 0,
           "duration": 30.48,
@@ -1002,6 +989,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977ChevroletConcours"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
+          "start": 0,
+          "duration": 60,
+          "title": "Bell Telephone's Super-Switcher",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
         },
         {
           "kind": "card",
@@ -1018,7 +1018,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1979,
-      "totalDuration": 1408.05,
+      "totalDuration": 1410.86,
       "items": [
         {
           "kind": "card",
@@ -1059,29 +1059,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/classic-ornamental-ice-commercial-christmas-1979/Classic%20Ornamental%20Ice%20Commercial%20(Christmas%2C%201979).mp4",
+          "src": "https://archive.org/download/banquet-fried-chicken-taste-test-commercial-1979/Banquet%20Fried%20Chicken%20'Taste%20Test'%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 36.27,
-          "title": "Classic Ornamental Ice Commercial ( Christmas, 1979)",
+          "duration": 34.78,
+          "title": "Banquet Fried Chicken ' Taste Test' Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/classic-ornamental-ice-commercial-christmas-1979"
+          "credit": "archive.org/details/banquet-fried-chicken-taste-test-commercial-1979"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cadburys-caramel-rabbit-1979-tv-advert/Cadburys%20Caramel%20Rabbit%201979%20TV%20Advert.mp4",
+          "src": "https://archive.org/download/carnation-breakfast-bar-commercial-1979/Carnation%20Breakfast%20Bar%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 31.57,
-          "title": "Cadbury's Caramel - Take It Easy (1979) TV Advert",
+          "duration": 35.25,
+          "title": "Carnation Breakfast Bar Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/cadburys-caramel-rabbit-1979-tv-advert"
+          "credit": "archive.org/details/carnation-breakfast-bar-commercial-1979"
         },
         {
           "kind": "video",
@@ -1111,16 +1111,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/battlestargalacticatoys/Mattel%20Battlestar%20Galactica%20Cylon%20toy%20commercial%201979_Segment_0_x264_001.mp4",
+          "src": "https://archive.org/download/sega_gremlin_tape_archive/19%20-%201983%20Star%20Trek%20Home%20Game%20Commercial.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Mattel Battlestar Galactica Cylon Toy Commercial",
+          "duration": 30.63,
+          "title": "The Sega-Gremlin Tape Archive",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/battlestargalacticatoys"
+          "credit": "archive.org/details/sega_gremlin_tape_archive"
         },
         {
           "kind": "card",
@@ -1522,7 +1522,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1982,
-      "totalDuration": 7067.32,
+      "totalDuration": 7056.65,
       "items": [
         {
           "kind": "card",
@@ -1563,29 +1563,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
+          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
           "start": 0,
-          "duration": 10.76,
-          "title": "1982 advert for Nescafe",
+          "duration": 39.8,
+          "title": "1982 advert for Pine Fresh Flash",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Nescafe1982"
+          "credit": "archive.org/details/Flash1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 22.96,
+          "title": "1982 commercial: Top'n'Fill cake topping & filling",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
         },
         {
           "kind": "video",
@@ -1610,29 +1610,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
+          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
           "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
+          "duration": 10.76,
+          "title": "1982 advert for Nescafe",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
+          "credit": "archive.org/details/Nescafe1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DiscoverAtari2_Feb8_82/DiscoverAtari2_Feb8_82.mp4",
+          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
           "start": 0,
-          "duration": 60.09,
-          "title": "Atari - Discover Atari (USA, 1982)",
+          "duration": 10.84,
+          "title": "1982 commercial: Computer Fair",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DiscoverAtari2_Feb8_82"
+          "credit": "archive.org/details/ComputerFair1982"
         },
         {
           "kind": "video",
@@ -1657,29 +1657,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultra-brite-roller-disco-commercial-1982/Ultra%20Brite%20Roller%20Disco%20Commercial%20-%201982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 30.35,
-          "title": "Ultra Brite Roller Disco Commercial 1982",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultra-brite-roller-disco-commercial-1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Atari Computers commercial (USA, 1982)",
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AtariComputers_Feb8_1982"
+          "credit": "archive.org/details/circus-world-championships-1980s"
         },
         {
           "kind": "video",
@@ -1704,29 +1704,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
+          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
           "start": 0,
-          "duration": 10.76,
-          "title": "1982 advert for Nescafe",
+          "duration": 39.8,
+          "title": "1982 advert for Pine Fresh Flash",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Nescafe1982"
+          "credit": "archive.org/details/Flash1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 22.96,
+          "title": "1982 commercial: Top'n'Fill cake topping & filling",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
         },
         {
           "kind": "video",
@@ -1743,29 +1743,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
+          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
           "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
+          "duration": 10.76,
+          "title": "1982 advert for Nescafe",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
+          "credit": "archive.org/details/Nescafe1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DiscoverAtari2_Feb8_82/DiscoverAtari2_Feb8_82.mp4",
+          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
           "start": 0,
-          "duration": 60.09,
-          "title": "Atari - Discover Atari (USA, 1982)",
+          "duration": 10.84,
+          "title": "1982 commercial: Computer Fair",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DiscoverAtari2_Feb8_82"
+          "credit": "archive.org/details/ComputerFair1982"
         },
         {
           "kind": "video",
@@ -1782,29 +1782,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultra-brite-roller-disco-commercial-1982/Ultra%20Brite%20Roller%20Disco%20Commercial%20-%201982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 30.35,
-          "title": "Ultra Brite Roller Disco Commercial 1982",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultra-brite-roller-disco-commercial-1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Atari Computers commercial (USA, 1982)",
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AtariComputers_Feb8_1982"
+          "credit": "archive.org/details/circus-world-championships-1980s"
         },
         {
           "kind": "video",
@@ -1829,29 +1829,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
+          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
           "start": 0,
-          "duration": 10.76,
-          "title": "1982 advert for Nescafe",
+          "duration": 39.8,
+          "title": "1982 advert for Pine Fresh Flash",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Nescafe1982"
+          "credit": "archive.org/details/Flash1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 22.96,
+          "title": "1982 commercial: Top'n'Fill cake topping & filling",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
         },
         {
           "kind": "video",
@@ -1876,29 +1876,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BottledMilk1982/Bottled%20Milk%201982.mp4",
+          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
           "start": 0,
-          "duration": 42.68,
-          "title": "1982 commercial: Milk",
+          "duration": 10.76,
+          "title": "1982 advert for Nescafe",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BottledMilk1982"
+          "credit": "archive.org/details/Nescafe1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DiscoverAtari2_Feb8_82/DiscoverAtari2_Feb8_82.mp4",
+          "src": "https://archive.org/download/ComputerFair1982/ComputerFair1982.mp4",
           "start": 0,
-          "duration": 60.09,
-          "title": "Atari - Discover Atari (USA, 1982)",
+          "duration": 10.84,
+          "title": "1982 commercial: Computer Fair",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DiscoverAtari2_Feb8_82"
+          "credit": "archive.org/details/ComputerFair1982"
         },
         {
           "kind": "video",
@@ -1923,29 +1923,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultra-brite-roller-disco-commercial-1982/Ultra%20Brite%20Roller%20Disco%20Commercial%20-%201982.mp4",
+          "src": "https://archive.org/download/halloween-iii-silver-shamrock-commercial/Halloween%20III%20Silver%20Shamrock%20Commercial_240p.mp4",
           "start": 0,
-          "duration": 30.35,
-          "title": "Ultra Brite Roller Disco Commercial 1982",
+          "duration": 95.41,
+          "title": "Halloween III Silver Shamrock Commercial",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultra-brite-roller-disco-commercial-1982"
+          "credit": "archive.org/details/halloween-iii-silver-shamrock-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/AtariComputers_Feb8_1982/AtariComputers_Feb8_1982.mp4",
+          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Atari Computers commercial (USA, 1982)",
+          "duration": 81.66,
+          "title": "The Circus World Championships (2 episodes - early 1980s)",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/AtariComputers_Feb8_1982"
+          "credit": "archive.org/details/circus-world-championships-1980s"
         },
         {
           "kind": "video",
@@ -1962,29 +1962,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Nescafe1982/Nescafe1982.mp4",
+          "src": "https://archive.org/download/Flash1982/Flash1982.mp4",
           "start": 0,
-          "duration": 10.76,
-          "title": "1982 advert for Nescafe",
+          "duration": 39.8,
+          "title": "1982 advert for Pine Fresh Flash",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Nescafe1982"
+          "credit": "archive.org/details/Flash1982"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/circus-world-championships-1980s/The%20Circus%20World%20Championships%20(1982%20airing)%20-%2006%20-%20ads%20(3rd%20break).mp4",
+          "src": "https://archive.org/download/TopnFillCakeToppingFilling1982/Top'n'Fill%20Cake%20Topping%20%26%20Filling%20(1982).mp4",
           "start": 0,
-          "duration": 81.66,
-          "title": "The Circus World Championships (2 episodes - early 1980s)",
+          "duration": 22.96,
+          "title": "1982 commercial: Top'n'Fill cake topping & filling",
           "year": 1982,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/circus-world-championships-1980s"
+          "credit": "archive.org/details/TopnFillCakeToppingFilling1982"
         },
         {
           "kind": "card",
@@ -2001,7 +2001,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1983,
-      "totalDuration": 4793.57,
+      "totalDuration": 4360.3,
       "items": [
         {
           "kind": "card",
@@ -2042,29 +2042,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-the-voice-of-terror-ads/11%20-%20The%20Voice%20of%20Terror%20ads.mp4",
+          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
-          "duration": 126.04,
-          "title": "Channel Ten - ad break from \"The Voice of Terror\" (03/1983)",
+          "duration": 30.08,
+          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-the-voice-of-terror-ads"
+          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "src": "https://archive.org/download/gbinmoviecommercials/In-Movie%20Commercial%20GS%20(Aged%20VHS).mp4",
           "start": 0,
-          "duration": 13.18,
-          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "duration": 28.67,
+          "title": "GB In-Movie Commercials",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+          "credit": "archive.org/details/gbinmoviecommercials"
         },
         {
           "kind": "video",
@@ -2089,6 +2089,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "start": 0,
+          "duration": 13.18,
+          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
           "start": 0,
           "duration": 115.03,
@@ -2099,19 +2112,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
-          "start": 0,
-          "duration": 24.04,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
         },
         {
           "kind": "video",
@@ -2141,16 +2141,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
           "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "duration": 24.04,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
+          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
         },
         {
           "kind": "video",
@@ -2167,29 +2167,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-the-voice-of-terror-ads/11%20-%20The%20Voice%20of%20Terror%20ads.mp4",
+          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
-          "duration": 126.04,
-          "title": "Channel Ten - ad break from \"The Voice of Terror\" (03/1983)",
+          "duration": 30.08,
+          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-the-voice-of-terror-ads"
+          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "src": "https://archive.org/download/gbinmoviecommercials/In-Movie%20Commercial%20GS%20(Aged%20VHS).mp4",
           "start": 0,
-          "duration": 13.18,
-          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "duration": 28.67,
+          "title": "GB In-Movie Commercials",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+          "credit": "archive.org/details/gbinmoviecommercials"
         },
         {
           "kind": "video",
@@ -2214,6 +2214,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "start": 0,
+          "duration": 13.18,
+          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
           "start": 0,
           "duration": 115.03,
@@ -2224,19 +2237,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
-          "start": 0,
-          "duration": 24.04,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
         },
         {
           "kind": "video",
@@ -2274,16 +2274,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
           "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "duration": 24.04,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
+          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
         },
         {
           "kind": "video",
@@ -2300,29 +2300,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-the-voice-of-terror-ads/11%20-%20The%20Voice%20of%20Terror%20ads.mp4",
+          "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
-          "duration": 126.04,
-          "title": "Channel Ten - ad break from \"The Voice of Terror\" (03/1983)",
+          "duration": 30.08,
+          "title": "\"More Nissans\" starring Jack \"Hacksaw\" Reynolds",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-the-voice-of-terror-ads"
+          "credit": "archive.org/details/NissanReynolds"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "src": "https://archive.org/download/gbinmoviecommercials/In-Movie%20Commercial%20GS%20(Aged%20VHS).mp4",
           "start": 0,
-          "duration": 13.18,
-          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "duration": 28.67,
+          "title": "GB In-Movie Commercials",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+          "credit": "archive.org/details/gbinmoviecommercials"
         },
         {
           "kind": "video",
@@ -2339,6 +2339,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "start": 0,
+          "duration": 13.18,
+          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
           "start": 0,
           "duration": 115.03,
@@ -2349,19 +2362,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
-          "start": 0,
-          "duration": 24.04,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
         },
         {
           "kind": "card",
@@ -2378,7 +2378,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1985,
-      "totalDuration": 4485.011,
+      "totalDuration": 4369.791,
       "items": [
         {
           "kind": "card",
@@ -2419,29 +2419,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/fairy-liquid-vs-the-next-best-advert/Fairy%20Liquid%20vs%20The%20Next%20Best%20Advert.mp4",
+          "src": "https://archive.org/download/birdseye-sweet-trolley-super-mousse-advert/Birdseye%20Sweet%20%20Trolley%20Super%20Mousse%20Advert.mp4",
           "start": 0,
-          "duration": 40.24,
-          "title": "Fairy Liquid Vs The Next Best Advert",
+          "duration": 20.68,
+          "title": "Birds Eye Sweet Trolley Super Mousse Advert",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/fairy-liquid-vs-the-next-best-advert"
+          "credit": "archive.org/details/birdseye-sweet-trolley-super-mousse-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/heineken-majorca-advert/Heineken%20Majorca%20Advert.mp4",
+          "src": "https://archive.org/download/baby-wet-ones-advert/Baby%20Wet%20Ones%20Advert.mp4",
           "start": 0,
-          "duration": 60.72,
-          "title": "Heineken 'Water in Majorca' Advert",
+          "duration": 10.6,
+          "title": "Baby Wet Ones Advert",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/heineken-majorca-advert"
+          "credit": "archive.org/details/baby-wet-ones-advert"
         },
         {
           "kind": "video",
@@ -2466,29 +2466,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capital-radio-kenny-everett-show-advert/Capital%20Radio%20Kenny%20Everett%20Show%20Advert.mp4",
+          "src": "https://archive.org/download/heineken-majorca-advert/Heineken%20Majorca%20Advert.mp4",
           "start": 0,
-          "duration": 20.84,
-          "title": "Capital Radio Kenny Everett Show Advert",
+          "duration": 60.72,
+          "title": "Heineken 'Water in Majorca' Advert",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capital-radio-kenny-everett-show-advert"
+          "credit": "archive.org/details/heineken-majorca-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/martini-advert/Martini%20Advert.mp4",
+          "src": "https://archive.org/download/macintoshcommercialhighlysophisticatedaugust161985/Macintosh%20Commercial%20-%20''Highly%20Sophisticated''%20(August%2016%2C%201985).mp4",
           "start": 0,
-          "duration": 33.96,
-          "title": "Martini Bianco Advert",
+          "duration": 30.87,
+          "title": "Macintosh commercial - Highly Sophisticated",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/martini-advert"
+          "credit": "archive.org/details/macintoshcommercialhighlysophisticatedaugust161985"
         },
         {
           "kind": "video",
@@ -2505,6 +2505,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/lynx-body-spray-advert/Lynx%20Body%20Spray%20Advert.mp4",
+          "start": 0,
+          "duration": 30.8,
+          "title": "Lynx Body Spray Advert",
+          "year": 1985,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/lynx-body-spray-advert"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/GremlinsFandango_3-11-85/GremlinsFandango_3-11-85.mp4",
           "start": 0,
           "duration": 29.71,
@@ -2515,19 +2528,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/GremlinsFandango_3-11-85"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/birdseye-sweet-trolley-super-mousse-advert/Birdseye%20Sweet%20%20Trolley%20Super%20Mousse%20Advert.mp4",
-          "start": 0,
-          "duration": 20.68,
-          "title": "Birds Eye Sweet Trolley Super Mousse Advert",
-          "year": 1985,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/birdseye-sweet-trolley-super-mousse-advert"
         },
         {
           "kind": "card",
@@ -2552,29 +2552,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/fairy-liquid-vs-the-next-best-advert/Fairy%20Liquid%20vs%20The%20Next%20Best%20Advert.mp4",
+          "src": "https://archive.org/download/birdseye-sweet-trolley-super-mousse-advert/Birdseye%20Sweet%20%20Trolley%20Super%20Mousse%20Advert.mp4",
           "start": 0,
-          "duration": 40.24,
-          "title": "Fairy Liquid Vs The Next Best Advert",
+          "duration": 20.68,
+          "title": "Birds Eye Sweet Trolley Super Mousse Advert",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/fairy-liquid-vs-the-next-best-advert"
+          "credit": "archive.org/details/birdseye-sweet-trolley-super-mousse-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/heineken-majorca-advert/Heineken%20Majorca%20Advert.mp4",
+          "src": "https://archive.org/download/baby-wet-ones-advert/Baby%20Wet%20Ones%20Advert.mp4",
           "start": 0,
-          "duration": 60.72,
-          "title": "Heineken 'Water in Majorca' Advert",
+          "duration": 10.6,
+          "title": "Baby Wet Ones Advert",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/heineken-majorca-advert"
+          "credit": "archive.org/details/baby-wet-ones-advert"
         },
         {
           "kind": "video",
@@ -2591,29 +2591,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capital-radio-kenny-everett-show-advert/Capital%20Radio%20Kenny%20Everett%20Show%20Advert.mp4",
+          "src": "https://archive.org/download/heineken-majorca-advert/Heineken%20Majorca%20Advert.mp4",
           "start": 0,
-          "duration": 20.84,
-          "title": "Capital Radio Kenny Everett Show Advert",
+          "duration": 60.72,
+          "title": "Heineken 'Water in Majorca' Advert",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capital-radio-kenny-everett-show-advert"
+          "credit": "archive.org/details/heineken-majorca-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/martini-advert/Martini%20Advert.mp4",
+          "src": "https://archive.org/download/macintoshcommercialhighlysophisticatedaugust161985/Macintosh%20Commercial%20-%20''Highly%20Sophisticated''%20(August%2016%2C%201985).mp4",
           "start": 0,
-          "duration": 33.96,
-          "title": "Martini Bianco Advert",
+          "duration": 30.87,
+          "title": "Macintosh commercial - Highly Sophisticated",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/martini-advert"
+          "credit": "archive.org/details/macintoshcommercialhighlysophisticatedaugust161985"
         },
         {
           "kind": "video",
@@ -2638,6 +2638,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/lynx-body-spray-advert/Lynx%20Body%20Spray%20Advert.mp4",
+          "start": 0,
+          "duration": 30.8,
+          "title": "Lynx Body Spray Advert",
+          "year": 1985,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/lynx-body-spray-advert"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/GremlinsFandango_3-11-85/GremlinsFandango_3-11-85.mp4",
           "start": 0,
           "duration": 29.71,
@@ -2648,19 +2661,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/GremlinsFandango_3-11-85"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/birdseye-sweet-trolley-super-mousse-advert/Birdseye%20Sweet%20%20Trolley%20Super%20Mousse%20Advert.mp4",
-          "start": 0,
-          "duration": 20.68,
-          "title": "Birds Eye Sweet Trolley Super Mousse Advert",
-          "year": 1985,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/birdseye-sweet-trolley-super-mousse-advert"
         },
         {
           "kind": "video",
@@ -2677,29 +2677,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/fairy-liquid-vs-the-next-best-advert/Fairy%20Liquid%20vs%20The%20Next%20Best%20Advert.mp4",
+          "src": "https://archive.org/download/birdseye-sweet-trolley-super-mousse-advert/Birdseye%20Sweet%20%20Trolley%20Super%20Mousse%20Advert.mp4",
           "start": 0,
-          "duration": 40.24,
-          "title": "Fairy Liquid Vs The Next Best Advert",
+          "duration": 20.68,
+          "title": "Birds Eye Sweet Trolley Super Mousse Advert",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/fairy-liquid-vs-the-next-best-advert"
+          "credit": "archive.org/details/birdseye-sweet-trolley-super-mousse-advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/heineken-majorca-advert/Heineken%20Majorca%20Advert.mp4",
+          "src": "https://archive.org/download/baby-wet-ones-advert/Baby%20Wet%20Ones%20Advert.mp4",
           "start": 0,
-          "duration": 60.72,
-          "title": "Heineken 'Water in Majorca' Advert",
+          "duration": 10.6,
+          "title": "Baby Wet Ones Advert",
           "year": 1985,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/heineken-majorca-advert"
+          "credit": "archive.org/details/baby-wet-ones-advert"
         },
         {
           "kind": "card",
@@ -2716,7 +2716,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1994,
-      "totalDuration": 9282.57,
+      "totalDuration": 8997.77,
       "items": [
         {
           "kind": "card",
@@ -2757,6 +2757,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "start": 0,
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
           "duration": 30.03,
@@ -2767,19 +2780,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/31_20200125"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
-          "start": 0,
-          "duration": 111.2,
-          "title": "Fox December 1994 Commercial Collection",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_202303"
         },
         {
           "kind": "video",
@@ -2796,6 +2796,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
+          "start": 0,
+          "duration": 65.75,
+          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/secret-place-promo-1"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/yt-5s.com-90s-commercials-1994-480p_20221003_1854/yt5s.com-90s%20Commercials%20(1994)-(480p).mp4",
           "start": 0,
           "duration": 103.14,
@@ -2806,19 +2819,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/yt-5s.com-90s-commercials-1994-480p_20221003_1854"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/clear-and-present-danger-advert/Clear%20and%20Present%20Danger%20Advert.mp4",
-          "start": 0,
-          "duration": 20.4,
-          "title": "Clear and Present Danger Advert",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/clear-and-present-danger-advert"
         },
         {
           "kind": "card",
@@ -2851,19 +2851,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
-          "start": 0,
-          "duration": 65.75,
-          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/secret-place-promo-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
           "duration": 14.95,
@@ -2874,6 +2861,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/sonic3mcdonaldsad/McDonald's%201994%20Sonic%20the%20Hedgehog%203%20Happy%20Meal%20commercial.mp4",
+          "start": 0,
+          "duration": 30.28,
+          "title": "McDonald's 1994 Sonic the Hedgehog 3 Happy Meal commercial",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/sonic3mcdonaldsad"
         },
         {
           "kind": "video",
@@ -2898,6 +2898,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "start": 0,
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
           "duration": 30.03,
@@ -2908,19 +2921,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/31_20200125"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
-          "start": 0,
-          "duration": 111.2,
-          "title": "Fox December 1994 Commercial Collection",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_202303"
         },
         {
           "kind": "video",
@@ -2945,6 +2945,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
+          "start": 0,
+          "duration": 65.75,
+          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/secret-place-promo-1"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/yt-5s.com-90s-commercials-1994-480p_20221003_1854/yt5s.com-90s%20Commercials%20(1994)-(480p).mp4",
           "start": 0,
           "duration": 103.14,
@@ -2955,19 +2968,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/yt-5s.com-90s-commercials-1994-480p_20221003_1854"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/clear-and-present-danger-advert/Clear%20and%20Present%20Danger%20Advert.mp4",
-          "start": 0,
-          "duration": 20.4,
-          "title": "Clear and Present Danger Advert",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/clear-and-present-danger-advert"
         },
         {
           "kind": "video",
@@ -2992,19 +2992,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
-          "start": 0,
-          "duration": 65.75,
-          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/secret-place-promo-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
           "duration": 14.95,
@@ -3015,6 +3002,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/sonic3mcdonaldsad/McDonald's%201994%20Sonic%20the%20Hedgehog%203%20Happy%20Meal%20commercial.mp4",
+          "start": 0,
+          "duration": 30.28,
+          "title": "McDonald's 1994 Sonic the Hedgehog 3 Happy Meal commercial",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/sonic3mcdonaldsad"
         },
         {
           "kind": "video",
@@ -3039,6 +3039,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "start": 0,
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
           "duration": 30.03,
@@ -3049,19 +3062,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/31_20200125"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
-          "start": 0,
-          "duration": 111.2,
-          "title": "Fox December 1994 Commercial Collection",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_202303"
         },
         {
           "kind": "video",
@@ -3086,6 +3086,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
+          "start": 0,
+          "duration": 65.75,
+          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/secret-place-promo-1"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/yt-5s.com-90s-commercials-1994-480p_20221003_1854/yt5s.com-90s%20Commercials%20(1994)-(480p).mp4",
           "start": 0,
           "duration": 103.14,
@@ -3096,19 +3109,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/yt-5s.com-90s-commercials-1994-480p_20221003_1854"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/clear-and-present-danger-advert/Clear%20and%20Present%20Danger%20Advert.mp4",
-          "start": 0,
-          "duration": 20.4,
-          "title": "Clear and Present Danger Advert",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/clear-and-present-danger-advert"
         },
         {
           "kind": "video",
@@ -3133,19 +3133,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
-          "start": 0,
-          "duration": 65.75,
-          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/secret-place-promo-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
           "duration": 14.95,
@@ -3156,6 +3143,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/sonic3mcdonaldsad/McDonald's%201994%20Sonic%20the%20Hedgehog%203%20Happy%20Meal%20commercial.mp4",
+          "start": 0,
+          "duration": 30.28,
+          "title": "McDonald's 1994 Sonic the Hedgehog 3 Happy Meal commercial",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/sonic3mcdonaldsad"
         },
         {
           "kind": "video",
@@ -3180,6 +3180,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/vhs-commercial-civic-dental-1994/VHS%20Commercial%20-%20CIVIC%20DENTAL%20(1994).mp4",
+          "start": 0,
+          "duration": 30.12,
+          "title": "VHS Commercial: CIVIC DENTAL",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/vhs-commercial-civic-dental-1994"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/31_20200125/35.mp4",
           "start": 0,
           "duration": 30.03,
@@ -3190,19 +3203,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/31_20200125"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/90s-commercials-1994480p_202303/90s%20Commercials%201994480p.mp4",
-          "start": 0,
-          "duration": 111.2,
-          "title": "Fox December 1994 Commercial Collection",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/90s-commercials-1994480p_202303"
         },
         {
           "kind": "video",
@@ -3227,6 +3227,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
+          "start": 0,
+          "duration": 65.75,
+          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/secret-place-promo-1"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/yt-5s.com-90s-commercials-1994-480p_20221003_1854/yt5s.com-90s%20Commercials%20(1994)-(480p).mp4",
           "start": 0,
           "duration": 103.14,
@@ -3237,19 +3250,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/yt-5s.com-90s-commercials-1994-480p_20221003_1854"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/clear-and-present-danger-advert/Clear%20and%20Present%20Danger%20Advert.mp4",
-          "start": 0,
-          "duration": 20.4,
-          "title": "Clear and Present Danger Advert",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/clear-and-present-danger-advert"
         },
         {
           "kind": "video",
@@ -3266,19 +3266,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/secret-place-promo-1/miami-blues-ads-6.mp4",
-          "start": 0,
-          "duration": 65.75,
-          "title": "1994 VHS tape commercials- from Secret Place, Miami Blues, and Some Kind of Wonderful",
-          "year": 1994,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/secret-place-promo-1"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1994-speed-movie-videocasette-commercial/1994%20Speed%20Movie%20Videocasette%20Commercial.mp4",
           "start": 0,
           "duration": 14.95,
@@ -3289,6 +3276,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1994-speed-movie-videocasette-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/sonic3mcdonaldsad/McDonald's%201994%20Sonic%20the%20Hedgehog%203%20Happy%20Meal%20commercial.mp4",
+          "start": 0,
+          "duration": 30.28,
+          "title": "McDonald's 1994 Sonic the Hedgehog 3 Happy Meal commercial",
+          "year": 1994,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/sonic3mcdonaldsad"
         },
         {
           "kind": "card",
@@ -3321,7 +3321,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1995,
-      "totalDuration": 7551.3,
+      "totalDuration": 8037.05,
       "items": [
         {
           "kind": "card",
@@ -3354,29 +3354,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/outer-limits-kyw-3-commercials/Outer-Limits-kyw3-commercials-8.mp4",
+          "src": "https://archive.org/download/microsoft-windows-95-commercial-1995/Microsoft%20Windows%2095%20Commercial%201995.mp4",
           "start": 0,
-          "duration": 27.31,
-          "title": "Outer Limits Kyw 3 Commercials tape",
+          "duration": 30.16,
+          "title": "Microsoft Windows 95 Commercial 1995",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/outer-limits-kyw-3-commercials"
+          "credit": "archive.org/details/microsoft-windows-95-commercial-1995"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/date-line-1-900-number-commercial-1995/Date%20Line%201-900%20Number%20Commercial%201995.mp4",
+          "src": "https://archive.org/download/NickelodeonApril131995Commercials/Nickelodeon%20-%20April%2013%2C%201995%20Commercials.mp4",
           "start": 0,
-          "duration": 29.86,
-          "title": "Date Line 1-900 Number Commercial 1995",
+          "duration": 32.18,
+          "title": "Nickelodeon - April 13, 1995 Commercials",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/date-line-1-900-number-commercial-1995"
+          "credit": "archive.org/details/NickelodeonApril131995Commercials"
         },
         {
           "kind": "video",
@@ -3393,29 +3393,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
+          "src": "https://archive.org/download/1231-003323/1231_003944.mp4",
           "start": 0,
-          "duration": 14.78,
-          "title": "Ultraman Toys (1995) Japanese TV Commercial",
+          "duration": 30.8,
+          "title": "1995 japanese toonami commercials",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultraman-toys"
+          "credit": "archive.org/details/1231-003323"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/godzilla-toys/Godzilla%20Toys.mp4",
+          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Godzilla - Bandai Toys (1995) Japanese TV Commercial",
+          "duration": 30.9,
+          "title": "Casino Movie Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/godzilla-toys"
+          "credit": "archive.org/details/casinomoviecommercial"
         },
         {
           "kind": "video",
@@ -3440,19 +3440,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.9,
-          "title": "Casino Movie Commercial",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/casinomoviecommercial"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/bodyssage-infomercial-1995/Bodyssage%20Infomercial%201995.mp4",
           "start": 0,
           "duration": 123.67,
@@ -3463,6 +3450,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/bodyssage-infomercial-1995"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/nick-at-nite-1995-commercial-collection/Nick%20at%20Nite%20October%201995%20Commercials%20Part%202.mp4",
+          "start": 0,
+          "duration": 143.11,
+          "title": "Nick at Nite October 1995 Commercial Collection",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/nick-at-nite-1995-commercial-collection"
         },
         {
           "kind": "video",
@@ -3487,29 +3487,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/outer-limits-kyw-3-commercials/Outer-Limits-kyw3-commercials-8.mp4",
+          "src": "https://archive.org/download/microsoft-windows-95-commercial-1995/Microsoft%20Windows%2095%20Commercial%201995.mp4",
           "start": 0,
-          "duration": 27.31,
-          "title": "Outer Limits Kyw 3 Commercials tape",
+          "duration": 30.16,
+          "title": "Microsoft Windows 95 Commercial 1995",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/outer-limits-kyw-3-commercials"
+          "credit": "archive.org/details/microsoft-windows-95-commercial-1995"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/date-line-1-900-number-commercial-1995/Date%20Line%201-900%20Number%20Commercial%201995.mp4",
+          "src": "https://archive.org/download/NickelodeonApril131995Commercials/Nickelodeon%20-%20April%2013%2C%201995%20Commercials.mp4",
           "start": 0,
-          "duration": 29.86,
-          "title": "Date Line 1-900 Number Commercial 1995",
+          "duration": 32.18,
+          "title": "Nickelodeon - April 13, 1995 Commercials",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/date-line-1-900-number-commercial-1995"
+          "credit": "archive.org/details/NickelodeonApril131995Commercials"
         },
         {
           "kind": "video",
@@ -3526,29 +3526,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
+          "src": "https://archive.org/download/1231-003323/1231_003944.mp4",
           "start": 0,
-          "duration": 14.78,
-          "title": "Ultraman Toys (1995) Japanese TV Commercial",
+          "duration": 30.8,
+          "title": "1995 japanese toonami commercials",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultraman-toys"
+          "credit": "archive.org/details/1231-003323"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/godzilla-toys/Godzilla%20Toys.mp4",
+          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Godzilla - Bandai Toys (1995) Japanese TV Commercial",
+          "duration": 30.9,
+          "title": "Casino Movie Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/godzilla-toys"
+          "credit": "archive.org/details/casinomoviecommercial"
         },
         {
           "kind": "video",
@@ -3573,19 +3573,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.9,
-          "title": "Casino Movie Commercial",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/casinomoviecommercial"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/bodyssage-infomercial-1995/Bodyssage%20Infomercial%201995.mp4",
           "start": 0,
           "duration": 123.67,
@@ -3596,6 +3583,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/bodyssage-infomercial-1995"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/nick-at-nite-1995-commercial-collection/Nick%20at%20Nite%20October%201995%20Commercials%20Part%202.mp4",
+          "start": 0,
+          "duration": 143.11,
+          "title": "Nick at Nite October 1995 Commercial Collection",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/nick-at-nite-1995-commercial-collection"
         },
         {
           "kind": "video",
@@ -3620,29 +3620,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/outer-limits-kyw-3-commercials/Outer-Limits-kyw3-commercials-8.mp4",
+          "src": "https://archive.org/download/microsoft-windows-95-commercial-1995/Microsoft%20Windows%2095%20Commercial%201995.mp4",
           "start": 0,
-          "duration": 27.31,
-          "title": "Outer Limits Kyw 3 Commercials tape",
+          "duration": 30.16,
+          "title": "Microsoft Windows 95 Commercial 1995",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/outer-limits-kyw-3-commercials"
+          "credit": "archive.org/details/microsoft-windows-95-commercial-1995"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/date-line-1-900-number-commercial-1995/Date%20Line%201-900%20Number%20Commercial%201995.mp4",
+          "src": "https://archive.org/download/NickelodeonApril131995Commercials/Nickelodeon%20-%20April%2013%2C%201995%20Commercials.mp4",
           "start": 0,
-          "duration": 29.86,
-          "title": "Date Line 1-900 Number Commercial 1995",
+          "duration": 32.18,
+          "title": "Nickelodeon - April 13, 1995 Commercials",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/date-line-1-900-number-commercial-1995"
+          "credit": "archive.org/details/NickelodeonApril131995Commercials"
         },
         {
           "kind": "video",
@@ -3667,29 +3667,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
+          "src": "https://archive.org/download/1231-003323/1231_003944.mp4",
           "start": 0,
-          "duration": 14.78,
-          "title": "Ultraman Toys (1995) Japanese TV Commercial",
+          "duration": 30.8,
+          "title": "1995 japanese toonami commercials",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultraman-toys"
+          "credit": "archive.org/details/1231-003323"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/godzilla-toys/Godzilla%20Toys.mp4",
+          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Godzilla - Bandai Toys (1995) Japanese TV Commercial",
+          "duration": 30.9,
+          "title": "Casino Movie Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/godzilla-toys"
+          "credit": "archive.org/details/casinomoviecommercial"
         },
         {
           "kind": "video",
@@ -3714,19 +3714,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
-          "start": 0,
-          "duration": 30.9,
-          "title": "Casino Movie Commercial",
-          "year": 1995,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/casinomoviecommercial"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/bodyssage-infomercial-1995/Bodyssage%20Infomercial%201995.mp4",
           "start": 0,
           "duration": 123.67,
@@ -3737,6 +3724,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/bodyssage-infomercial-1995"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/nick-at-nite-1995-commercial-collection/Nick%20at%20Nite%20October%201995%20Commercials%20Part%202.mp4",
+          "start": 0,
+          "duration": 143.11,
+          "title": "Nick at Nite October 1995 Commercial Collection",
+          "year": 1995,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/nick-at-nite-1995-commercial-collection"
         },
         {
           "kind": "video",
@@ -3761,29 +3761,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/outer-limits-kyw-3-commercials/Outer-Limits-kyw3-commercials-8.mp4",
+          "src": "https://archive.org/download/microsoft-windows-95-commercial-1995/Microsoft%20Windows%2095%20Commercial%201995.mp4",
           "start": 0,
-          "duration": 27.31,
-          "title": "Outer Limits Kyw 3 Commercials tape",
+          "duration": 30.16,
+          "title": "Microsoft Windows 95 Commercial 1995",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/outer-limits-kyw-3-commercials"
+          "credit": "archive.org/details/microsoft-windows-95-commercial-1995"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/date-line-1-900-number-commercial-1995/Date%20Line%201-900%20Number%20Commercial%201995.mp4",
+          "src": "https://archive.org/download/NickelodeonApril131995Commercials/Nickelodeon%20-%20April%2013%2C%201995%20Commercials.mp4",
           "start": 0,
-          "duration": 29.86,
-          "title": "Date Line 1-900 Number Commercial 1995",
+          "duration": 32.18,
+          "title": "Nickelodeon - April 13, 1995 Commercials",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/date-line-1-900-number-commercial-1995"
+          "credit": "archive.org/details/NickelodeonApril131995Commercials"
         },
         {
           "kind": "video",
@@ -3800,29 +3800,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ultraman-toys/Ultraman%20Toys.mp4",
+          "src": "https://archive.org/download/1231-003323/1231_003944.mp4",
           "start": 0,
-          "duration": 14.78,
-          "title": "Ultraman Toys (1995) Japanese TV Commercial",
+          "duration": 30.8,
+          "title": "1995 japanese toonami commercials",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ultraman-toys"
+          "credit": "archive.org/details/1231-003323"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/godzilla-toys/Godzilla%20Toys.mp4",
+          "src": "https://archive.org/download/casinomoviecommercial/Casino%20Movie%20Commercial.mp4",
           "start": 0,
-          "duration": 14.81,
-          "title": "Godzilla - Bandai Toys (1995) Japanese TV Commercial",
+          "duration": 30.9,
+          "title": "Casino Movie Commercial",
           "year": 1995,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/godzilla-toys"
+          "credit": "archive.org/details/casinomoviecommercial"
         },
         {
           "kind": "card",
@@ -3839,7 +3839,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1997,
-      "totalDuration": 5368.598,
+      "totalDuration": 5833.968,
       "items": [
         {
           "kind": "card",
@@ -3880,29 +3880,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
           "start": 0,
-          "duration": 10.64,
-          "title": "Comet Teletext Christmas Sale 1997 Advert",
+          "duration": 30.02,
+          "title": "1997 Amistad Film Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
+          "credit": "archive.org/details/1997-amistad-film-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/dariacommercials1997/daria2.mp4",
+          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
           "start": 0,
-          "duration": 15.02,
-          "title": "MTV's Daria Commercials from 1997",
+          "duration": 166.23,
+          "title": "USA Network 1997 Commercial Collection",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/dariacommercials1997"
+          "credit": "archive.org/details/90s-commercials-1997480p"
         },
         {
           "kind": "video",
@@ -3927,19 +3927,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0124-154229/0124_154404.mp4",
-          "start": 0,
-          "duration": 16.58,
-          "title": "1997 japanese toy commercials",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/0124-154229"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/earnest-movies-wb-17-commercials-3/Earnest-movies-wb17-commercials-8.mp4",
           "start": 0,
           "duration": 116.63,
@@ -3950,6 +3937,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/earnest-movies-wb-17-commercials-3"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Currysxmassale97Advert/Currys%20Boxing%20Day%20Sale%20Advert.mp4",
+          "start": 0,
+          "duration": 11.08,
+          "title": "Currys Christmas Sale 1997 Advert",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Currysxmassale97Advert"
         },
         {
           "kind": "video",
@@ -3974,29 +3974,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
+          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1997 Amistad Film Commercial",
+          "duration": 10.78,
+          "title": "PC World Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997-amistad-film-commercial"
+          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0111-142925/0111_143024.mp4",
+          "src": "https://archive.org/download/dariacommercials1997/daria2.mp4",
           "start": 0,
-          "duration": 13.48,
-          "title": "1997 japanese toonami commercials",
+          "duration": 15.02,
+          "title": "MTV's Daria Commercials from 1997",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0111-142925"
+          "credit": "archive.org/details/dariacommercials1997"
         },
         {
           "kind": "video",
@@ -4021,29 +4021,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
           "start": 0,
-          "duration": 10.64,
-          "title": "Comet Teletext Christmas Sale 1997 Advert",
+          "duration": 30.02,
+          "title": "1997 Amistad Film Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
+          "credit": "archive.org/details/1997-amistad-film-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/dariacommercials1997/daria2.mp4",
+          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
           "start": 0,
-          "duration": 15.02,
-          "title": "MTV's Daria Commercials from 1997",
+          "duration": 166.23,
+          "title": "USA Network 1997 Commercial Collection",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/dariacommercials1997"
+          "credit": "archive.org/details/90s-commercials-1997480p"
         },
         {
           "kind": "video",
@@ -4068,19 +4068,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0124-154229/0124_154404.mp4",
-          "start": 0,
-          "duration": 16.58,
-          "title": "1997 japanese toy commercials",
-          "year": 1997,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/0124-154229"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/earnest-movies-wb-17-commercials-3/Earnest-movies-wb17-commercials-8.mp4",
           "start": 0,
           "duration": 116.63,
@@ -4091,6 +4078,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/earnest-movies-wb-17-commercials-3"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Currysxmassale97Advert/Currys%20Boxing%20Day%20Sale%20Advert.mp4",
+          "start": 0,
+          "duration": 11.08,
+          "title": "Currys Christmas Sale 1997 Advert",
+          "year": 1997,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Currysxmassale97Advert"
         },
         {
           "kind": "video",
@@ -4115,29 +4115,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
+          "src": "https://archive.org/download/PcWorldChristmasSale97Advert/Pc%20World%20Christmas%20Sale%20Advert.mp4",
           "start": 0,
-          "duration": 30.02,
-          "title": "1997 Amistad Film Commercial",
+          "duration": 10.78,
+          "title": "PC World Christmas Sale 1997 Advert",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1997-amistad-film-commercial"
+          "credit": "archive.org/details/PcWorldChristmasSale97Advert"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0111-142925/0111_143024.mp4",
+          "src": "https://archive.org/download/dariacommercials1997/daria2.mp4",
           "start": 0,
-          "duration": 13.48,
-          "title": "1997 japanese toonami commercials",
+          "duration": 15.02,
+          "title": "MTV's Daria Commercials from 1997",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0111-142925"
+          "credit": "archive.org/details/dariacommercials1997"
         },
         {
           "kind": "video",
@@ -4154,29 +4154,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CometTeletextChristmasSaleAdvert/Comet%20Teletext%20Christmas%20Sale%20Advert.mp4",
+          "src": "https://archive.org/download/1997-amistad-film-commercial/1997%20Amistad%20Film%20Commercial.mp4",
           "start": 0,
-          "duration": 10.64,
-          "title": "Comet Teletext Christmas Sale 1997 Advert",
+          "duration": 30.02,
+          "title": "1997 Amistad Film Commercial",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/CometTeletextChristmasSaleAdvert"
+          "credit": "archive.org/details/1997-amistad-film-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/dariacommercials1997/daria2.mp4",
+          "src": "https://archive.org/download/90s-commercials-1997480p/90s%20Commercials%201997480p.mp4",
           "start": 0,
-          "duration": 15.02,
-          "title": "MTV's Daria Commercials from 1997",
+          "duration": 166.23,
+          "title": "USA Network 1997 Commercial Collection",
           "year": 1997,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/dariacommercials1997"
+          "credit": "archive.org/details/90s-commercials-1997480p"
         },
         {
           "kind": "card",
