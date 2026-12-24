@@ -3,14 +3,14 @@
   "target": "web",
   "date": "12-25",
   "title": "This Day in History — December 25",
-  "publishedAt": "2026-12-23T09:11:25.389Z",
+  "publishedAt": "2026-12-24T09:09:43.274Z",
   "channels": [
     {
       "number": 2,
       "name": "WTDI",
       "tagline": "Your window to yesterday",
       "year": 1961,
-      "totalDuration": 1351.8,
+      "totalDuration": 1361.69,
       "items": [
         {
           "kind": "card",
@@ -51,29 +51,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1961CommercialForFrenchsMustardBarbequeSauce/frenchsmustard1961.mp4",
+          "src": "https://archive.org/download/AmericanDairyAssociationButter/American-Dairy-Association_butter.mp4",
           "start": 0,
-          "duration": 64.31,
-          "title": "1961 commercial for French's Mustard + Barbeque sauce",
+          "duration": 59.63,
+          "title": "American Dairy Association butter commercial",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1961CommercialForFrenchsMustardBarbequeSauce"
+          "credit": "archive.org/details/AmericanDairyAssociationButter"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1961CommercialForInfrarub/infrarub1961.mp4",
+          "src": "https://archive.org/download/1961CommercialForfabWashingPowder/FabWashingPowder1961.mp4",
           "start": 0,
-          "duration": 62.8,
-          "title": "1961 commercial for Infrarub",
+          "duration": 70,
+          "title": "1961 commercial for Fab washing powder",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1961CommercialForInfrarub"
+          "credit": "archive.org/details/1961CommercialForfabWashingPowder"
         },
         {
           "kind": "video",
@@ -90,29 +90,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1961GreatGarlooByMarx/1961%20Great%20Garloo%20by%20Marx.mp4",
+          "src": "https://archive.org/download/AlmondJoyCommercialFrom1961/Almond_joy1961_512kb.mp4",
           "start": 0,
-          "duration": 59.06,
-          "title": "The Great Garloo",
+          "duration": 65.43,
+          "title": "Almond Joy commercial from 1961",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1961GreatGarlooByMarx"
+          "credit": "archive.org/details/AlmondJoyCommercialFrom1961"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/OriginalCommercialsFrom1961twilightZoneEpisode/ChesterfieldCommercial-1961-2.mp4",
+          "src": "https://archive.org/download/1960sCommercialForBrunswickBowling/BrunsWickBowling1961_512kb.mp4",
           "start": 0,
-          "duration": 59.59,
-          "title": "Original commercials from 1961 Twilight Zone episode",
+          "duration": 60.59,
+          "title": "1960s commercial for Brunswick Bowling",
           "year": 1961,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/OriginalCommercialsFrom1961twilightZoneEpisode"
+          "credit": "archive.org/details/1960sCommercialForBrunswickBowling"
         },
         {
           "kind": "card",
@@ -145,7 +145,7 @@
       "name": "WKTV",
       "tagline": "Seven on your dial",
       "year": 1963,
-      "totalDuration": 2107.959,
+      "totalDuration": 2048.759,
       "items": [
         {
           "kind": "card",
@@ -186,29 +186,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SHGreenStamps19634/S%26H%20Green%20Stamps%20(1963)%20(4).mp4",
+          "src": "https://archive.org/download/Clairol1963/clairol1963.mp4",
           "start": 0,
-          "duration": 92.15,
-          "title": "1963 commercial: S&H Green Stamps (ad 4)",
+          "duration": 72.81,
+          "title": "1963 commercial for Loving Care hair color lotion",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SHGreenStamps19634"
+          "credit": "archive.org/details/Clairol1963"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DashDetergent19631962/DashDetergent-1963-1962.mp4",
+          "src": "https://archive.org/download/Promo_Hootenanny_ABC-TV_1963_Saturday_Night/Promo_Hootenanny_ABC-TV_1963_Saturday_Night_512kb.mp4",
           "start": 0,
-          "duration": 63.96,
-          "title": "1963 commercial for Dash detergent (ad 2)",
+          "duration": 59.93,
+          "title": "Promo Hootenanny ABC-TV 1963 Saturday Night",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DashDetergent19631962"
+          "credit": "archive.org/details/Promo_Hootenanny_ABC-TV_1963_Saturday_Night"
         },
         {
           "kind": "video",
@@ -233,29 +233,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Cascade19631962/Cascade1963-1962.mp4",
+          "src": "https://archive.org/download/1963keepAmericaBeautifulPsa/keepamericabeautiful1963.mp4",
           "start": 0,
-          "duration": 36.82,
-          "title": "1963 commercial for Cascade dishwashing liquid",
+          "duration": 11,
+          "title": "1963 ''Keep America Beautiful'' PSA",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Cascade19631962"
+          "credit": "archive.org/details/1963keepAmericaBeautifulPsa"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/DutchMastersCigars1963Ad3/Dutch%20Masters%20cigars%201963%20-%20ad%203.mp4",
+          "src": "https://archive.org/download/ClassicCommercialForGainesBurgers/Gaines-Burgers-1963.mp4",
           "start": 0,
-          "duration": 68.77,
-          "title": "1963 commercial: Dutch Masters cigars (Ad 3)",
+          "duration": 60.69,
+          "title": "Classic commercial for Gaines Burgers",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/DutchMastersCigars1963Ad3"
+          "credit": "archive.org/details/ClassicCommercialForGainesBurgers"
         },
         {
           "kind": "video",
@@ -272,29 +272,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/The-Mighty-Hercules-Theme-Song/The%20Mighty%20Hercules%20Trailer.mp4",
+          "src": "https://archive.org/download/SHGreenStamps19633/S%26H%20Green%20Stamps%20(1963)%20(3).mp4",
           "start": 0,
-          "duration": 62.16,
-          "title": "The Mighty Hercules Theme Song",
+          "duration": 94.55,
+          "title": "1963 commercial: S&H Green Stamps (ad 3)",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/The-Mighty-Hercules-Theme-Song"
+          "credit": "archive.org/details/SHGreenStamps19633"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1963BufferinTvCommercialAd/Bufferin.mp4",
+          "src": "https://archive.org/download/MurielCigars1963Ad7/MurielCigars1963-Ad7.mp4",
           "start": 0,
-          "duration": 94.06,
-          "title": "1963 Bufferin TV commercial ad",
+          "duration": 59.74,
+          "title": "1963 commercial: Muriel cigars (Ad 7)",
           "year": 1963,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1963BufferinTvCommercialAd"
+          "credit": "archive.org/details/MurielCigars1963Ad7"
         },
         {
           "kind": "card",
@@ -327,7 +327,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1966,
-      "totalDuration": 5209.632,
+      "totalDuration": 5585.432,
       "items": [
         {
           "kind": "card",
@@ -360,29 +360,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Two1966TvCommercialslifesaversCandyAndbeech-nutSourStripesGum/1966Gum_512kb.mp4",
+          "src": "https://archive.org/download/JerryLeeLewisJrKVTHWichita1966/JerryLeeLewisJr-KVTH-Wichita-1966.mp4",
           "start": 0,
-          "duration": 30.5,
-          "title": "1966 commercial for Beech-Nut Sour Stripes Gum",
+          "duration": 135.74,
+          "title": "Parker, Randall - Garry Lewis, KTVH Wichita 1966, 16mm film",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Two1966TvCommercialslifesaversCandyAndbeech-nutSourStripesGum"
+          "credit": "archive.org/details/JerryLeeLewisJrKVTHWichita1966"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Car_Commericals_1966-1970/Commercial_-_1968_Ford_Mustang_GT-CS_512kb.mp4",
+          "src": "https://archive.org/download/1966CommercialForParliamentCigarettes/Parliament1966commercial.mp4",
           "start": 0,
-          "duration": 21.62,
-          "title": "Car Commericals 1966-1970",
+          "duration": 39.97,
+          "title": "1966 commercial for Parliament cigarettes",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Car_Commericals_1966-1970"
+          "credit": "archive.org/details/1966CommercialForParliamentCigarettes"
         },
         {
           "kind": "video",
@@ -407,29 +407,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sandys-big-scott-commercial/Sandys%20Big%20Scott%20Commercial.mp4",
+          "src": "https://archive.org/download/Car_Commericals_1966-1970/Commercial_-_1968_Ford_Mustang_GT-CS_512kb.mp4",
           "start": 0,
-          "duration": 30.88,
-          "title": "Sandy’s ‘Big Scott’ commercial, 1966 - 16mm film",
+          "duration": 21.62,
+          "title": "Car Commericals 1966-1970",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/sandys-big-scott-commercial"
+          "credit": "archive.org/details/Car_Commericals_1966-1970"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1966CommercialBreakBufferinFactToothpaste/BufferinFact1966.mp4",
+          "src": "https://archive.org/download/sandys-hamburger-commercial/Sandys%20Hamburger%20commercial.mp4",
           "start": 0,
-          "duration": 61.19,
-          "title": "1966 commercial break: Bufferin & Fact toothpaste",
+          "duration": 64.3,
+          "title": "Sandy’s commercial, 1966 - 16mm film",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1966CommercialBreakBufferinFactToothpaste"
+          "credit": "archive.org/details/sandys-hamburger-commercial"
         },
         {
           "kind": "video",
@@ -446,29 +446,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VintagePromoForTheMonkees/Vintage%20promo%20for%20''The%20Monkees''.mp4",
+          "src": "https://archive.org/download/1966SponsorTagForClairol/1966%20sponsor%20tag%20for%20Clairol.mp4",
           "start": 0,
-          "duration": 20.86,
-          "title": "Vintage promo for The Monkees",
+          "duration": 10.11,
+          "title": "1966 sponsor tag for Clairol",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VintagePromoForTheMonkees"
+          "credit": "archive.org/details/1966SponsorTagForClairol"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vanishToiletBowlDisinfectantCommercialcirca1966/VanishToilet60s_512kb.mp4",
+          "src": "https://archive.org/download/PlasticWood3InOneOil1966CommercialBreak/Plastic%20Wood%20-%203%20In%20One%20oil%20(1966%20commercial%20break).mp4",
           "start": 0,
-          "duration": 40.54,
-          "title": "Vanish toilet bowl disinfectant commercial (Circa 1966)",
+          "duration": 63.03,
+          "title": "Classic commercial break: Plastic Wood/3 In One Oil",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vanishToiletBowlDisinfectantCommercialcirca1966"
+          "credit": "archive.org/details/PlasticWood3InOneOil1966CommercialBreak"
         },
         {
           "kind": "video",
@@ -493,29 +493,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Two1966TvCommercialslifesaversCandyAndbeech-nutSourStripesGum/1966Gum_512kb.mp4",
+          "src": "https://archive.org/download/JerryLeeLewisJrKVTHWichita1966/JerryLeeLewisJr-KVTH-Wichita-1966.mp4",
           "start": 0,
-          "duration": 30.5,
-          "title": "1966 commercial for Beech-Nut Sour Stripes Gum",
+          "duration": 135.74,
+          "title": "Parker, Randall - Garry Lewis, KTVH Wichita 1966, 16mm film",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Two1966TvCommercialslifesaversCandyAndbeech-nutSourStripesGum"
+          "credit": "archive.org/details/JerryLeeLewisJrKVTHWichita1966"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Car_Commericals_1966-1970/Commercial_-_1968_Ford_Mustang_GT-CS_512kb.mp4",
+          "src": "https://archive.org/download/1966CommercialForParliamentCigarettes/Parliament1966commercial.mp4",
           "start": 0,
-          "duration": 21.62,
-          "title": "Car Commericals 1966-1970",
+          "duration": 39.97,
+          "title": "1966 commercial for Parliament cigarettes",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Car_Commericals_1966-1970"
+          "credit": "archive.org/details/1966CommercialForParliamentCigarettes"
         },
         {
           "kind": "video",
@@ -532,29 +532,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sandys-big-scott-commercial/Sandys%20Big%20Scott%20Commercial.mp4",
+          "src": "https://archive.org/download/Car_Commericals_1966-1970/Commercial_-_1968_Ford_Mustang_GT-CS_512kb.mp4",
           "start": 0,
-          "duration": 30.88,
-          "title": "Sandy’s ‘Big Scott’ commercial, 1966 - 16mm film",
+          "duration": 21.62,
+          "title": "Car Commericals 1966-1970",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/sandys-big-scott-commercial"
+          "credit": "archive.org/details/Car_Commericals_1966-1970"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1966CommercialBreakBufferinFactToothpaste/BufferinFact1966.mp4",
+          "src": "https://archive.org/download/sandys-hamburger-commercial/Sandys%20Hamburger%20commercial.mp4",
           "start": 0,
-          "duration": 61.19,
-          "title": "1966 commercial break: Bufferin & Fact toothpaste",
+          "duration": 64.3,
+          "title": "Sandy’s commercial, 1966 - 16mm film",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1966CommercialBreakBufferinFactToothpaste"
+          "credit": "archive.org/details/sandys-hamburger-commercial"
         },
         {
           "kind": "video",
@@ -579,29 +579,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VintagePromoForTheMonkees/Vintage%20promo%20for%20''The%20Monkees''.mp4",
+          "src": "https://archive.org/download/1966SponsorTagForClairol/1966%20sponsor%20tag%20for%20Clairol.mp4",
           "start": 0,
-          "duration": 20.86,
-          "title": "Vintage promo for The Monkees",
+          "duration": 10.11,
+          "title": "1966 sponsor tag for Clairol",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VintagePromoForTheMonkees"
+          "credit": "archive.org/details/1966SponsorTagForClairol"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/vanishToiletBowlDisinfectantCommercialcirca1966/VanishToilet60s_512kb.mp4",
+          "src": "https://archive.org/download/PlasticWood3InOneOil1966CommercialBreak/Plastic%20Wood%20-%203%20In%20One%20oil%20(1966%20commercial%20break).mp4",
           "start": 0,
-          "duration": 40.54,
-          "title": "Vanish toilet bowl disinfectant commercial (Circa 1966)",
+          "duration": 63.03,
+          "title": "Classic commercial break: Plastic Wood/3 In One Oil",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/vanishToiletBowlDisinfectantCommercialcirca1966"
+          "credit": "archive.org/details/PlasticWood3InOneOil1966CommercialBreak"
         },
         {
           "kind": "video",
@@ -626,29 +626,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Two1966TvCommercialslifesaversCandyAndbeech-nutSourStripesGum/1966Gum_512kb.mp4",
+          "src": "https://archive.org/download/JerryLeeLewisJrKVTHWichita1966/JerryLeeLewisJr-KVTH-Wichita-1966.mp4",
           "start": 0,
-          "duration": 30.5,
-          "title": "1966 commercial for Beech-Nut Sour Stripes Gum",
+          "duration": 135.74,
+          "title": "Parker, Randall - Garry Lewis, KTVH Wichita 1966, 16mm film",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Two1966TvCommercialslifesaversCandyAndbeech-nutSourStripesGum"
+          "credit": "archive.org/details/JerryLeeLewisJrKVTHWichita1966"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Car_Commericals_1966-1970/Commercial_-_1968_Ford_Mustang_GT-CS_512kb.mp4",
+          "src": "https://archive.org/download/1966CommercialForParliamentCigarettes/Parliament1966commercial.mp4",
           "start": 0,
-          "duration": 21.62,
-          "title": "Car Commericals 1966-1970",
+          "duration": 39.97,
+          "title": "1966 commercial for Parliament cigarettes",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Car_Commericals_1966-1970"
+          "credit": "archive.org/details/1966CommercialForParliamentCigarettes"
         },
         {
           "kind": "video",
@@ -665,29 +665,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/sandys-big-scott-commercial/Sandys%20Big%20Scott%20Commercial.mp4",
+          "src": "https://archive.org/download/Car_Commericals_1966-1970/Commercial_-_1968_Ford_Mustang_GT-CS_512kb.mp4",
           "start": 0,
-          "duration": 30.88,
-          "title": "Sandy’s ‘Big Scott’ commercial, 1966 - 16mm film",
+          "duration": 21.62,
+          "title": "Car Commericals 1966-1970",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/sandys-big-scott-commercial"
+          "credit": "archive.org/details/Car_Commericals_1966-1970"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1966CommercialBreakBufferinFactToothpaste/BufferinFact1966.mp4",
+          "src": "https://archive.org/download/sandys-hamburger-commercial/Sandys%20Hamburger%20commercial.mp4",
           "start": 0,
-          "duration": 61.19,
-          "title": "1966 commercial break: Bufferin & Fact toothpaste",
+          "duration": 64.3,
+          "title": "Sandy’s commercial, 1966 - 16mm film",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1966CommercialBreakBufferinFactToothpaste"
+          "credit": "archive.org/details/sandys-hamburger-commercial"
         },
         {
           "kind": "card",
@@ -704,7 +704,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1973,
-      "totalDuration": 2621.371,
+      "totalDuration": 2919.371,
       "items": [
         {
           "kind": "card",
@@ -745,19 +745,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cascade-dishwasher-detergent-commercial-1973/Cascade%20Dishwasher%20Detergent%20Commercial%20(1973).mp4",
-          "start": 0,
-          "duration": 35.16,
-          "title": "Cascade Dishwasher Detergent Commercial ( 1973)",
-          "year": 1973,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/cascade-dishwasher-detergent-commercial-1973"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1973MentholatumDeepHeatingRubWithFrankenstein/1973%20Mentholatum%20Deep%20Heating%20Rub%20with%20Frankenstein.mp4",
           "start": 0,
           "duration": 30.57,
@@ -768,6 +755,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1973MentholatumDeepHeatingRubWithFrankenstein"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/cascade-dishwasher-detergent-commercial-1973/Cascade%20Dishwasher%20Detergent%20Commercial%20(1973).mp4",
+          "start": 0,
+          "duration": 35.16,
+          "title": "Cascade Dishwasher Detergent Commercial ( 1973)",
+          "year": 1973,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/cascade-dishwasher-detergent-commercial-1973"
         },
         {
           "kind": "video",
@@ -792,29 +792,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-eveready-batteries/1973%20commercial%20for%20Eveready%20batteries.mp4",
+          "src": "https://archive.org/download/1973-commercial-for-kfc/1973%20commercial%20for%20KFC.mp4",
           "start": 0,
-          "duration": 30.32,
-          "title": "1973 commercial for Eveready batteries",
+          "duration": 115.56,
+          "title": "1973 commercial for KFC",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-eveready-batteries"
+          "credit": "archive.org/details/1973-commercial-for-kfc"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-kfc-2/1973%20commercial%20for%20KFC%20(2).mp4",
+          "src": "https://archive.org/download/1973-commercial-for-colvan-potato-chips/1973%20commercial%20for%20Colvan%20potato%20chips.mp4",
           "start": 0,
-          "duration": 32.97,
-          "title": "1973 commercial for KFC (2)",
+          "duration": 159.92,
+          "title": "1973 commercial for Colvan potato chips",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-kfc-2"
+          "credit": "archive.org/details/1973-commercial-for-colvan-potato-chips"
         },
         {
           "kind": "video",
@@ -831,29 +831,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-fosters-lager/1973%20commercial%20for%20Foster's%20lager.mp4",
+          "src": "https://archive.org/download/1973-commercial-for-biff-dog-food/1973%20commercial%20for%20Biff%20dog%20food.mp4",
           "start": 0,
-          "duration": 51.92,
-          "title": "1973 commercial for Foster's Lager",
+          "duration": 135.95,
+          "title": "1973 commercial for Biff dog food",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-fosters-lager"
+          "credit": "archive.org/details/1973-commercial-for-biff-dog-food"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1973-commercial-for-cedel-hair-spray/1973%20commercial%20for%20Cedel%20hair%20spray.mp4",
+          "src": "https://archive.org/download/gicl-0862-monsters-cereal-boo-1-1-1972/Gicl%200862%20-%20Monsters%20Cereal%20-%20Boo%20-%201-1-1972.mp4",
           "start": 0,
-          "duration": 59.32,
-          "title": "1973 commercial for Cedel hair spray",
+          "duration": 61.1,
+          "title": "General Mills' Boo Berry commercial (1973) [1-minute version]",
           "year": 1973,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1973-commercial-for-cedel-hair-spray"
+          "credit": "archive.org/details/gicl-0862-monsters-cereal-boo-1-1-1972"
         },
         {
           "kind": "card",
@@ -878,19 +878,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/cascade-dishwasher-detergent-commercial-1973/Cascade%20Dishwasher%20Detergent%20Commercial%20(1973).mp4",
-          "start": 0,
-          "duration": 35.16,
-          "title": "Cascade Dishwasher Detergent Commercial ( 1973)",
-          "year": 1973,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/cascade-dishwasher-detergent-commercial-1973"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1973MentholatumDeepHeatingRubWithFrankenstein/1973%20Mentholatum%20Deep%20Heating%20Rub%20with%20Frankenstein.mp4",
           "start": 0,
           "duration": 30.57,
@@ -901,6 +888,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1973MentholatumDeepHeatingRubWithFrankenstein"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/cascade-dishwasher-detergent-commercial-1973/Cascade%20Dishwasher%20Detergent%20Commercial%20(1973).mp4",
+          "start": 0,
+          "duration": 35.16,
+          "title": "Cascade Dishwasher Detergent Commercial ( 1973)",
+          "year": 1973,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/cascade-dishwasher-detergent-commercial-1973"
         },
         {
           "kind": "card",
@@ -917,7 +917,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1977,
-      "totalDuration": 1548.02,
+      "totalDuration": 1517.71,
       "items": [
         {
           "kind": "card",
@@ -958,19 +958,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BellTelephoneSuperSwitcher/1977%20Bell%20Telephone%20Super-Switcher.mp4",
-          "start": 0,
-          "duration": 60,
-          "title": "Bell Telephone's Super-Switcher",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1977BellTelephoneSuperSwitcher"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1977FutureCopThreesCompanyPromo/1977%20Future%20Cop%20Three's%20Company%20promo.mp4",
           "start": 0,
           "duration": 24.33,
@@ -981,6 +968,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977FutureCopThreesCompanyPromo"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1977GentlemenPreferHanesPantyhose/1977%20Gentlemen%20Prefer%20Hanes%20Pantyhose.mp4",
+          "start": 0,
+          "duration": 29.62,
+          "title": "Hanes Pantyhose",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1977GentlemenPreferHanesPantyhose"
         },
         {
           "kind": "video",
@@ -997,19 +997,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
-          "start": 0,
-          "duration": 21.49,
-          "title": "The Easter Bunny's Comin' To Town promo",
-          "year": 1977,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
           "start": 0,
           "duration": 30.29,
@@ -1020,6 +1007,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1977HaveAPepsiDay"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1977BlanskysBeautiesFishStarskyHutch/1977%20Blansky's%20Beauties%20Fish%20Starsky%20Hutch.mp4",
+          "start": 0,
+          "duration": 31.15,
+          "title": "Blansky's Beauties/Fish/Starsky & Hutch promo",
+          "year": 1977,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1977BlanskysBeautiesFishStarskyHutch"
         },
         {
           "kind": "card",
@@ -1044,29 +1044,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977ChevroletConcours/1977%20Chevrolet%20Concours.mp4",
+          "src": "https://archive.org/download/1977TheEasterBunnysComingToTownPromo/1977%20The%20Easter%20Bunny's%20Coming%20to%20Town%20promo.mp4",
           "start": 0,
-          "duration": 30.48,
-          "title": "1977 Chevrolet Concours",
+          "duration": 21.49,
+          "title": "The Easter Bunny's Comin' To Town promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977ChevroletConcours"
+          "credit": "archive.org/details/1977TheEasterBunnysComingToTownPromo"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PlaytexSeamlessSupportCanBeBeautifulBra/1977%20Playtex%20Seamless%20Support%20Can%20Be%20Beautiful%20Bra.mp4",
+          "src": "https://archive.org/download/1977DelMonteCornWithBillCosby/1977%20Del%20Monte%20Corn%20with%20Bill%20Cosby.mp4",
           "start": 0,
-          "duration": 31.2,
-          "title": "Playtex Seamless Support Can Be Beautiful Bra",
+          "duration": 30.6,
+          "title": "Del Monte Corn with Bill Cosby",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PlaytexSeamlessSupportCanBeBeautifulBra"
+          "credit": "archive.org/details/1977DelMonteCornWithBillCosby"
         },
         {
           "kind": "card",
@@ -1083,7 +1083,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1979,
-      "totalDuration": 4160.288,
+      "totalDuration": 4314.328,
       "items": [
         {
           "kind": "card",
@@ -1124,29 +1124,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/yt-5s.com-roto-rooter-presents-the-raving-radio-version-360p/yt5s.com-Roto-Rooter%20Presents%20The%20Raving%20(Radio%20Version)(360p).mp4",
+          "src": "https://archive.org/download/sega_gremlin_tape_archive/19%20-%201983%20Star%20Trek%20Home%20Game%20Commercial.mp4",
           "start": 0,
-          "duration": 59.37,
-          "title": "Roto-Rooter Radio Ad: \"The Raving\"",
+          "duration": 30.63,
+          "title": "The Sega-Gremlin Tape Archive",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/yt-5s.com-roto-rooter-presents-the-raving-radio-version-360p"
+          "credit": "archive.org/details/sega_gremlin_tape_archive"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1979-a-balanced-diet-psa-nutri-bird-says-protein-tv-commercial/1979%20A%20Balanced%20Diet%20PSA%20Nutri%20Bird%20says%20protein%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/carnation-breakfast-bar-commercial-1979/Carnation%20Breakfast%20Bar%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 30.16,
-          "title": "1979 A Balanced Diet PSA Nutri Bird Says Protein TV Commercial",
+          "duration": 35.25,
+          "title": "Carnation Breakfast Bar Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1979-a-balanced-diet-psa-nutri-bird-says-protein-tv-commercial"
+          "credit": "archive.org/details/carnation-breakfast-bar-commercial-1979"
         },
         {
           "kind": "video",
@@ -1171,29 +1171,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
+          "src": "https://archive.org/download/folgers-crystals-instant-coffee-commercial-1979/Folger's%20Crystals%20Instant%20Coffee%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Computer Perfection commercial (USA, 1979)",
+          "duration": 35.34,
+          "title": "Folger's Crystals Instant Coffee Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ComputerPerfection_Dec79"
+          "credit": "archive.org/details/folgers-crystals-instant-coffee-commercial-1979"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1978-running-psa-get-the-exercise-you-need-you-will-be-the-winner-tv-commercial/1978%20Running%20PSA%20Get%20the%20exercise%20you%20need%20-%20You%20will%20be%20the%20winner%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/banquet-fried-chicken-taste-test-commercial-1979/Banquet%20Fried%20Chicken%20'Taste%20Test'%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 30.49,
-          "title": "1978 Running PSA Get The Exercise You Need You Will Be The Winner TV Commercial",
+          "duration": 34.78,
+          "title": "Banquet Fried Chicken ' Taste Test' Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1978-running-psa-get-the-exercise-you-need-you-will-be-the-winner-tv-commercial"
+          "credit": "archive.org/details/banquet-fried-chicken-taste-test-commercial-1979"
         },
         {
           "kind": "video",
@@ -1218,29 +1218,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1979-parkay-margarine-commercial/1979%20Parkay%20Margarine%20Commercial.mp4",
+          "src": "https://archive.org/download/mickey-mouse-disco-record-offer-1979/Mickey%20Mouse%20Disco%20(Record%20Offer%2C%201979).mp4",
           "start": 0,
-          "duration": 30.05,
-          "title": "1979 Parkay Margarine Commercial",
+          "duration": 122.09,
+          "title": "Mickey Mouse Disco ( Record Offer, 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1979-parkay-margarine-commercial"
+          "credit": "archive.org/details/mickey-mouse-disco-record-offer-1979"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/classic-ornamental-ice-commercial-christmas-1979/Classic%20Ornamental%20Ice%20Commercial%20(Christmas%2C%201979).mp4",
+          "src": "https://archive.org/download/jcpenney-christmas-commercial-1979/JCPenney%20Christmas%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 36.27,
-          "title": "Classic Ornamental Ice Commercial ( Christmas, 1979)",
+          "duration": 34.83,
+          "title": "JCPenney Christmas Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/classic-ornamental-ice-commercial-christmas-1979"
+          "credit": "archive.org/details/jcpenney-christmas-commercial-1979"
         },
         {
           "kind": "video",
@@ -1265,29 +1265,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/yt-5s.com-roto-rooter-presents-the-raving-radio-version-360p/yt5s.com-Roto-Rooter%20Presents%20The%20Raving%20(Radio%20Version)(360p).mp4",
+          "src": "https://archive.org/download/sega_gremlin_tape_archive/19%20-%201983%20Star%20Trek%20Home%20Game%20Commercial.mp4",
           "start": 0,
-          "duration": 59.37,
-          "title": "Roto-Rooter Radio Ad: \"The Raving\"",
+          "duration": 30.63,
+          "title": "The Sega-Gremlin Tape Archive",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/yt-5s.com-roto-rooter-presents-the-raving-radio-version-360p"
+          "credit": "archive.org/details/sega_gremlin_tape_archive"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1979-a-balanced-diet-psa-nutri-bird-says-protein-tv-commercial/1979%20A%20Balanced%20Diet%20PSA%20Nutri%20Bird%20says%20protein%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/carnation-breakfast-bar-commercial-1979/Carnation%20Breakfast%20Bar%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 30.16,
-          "title": "1979 A Balanced Diet PSA Nutri Bird Says Protein TV Commercial",
+          "duration": 35.25,
+          "title": "Carnation Breakfast Bar Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1979-a-balanced-diet-psa-nutri-bird-says-protein-tv-commercial"
+          "credit": "archive.org/details/carnation-breakfast-bar-commercial-1979"
         },
         {
           "kind": "video",
@@ -1312,29 +1312,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/ComputerPerfection_Dec79/ComputerPerfection_Dec79.mp4",
+          "src": "https://archive.org/download/folgers-crystals-instant-coffee-commercial-1979/Folger's%20Crystals%20Instant%20Coffee%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 29.56,
-          "title": "Computer Perfection commercial (USA, 1979)",
+          "duration": 35.34,
+          "title": "Folger's Crystals Instant Coffee Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/ComputerPerfection_Dec79"
+          "credit": "archive.org/details/folgers-crystals-instant-coffee-commercial-1979"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1978-running-psa-get-the-exercise-you-need-you-will-be-the-winner-tv-commercial/1978%20Running%20PSA%20Get%20the%20exercise%20you%20need%20-%20You%20will%20be%20the%20winner%20TV%20Commercial.mp4",
+          "src": "https://archive.org/download/banquet-fried-chicken-taste-test-commercial-1979/Banquet%20Fried%20Chicken%20'Taste%20Test'%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 30.49,
-          "title": "1978 Running PSA Get The Exercise You Need You Will Be The Winner TV Commercial",
+          "duration": 34.78,
+          "title": "Banquet Fried Chicken ' Taste Test' Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1978-running-psa-get-the-exercise-you-need-you-will-be-the-winner-tv-commercial"
+          "credit": "archive.org/details/banquet-fried-chicken-taste-test-commercial-1979"
         },
         {
           "kind": "video",
@@ -1351,29 +1351,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1979-parkay-margarine-commercial/1979%20Parkay%20Margarine%20Commercial.mp4",
+          "src": "https://archive.org/download/mickey-mouse-disco-record-offer-1979/Mickey%20Mouse%20Disco%20(Record%20Offer%2C%201979).mp4",
           "start": 0,
-          "duration": 30.05,
-          "title": "1979 Parkay Margarine Commercial",
+          "duration": 122.09,
+          "title": "Mickey Mouse Disco ( Record Offer, 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1979-parkay-margarine-commercial"
+          "credit": "archive.org/details/mickey-mouse-disco-record-offer-1979"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/classic-ornamental-ice-commercial-christmas-1979/Classic%20Ornamental%20Ice%20Commercial%20(Christmas%2C%201979).mp4",
+          "src": "https://archive.org/download/jcpenney-christmas-commercial-1979/JCPenney%20Christmas%20Commercial%20(1979).mp4",
           "start": 0,
-          "duration": 36.27,
-          "title": "Classic Ornamental Ice Commercial ( Christmas, 1979)",
+          "duration": 34.83,
+          "title": "JCPenney Christmas Commercial ( 1979)",
           "year": 1979,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/classic-ornamental-ice-commercial-christmas-1979"
+          "credit": "archive.org/details/jcpenney-christmas-commercial-1979"
         },
         {
           "kind": "card",
@@ -1406,7 +1406,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1983,
-      "totalDuration": 6571.347,
+      "totalDuration": 6538.767,
       "items": [
         {
           "kind": "card",
@@ -1447,19 +1447,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/gbinmoviecommercials/In-Movie%20Commercial%20GS%20(Aged%20VHS).mp4",
-          "start": 0,
-          "duration": 28.67,
-          "title": "GB In-Movie Commercials",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/gbinmoviecommercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
           "start": 0,
           "duration": 115.03,
@@ -1470,6 +1457,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "start": 0,
+          "duration": 103.68,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelten-superman-ads-198302"
         },
         {
           "kind": "video",
@@ -1494,19 +1494,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
-          "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
           "duration": 30.08,
@@ -1517,6 +1504,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/NissanReynolds"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Celluloid-Animation-Studios_Reels/Nintendo%20-%20Mario%20Party.mp4",
+          "start": 0,
+          "duration": 32.85,
+          "title": "Untitled",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Celluloid-Animation-Studios_Reels"
         },
         {
           "kind": "video",
@@ -1533,29 +1533,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
+          "src": "https://archive.org/download/gbinmoviecommercials/In-Movie%20Commercial%20GS%20(Aged%20VHS).mp4",
           "start": 0,
-          "duration": 24.04,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
+          "duration": 28.67,
+          "title": "GB In-Movie Commercials",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
+          "credit": "archive.org/details/gbinmoviecommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Celluloid-Animation-Studios_Reels/Nintendo%20-%20Mario%20Party.mp4",
+          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
           "start": 0,
-          "duration": 32.85,
-          "title": "Untitled",
+          "duration": 13.18,
+          "title": "Channel Nine - ad breaks etc. from 3 movies",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Celluloid-Animation-Studios_Reels"
+          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
         },
         {
           "kind": "video",
@@ -1580,19 +1580,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/gbinmoviecommercials/In-Movie%20Commercial%20GS%20(Aged%20VHS).mp4",
-          "start": 0,
-          "duration": 28.67,
-          "title": "GB In-Movie Commercials",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/gbinmoviecommercials"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
           "start": 0,
           "duration": 115.03,
@@ -1603,6 +1590,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "start": 0,
+          "duration": 103.68,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelten-superman-ads-198302"
         },
         {
           "kind": "video",
@@ -1627,19 +1627,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
-          "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
           "duration": 30.08,
@@ -1650,40 +1637,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/NissanReynolds"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/ANA-DIG-SHOWTIME-AVU-235/ANA-DIG-SHOWTIME-AVU-235.mp4",
-          "start": 1237.647,
-          "duration": 618.823,
-          "title": "Showtime 25 December 1983",
-          "year": 1983,
-          "airDate": "1983-12-25",
-          "category": "program",
-          "part": 3,
-          "parts": 6,
-          "credit": "archive.org/details/ANA-DIG-SHOWTIME-AVU-235"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
-          "start": 0,
-          "duration": 24.04,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
         },
         {
           "kind": "video",
@@ -1701,13 +1654,13 @@
         {
           "kind": "video",
           "src": "https://archive.org/download/ANA-DIG-SHOWTIME-AVU-235/ANA-DIG-SHOWTIME-AVU-235.mp4",
-          "start": 1856.47,
+          "start": 1237.647,
           "duration": 618.823,
           "title": "Showtime 25 December 1983",
           "year": 1983,
           "airDate": "1983-12-25",
           "category": "program",
-          "part": 4,
+          "part": 3,
           "parts": 6,
           "credit": "archive.org/details/ANA-DIG-SHOWTIME-AVU-235"
         },
@@ -1734,6 +1687,40 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
+          "start": 0,
+          "duration": 13.18,
+          "title": "Channel Nine - ad breaks etc. from 3 movies",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/ANA-DIG-SHOWTIME-AVU-235/ANA-DIG-SHOWTIME-AVU-235.mp4",
+          "start": 1856.47,
+          "duration": 618.823,
+          "title": "Showtime 25 December 1983",
+          "year": 1983,
+          "airDate": "1983-12-25",
+          "category": "program",
+          "part": 4,
+          "parts": 6,
+          "credit": "archive.org/details/ANA-DIG-SHOWTIME-AVU-235"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/channelten-close-encounters-war-of-the-worlds-ads-1983/08%20-%20Close%20Encounters%20of%20the%20Third%20Kind%20ads%20(6th%20break).mp4",
           "start": 0,
           "duration": 115.03,
@@ -1744,6 +1731,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/channelten-close-encounters-war-of-the-worlds-ads-1983"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
+          "start": 0,
+          "duration": 103.68,
+          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/channelten-superman-ads-198302"
         },
         {
           "kind": "video",
@@ -1768,19 +1768,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-ads-198302/01%20-%20Superman%20start.mp4",
-          "start": 0,
-          "duration": 103.68,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 1\" (02/1983)",
-          "year": 1983,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/channelten-superman-ads-198302"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/NissanReynolds/nissan-reynolds.mp4",
           "start": 0,
           "duration": 30.08,
@@ -1791,6 +1778,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/NissanReynolds"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/Celluloid-Animation-Studios_Reels/Nintendo%20-%20Mario%20Party.mp4",
+          "start": 0,
+          "duration": 32.85,
+          "title": "Untitled",
+          "year": 1983,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/Celluloid-Animation-Studios_Reels"
         },
         {
           "kind": "video",
@@ -1807,29 +1807,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/channelten-superman-pt2-ads-198302/09%20-%20end%20of%20credits%20and%20Rollerball%20promo%20(incomplete).mp4",
+          "src": "https://archive.org/download/gbinmoviecommercials/In-Movie%20Commercial%20GS%20(Aged%20VHS).mp4",
           "start": 0,
-          "duration": 24.04,
-          "title": "Channel Ten - ad breaks etc. from \"Superman - Part 2\" (02/1983)",
+          "duration": 28.67,
+          "title": "GB In-Movie Commercials",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/channelten-superman-pt2-ads-198302"
+          "credit": "archive.org/details/gbinmoviecommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Celluloid-Animation-Studios_Reels/Nintendo%20-%20Mario%20Party.mp4",
+          "src": "https://archive.org/download/channelnine-3-movies-ads-1983/02%20-%20Fragment%20of%20Fear%20fault.mp4",
           "start": 0,
-          "duration": 32.85,
-          "title": "Untitled",
+          "duration": 13.18,
+          "title": "Channel Nine - ad breaks etc. from 3 movies",
           "year": 1983,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Celluloid-Animation-Studios_Reels"
+          "credit": "archive.org/details/channelnine-3-movies-ads-1983"
         },
         {
           "kind": "card",
@@ -1846,7 +1846,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1987,
-      "totalDuration": 8421.931,
+      "totalDuration": 8363.571,
       "items": [
         {
           "kind": "card",
@@ -1879,29 +1879,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/flintstones_commercials/1985%20-%20Post%20Fruity%20Pebbles%20with%20Grape%20-%20Bedrock%20Jones.mp4",
+          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
           "start": 0,
-          "duration": 15.16,
-          "title": "Flintstones Commercials (1960-1987)",
+          "duration": 15.58,
+          "title": "Flintstones Commercials (1987-2022)",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/flintstones_commercials"
+          "credit": "archive.org/details/flintstones_commercials_1987-2002"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
+          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
           "start": 0,
-          "duration": 29.9,
-          "title": "Southern Comfort",
+          "duration": 78.96,
+          "title": "Sept 30 1987 commercials from The Equalizer",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SouthernComfort_6-1-87"
+          "credit": "archive.org/details/the-equalizer-commercial-block-4"
         },
         {
           "kind": "video",
@@ -1926,6 +1926,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/flintstones_commercials/1985%20-%20Post%20Fruity%20Pebbles%20with%20Grape%20-%20Bedrock%20Jones.mp4",
+          "start": 0,
+          "duration": 15.16,
+          "title": "Flintstones Commercials (1960-1987)",
+          "year": 1987,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/flintstones_commercials"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
           "start": 0,
           "duration": 15.83,
@@ -1936,19 +1949,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1987FutureFloorShineCleaner"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
-          "start": 0,
-          "duration": 78.96,
-          "title": "Sept 30 1987 commercials from The Equalizer",
-          "year": 1987,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-equalizer-commercial-block-4"
         },
         {
           "kind": "video",
@@ -1986,16 +1986,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
+          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
           "start": 0,
-          "duration": 30.26,
-          "title": "Conair Hot Sticks Curlers",
+          "duration": 29.9,
+          "title": "Southern Comfort",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987ConairHotStickCurlers"
+          "credit": "archive.org/details/SouthernComfort_6-1-87"
         },
         {
           "kind": "video",
@@ -2012,29 +2012,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/flintstones_commercials/1985%20-%20Post%20Fruity%20Pebbles%20with%20Grape%20-%20Bedrock%20Jones.mp4",
+          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
           "start": 0,
-          "duration": 15.16,
-          "title": "Flintstones Commercials (1960-1987)",
+          "duration": 15.58,
+          "title": "Flintstones Commercials (1987-2022)",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/flintstones_commercials"
+          "credit": "archive.org/details/flintstones_commercials_1987-2002"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
+          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
           "start": 0,
-          "duration": 29.9,
-          "title": "Southern Comfort",
+          "duration": 78.96,
+          "title": "Sept 30 1987 commercials from The Equalizer",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SouthernComfort_6-1-87"
+          "credit": "archive.org/details/the-equalizer-commercial-block-4"
         },
         {
           "kind": "video",
@@ -2059,6 +2059,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/flintstones_commercials/1985%20-%20Post%20Fruity%20Pebbles%20with%20Grape%20-%20Bedrock%20Jones.mp4",
+          "start": 0,
+          "duration": 15.16,
+          "title": "Flintstones Commercials (1960-1987)",
+          "year": 1987,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/flintstones_commercials"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
           "start": 0,
           "duration": 15.83,
@@ -2069,19 +2082,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1987FutureFloorShineCleaner"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
-          "start": 0,
-          "duration": 78.96,
-          "title": "Sept 30 1987 commercials from The Equalizer",
-          "year": 1987,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-equalizer-commercial-block-4"
         },
         {
           "kind": "video",
@@ -2119,16 +2119,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
+          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
           "start": 0,
-          "duration": 30.26,
-          "title": "Conair Hot Sticks Curlers",
+          "duration": 29.9,
+          "title": "Southern Comfort",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987ConairHotStickCurlers"
+          "credit": "archive.org/details/SouthernComfort_6-1-87"
         },
         {
           "kind": "video",
@@ -2140,6 +2140,53 @@
           "airDate": "1987-12-25",
           "category": "program",
           "part": 3,
+          "parts": 7,
+          "credit": "archive.org/details/1987-12-25-gough-family-christmas"
+        },
+        {
+          "kind": "card",
+          "style": "break",
+          "duration": 4,
+          "title": "We'll be right back",
+          "text": "Stay tuned!",
+          "year": null
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
+          "start": 0,
+          "duration": 15.58,
+          "title": "Flintstones Commercials (1987-2022)",
+          "year": 1987,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/flintstones_commercials_1987-2002"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
+          "start": 0,
+          "duration": 78.96,
+          "title": "Sept 30 1987 commercials from The Equalizer",
+          "year": 1987,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/the-equalizer-commercial-block-4"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1987-12-25-gough-family-christmas/1987-12-25%20Gough%20Family%20Christmas.mp4",
+          "start": 2143.971,
+          "duration": 714.657,
+          "title": "1987-12-25 Gough Family Christmas",
+          "year": 1987,
+          "airDate": "1987-12-25",
+          "category": "program",
+          "part": 4,
           "parts": 7,
           "credit": "archive.org/details/1987-12-25-gough-family-christmas"
         },
@@ -2166,40 +2213,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
-          "start": 0,
-          "duration": 29.9,
-          "title": "Southern Comfort",
-          "year": 1987,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/SouthernComfort_6-1-87"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1987-12-25-gough-family-christmas/1987-12-25%20Gough%20Family%20Christmas.mp4",
-          "start": 2143.971,
-          "duration": 714.657,
-          "title": "1987-12-25 Gough Family Christmas",
-          "year": 1987,
-          "airDate": "1987-12-25",
-          "category": "program",
-          "part": 4,
-          "parts": 7,
-          "credit": "archive.org/details/1987-12-25-gough-family-christmas"
-        },
-        {
-          "kind": "card",
-          "style": "break",
-          "duration": 4,
-          "title": "We'll be right back",
-          "text": "Stay tuned!",
-          "year": null
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
           "start": 0,
           "duration": 15.83,
@@ -2210,19 +2223,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1987FutureFloorShineCleaner"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
-          "start": 0,
-          "duration": 78.96,
-          "title": "Sept 30 1987 commercials from The Equalizer",
-          "year": 1987,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-equalizer-commercial-block-4"
         },
         {
           "kind": "video",
@@ -2260,16 +2260,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
+          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
           "start": 0,
-          "duration": 30.26,
-          "title": "Conair Hot Sticks Curlers",
+          "duration": 29.9,
+          "title": "Southern Comfort",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987ConairHotStickCurlers"
+          "credit": "archive.org/details/SouthernComfort_6-1-87"
         },
         {
           "kind": "video",
@@ -2294,29 +2294,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/flintstones_commercials/1985%20-%20Post%20Fruity%20Pebbles%20with%20Grape%20-%20Bedrock%20Jones.mp4",
+          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
           "start": 0,
-          "duration": 15.16,
-          "title": "Flintstones Commercials (1960-1987)",
+          "duration": 15.58,
+          "title": "Flintstones Commercials (1987-2022)",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/flintstones_commercials"
+          "credit": "archive.org/details/flintstones_commercials_1987-2002"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
+          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
           "start": 0,
-          "duration": 29.9,
-          "title": "Southern Comfort",
+          "duration": 78.96,
+          "title": "Sept 30 1987 commercials from The Equalizer",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/SouthernComfort_6-1-87"
+          "credit": "archive.org/details/the-equalizer-commercial-block-4"
         },
         {
           "kind": "video",
@@ -2333,6 +2333,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/flintstones_commercials/1985%20-%20Post%20Fruity%20Pebbles%20with%20Grape%20-%20Bedrock%20Jones.mp4",
+          "start": 0,
+          "duration": 15.16,
+          "title": "Flintstones Commercials (1960-1987)",
+          "year": 1987,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/flintstones_commercials"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
           "start": 0,
           "duration": 15.83,
@@ -2343,19 +2356,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1987FutureFloorShineCleaner"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
-          "start": 0,
-          "duration": 78.96,
-          "title": "Sept 30 1987 commercials from The Equalizer",
-          "year": 1987,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/the-equalizer-commercial-block-4"
         },
         {
           "kind": "card",
@@ -2413,29 +2413,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1989360p/80s%20Commercials%201989360p.mp4",
+          "src": "https://archive.org/download/1989-commercial-for-sony-trinitron/1989%20commercial%20for%20Sony%20Trinitron.mp4",
           "start": 0,
-          "duration": 161.15,
-          "title": "NBC March 1989 Commercial Collection",
+          "duration": 14.64,
+          "title": "1989 commercial for Sony Trinitron",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1989360p"
+          "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "src": "https://archive.org/download/kenstechnical-difficulties-dec-21989wm/KENSTechnicalDifficulties_Dec21989wm.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
+          "duration": 157.51,
+          "title": "KENS Technical Difficulties, 12/2/1989",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
+          "credit": "archive.org/details/kenstechnical-difficulties-dec-21989wm"
         },
         {
           "kind": "video",
@@ -2473,16 +2473,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/kenstechnical-difficulties-dec-21989wm/KENSTechnicalDifficulties_Dec21989wm.mp4",
+          "src": "https://archive.org/download/80s-commercials-1989360p/80s%20Commercials%201989360p.mp4",
           "start": 0,
-          "duration": 157.51,
-          "title": "KENS Technical Difficulties, 12/2/1989",
+          "duration": 161.15,
+          "title": "NBC March 1989 Commercial Collection",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/kenstechnical-difficulties-dec-21989wm"
+          "credit": "archive.org/details/80s-commercials-1989360p"
         },
         {
           "kind": "video",
@@ -2499,6 +2499,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "start": 0,
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
+          "year": 1989,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/supermariobros3jpcm"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/pixar-commercials-1989-1996/Apple%20Mac%20Classic%20-%20%E2%80%9CIntroduction%E2%80%9D%20(1993).mp4",
           "start": 0,
           "duration": 19.97,
@@ -2509,19 +2522,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-commercials-1989-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1989-commercial-for-sony-trinitron/1989%20commercial%20for%20Sony%20Trinitron.mp4",
-          "start": 0,
-          "duration": 14.64,
-          "title": "1989 commercial for Sony Trinitron",
-          "year": 1989,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
         },
         {
           "kind": "card",
@@ -2546,29 +2546,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1989360p/80s%20Commercials%201989360p.mp4",
+          "src": "https://archive.org/download/1989-commercial-for-sony-trinitron/1989%20commercial%20for%20Sony%20Trinitron.mp4",
           "start": 0,
-          "duration": 161.15,
-          "title": "NBC March 1989 Commercial Collection",
+          "duration": 14.64,
+          "title": "1989 commercial for Sony Trinitron",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1989360p"
+          "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "src": "https://archive.org/download/kenstechnical-difficulties-dec-21989wm/KENSTechnicalDifficulties_Dec21989wm.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
+          "duration": 157.51,
+          "title": "KENS Technical Difficulties, 12/2/1989",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
+          "credit": "archive.org/details/kenstechnical-difficulties-dec-21989wm"
         },
         {
           "kind": "card",
@@ -2606,16 +2606,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/kenstechnical-difficulties-dec-21989wm/KENSTechnicalDifficulties_Dec21989wm.mp4",
+          "src": "https://archive.org/download/80s-commercials-1989360p/80s%20Commercials%201989360p.mp4",
           "start": 0,
-          "duration": 157.51,
-          "title": "KENS Technical Difficulties, 12/2/1989",
+          "duration": 161.15,
+          "title": "NBC March 1989 Commercial Collection",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/kenstechnical-difficulties-dec-21989wm"
+          "credit": "archive.org/details/80s-commercials-1989360p"
         },
         {
           "kind": "card",
@@ -2648,6 +2648,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "start": 0,
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
+          "year": 1989,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/supermariobros3jpcm"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/pixar-commercials-1989-1996/Apple%20Mac%20Classic%20-%20%E2%80%9CIntroduction%E2%80%9D%20(1993).mp4",
           "start": 0,
           "duration": 19.97,
@@ -2658,19 +2671,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-commercials-1989-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1989-commercial-for-sony-trinitron/1989%20commercial%20for%20Sony%20Trinitron.mp4",
-          "start": 0,
-          "duration": 14.64,
-          "title": "1989 commercial for Sony Trinitron",
-          "year": 1989,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
         },
         {
           "kind": "video",
@@ -2695,29 +2695,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1989360p/80s%20Commercials%201989360p.mp4",
+          "src": "https://archive.org/download/1989-commercial-for-sony-trinitron/1989%20commercial%20for%20Sony%20Trinitron.mp4",
           "start": 0,
-          "duration": 161.15,
-          "title": "NBC March 1989 Commercial Collection",
+          "duration": 14.64,
+          "title": "1989 commercial for Sony Trinitron",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1989360p"
+          "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "src": "https://archive.org/download/kenstechnical-difficulties-dec-21989wm/KENSTechnicalDifficulties_Dec21989wm.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
+          "duration": 157.51,
+          "title": "KENS Technical Difficulties, 12/2/1989",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
+          "credit": "archive.org/details/kenstechnical-difficulties-dec-21989wm"
         },
         {
           "kind": "video",
@@ -2755,16 +2755,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/kenstechnical-difficulties-dec-21989wm/KENSTechnicalDifficulties_Dec21989wm.mp4",
+          "src": "https://archive.org/download/80s-commercials-1989360p/80s%20Commercials%201989360p.mp4",
           "start": 0,
-          "duration": 157.51,
-          "title": "KENS Technical Difficulties, 12/2/1989",
+          "duration": 161.15,
+          "title": "NBC March 1989 Commercial Collection",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/kenstechnical-difficulties-dec-21989wm"
+          "credit": "archive.org/details/80s-commercials-1989360p"
         },
         {
           "kind": "video",
@@ -2789,6 +2789,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "start": 0,
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
+          "year": 1989,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/supermariobros3jpcm"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/pixar-commercials-1989-1996/Apple%20Mac%20Classic%20-%20%E2%80%9CIntroduction%E2%80%9D%20(1993).mp4",
           "start": 0,
           "duration": 19.97,
@@ -2799,19 +2812,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-commercials-1989-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1989-commercial-for-sony-trinitron/1989%20commercial%20for%20Sony%20Trinitron.mp4",
-          "start": 0,
-          "duration": 14.64,
-          "title": "1989 commercial for Sony Trinitron",
-          "year": 1989,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
         },
         {
           "kind": "video",
@@ -2836,29 +2836,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/80s-commercials-1989360p/80s%20Commercials%201989360p.mp4",
+          "src": "https://archive.org/download/1989-commercial-for-sony-trinitron/1989%20commercial%20for%20Sony%20Trinitron.mp4",
           "start": 0,
-          "duration": 161.15,
-          "title": "NBC March 1989 Commercial Collection",
+          "duration": 14.64,
+          "title": "1989 commercial for Sony Trinitron",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/80s-commercials-1989360p"
+          "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "src": "https://archive.org/download/kenstechnical-difficulties-dec-21989wm/KENSTechnicalDifficulties_Dec21989wm.mp4",
           "start": 0,
-          "duration": 30.01,
-          "title": "Super Mario Bros. 3",
+          "duration": 157.51,
+          "title": "KENS Technical Difficulties, 12/2/1989",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/supermariobros3jpcm"
+          "credit": "archive.org/details/kenstechnical-difficulties-dec-21989wm"
         },
         {
           "kind": "video",
@@ -2896,16 +2896,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/kenstechnical-difficulties-dec-21989wm/KENSTechnicalDifficulties_Dec21989wm.mp4",
+          "src": "https://archive.org/download/80s-commercials-1989360p/80s%20Commercials%201989360p.mp4",
           "start": 0,
-          "duration": 157.51,
-          "title": "KENS Technical Difficulties, 12/2/1989",
+          "duration": 161.15,
+          "title": "NBC March 1989 Commercial Collection",
           "year": 1989,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/kenstechnical-difficulties-dec-21989wm"
+          "credit": "archive.org/details/80s-commercials-1989360p"
         },
         {
           "kind": "video",
@@ -2922,6 +2922,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/supermariobros3jpcm/SuperMarioBros3JPCM.mp4",
+          "start": 0,
+          "duration": 30.01,
+          "title": "Super Mario Bros. 3",
+          "year": 1989,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/supermariobros3jpcm"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/pixar-commercials-1989-1996/Apple%20Mac%20Classic%20-%20%E2%80%9CIntroduction%E2%80%9D%20(1993).mp4",
           "start": 0,
           "duration": 19.97,
@@ -2932,19 +2945,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/pixar-commercials-1989-1996"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1989-commercial-for-sony-trinitron/1989%20commercial%20for%20Sony%20Trinitron.mp4",
-          "start": 0,
-          "duration": 14.64,
-          "title": "1989 commercial for Sony Trinitron",
-          "year": 1989,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
         },
         {
           "kind": "card",
@@ -3001,7 +3001,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1991,
-      "totalDuration": 5271.759,
+      "totalDuration": 5052.039,
       "items": [
         {
           "kind": "card",
@@ -3047,16 +3047,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/JoeyLawrenceTheMoreYouKnowNbcPsa/Joey%20Lawrence%20the%20more%20you%20know%20nbc%20psa.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 26.68,
+          "title": "NBC \"The More You Know\" PSA - with Joey Lawrence",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/JoeyLawrenceTheMoreYouKnowNbcPsa"
         },
         {
           "kind": "card",
@@ -3089,16 +3089,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BirdseyePotatoWafflesMakeAMealOfItAdvert/Birdseye%20Potato%20Waffles%20'Make%20a%20Meal%20of%20It'%20Advert.mp4",
+          "src": "https://archive.org/download/american-tail-vhs/American%20Tail%20VHS.mp4",
           "start": 0,
-          "duration": 31,
-          "title": "Birds Eye Potato Waffles ' Make A Meal Of It' Advert",
+          "duration": 29.95,
+          "title": "An American Tail / Fievel Goes West (1991) VHS TV Commercial",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BirdseyePotatoWafflesMakeAMealOfItAdvert"
+          "credit": "archive.org/details/american-tail-vhs"
         },
         {
           "kind": "video",
@@ -3136,16 +3136,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/JoeyLawrenceTheMoreYouKnowNbcPsa/Joey%20Lawrence%20the%20more%20you%20know%20nbc%20psa.mp4",
+          "src": "https://archive.org/download/BirdseyePotatoWafflesMakeAMealOfItAdvert/Birdseye%20Potato%20Waffles%20'Make%20a%20Meal%20of%20It'%20Advert.mp4",
           "start": 0,
-          "duration": 26.68,
-          "title": "NBC \"The More You Know\" PSA - with Joey Lawrence",
+          "duration": 31,
+          "title": "Birds Eye Potato Waffles ' Make A Meal Of It' Advert",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/JoeyLawrenceTheMoreYouKnowNbcPsa"
+          "credit": "archive.org/details/BirdseyePotatoWafflesMakeAMealOfItAdvert"
         },
         {
           "kind": "video",
@@ -3188,16 +3188,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/JoeyLawrenceTheMoreYouKnowNbcPsa/Joey%20Lawrence%20the%20more%20you%20know%20nbc%20psa.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 26.68,
+          "title": "NBC \"The More You Know\" PSA - with Joey Lawrence",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/JoeyLawrenceTheMoreYouKnowNbcPsa"
         },
         {
           "kind": "video",
@@ -3222,16 +3222,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BirdseyePotatoWafflesMakeAMealOfItAdvert/Birdseye%20Potato%20Waffles%20'Make%20a%20Meal%20of%20It'%20Advert.mp4",
+          "src": "https://archive.org/download/american-tail-vhs/American%20Tail%20VHS.mp4",
           "start": 0,
-          "duration": 31,
-          "title": "Birds Eye Potato Waffles ' Make A Meal Of It' Advert",
+          "duration": 29.95,
+          "title": "An American Tail / Fievel Goes West (1991) VHS TV Commercial",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BirdseyePotatoWafflesMakeAMealOfItAdvert"
+          "credit": "archive.org/details/american-tail-vhs"
         },
         {
           "kind": "video",
@@ -3269,16 +3269,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/JoeyLawrenceTheMoreYouKnowNbcPsa/Joey%20Lawrence%20the%20more%20you%20know%20nbc%20psa.mp4",
+          "src": "https://archive.org/download/BirdseyePotatoWafflesMakeAMealOfItAdvert/Birdseye%20Potato%20Waffles%20'Make%20a%20Meal%20of%20It'%20Advert.mp4",
           "start": 0,
-          "duration": 26.68,
-          "title": "NBC \"The More You Know\" PSA - with Joey Lawrence",
+          "duration": 31,
+          "title": "Birds Eye Potato Waffles ' Make A Meal Of It' Advert",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/JoeyLawrenceTheMoreYouKnowNbcPsa"
+          "credit": "archive.org/details/BirdseyePotatoWafflesMakeAMealOfItAdvert"
         },
         {
           "kind": "video",
@@ -3321,16 +3321,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/capture-a-3467/CaptureA_3467.mp4",
+          "src": "https://archive.org/download/JoeyLawrenceTheMoreYouKnowNbcPsa/Joey%20Lawrence%20the%20more%20you%20know%20nbc%20psa.mp4",
           "start": 0,
-          "duration": 102.1,
-          "title": "Nickelodeon commercials, 12/22/1991",
+          "duration": 26.68,
+          "title": "NBC \"The More You Know\" PSA - with Joey Lawrence",
           "year": 1991,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/capture-a-3467"
+          "credit": "archive.org/details/JoeyLawrenceTheMoreYouKnowNbcPsa"
         },
         {
           "kind": "card",
@@ -3435,16 +3435,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/gundam-ova/Gundam%20OVA.mp4",
+          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
           "start": 0,
-          "duration": 14.98,
-          "title": "Mobile Suit Gundam: The 08th MS Team OVA (1996) Japanese TV Commercial",
+          "duration": 10.88,
+          "title": "Various 1996 Commercials/Promos",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/gundam-ova"
+          "credit": "archive.org/details/1996VariousCommercials"
         },
         {
           "kind": "video",
@@ -3474,16 +3474,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
+          "src": "https://archive.org/download/gundam-ova/Gundam%20OVA.mp4",
           "start": 0,
-          "duration": 10.88,
-          "title": "Various 1996 Commercials/Promos",
+          "duration": 14.98,
+          "title": "Mobile Suit Gundam: The 08th MS Team OVA (1996) Japanese TV Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996VariousCommercials"
+          "credit": "archive.org/details/gundam-ova"
         },
         {
           "kind": "video",
@@ -3568,16 +3568,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/gundam-ova/Gundam%20OVA.mp4",
+          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
           "start": 0,
-          "duration": 14.98,
-          "title": "Mobile Suit Gundam: The 08th MS Team OVA (1996) Japanese TV Commercial",
+          "duration": 10.88,
+          "title": "Various 1996 Commercials/Promos",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/gundam-ova"
+          "credit": "archive.org/details/1996VariousCommercials"
         },
         {
           "kind": "video",
@@ -3615,16 +3615,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
+          "src": "https://archive.org/download/gundam-ova/Gundam%20OVA.mp4",
           "start": 0,
-          "duration": 10.88,
-          "title": "Various 1996 Commercials/Promos",
+          "duration": 14.98,
+          "title": "Mobile Suit Gundam: The 08th MS Team OVA (1996) Japanese TV Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996VariousCommercials"
+          "credit": "archive.org/details/gundam-ova"
         },
         {
           "kind": "video",
@@ -3709,16 +3709,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/gundam-ova/Gundam%20OVA.mp4",
+          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
           "start": 0,
-          "duration": 14.98,
-          "title": "Mobile Suit Gundam: The 08th MS Team OVA (1996) Japanese TV Commercial",
+          "duration": 10.88,
+          "title": "Various 1996 Commercials/Promos",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/gundam-ova"
+          "credit": "archive.org/details/1996VariousCommercials"
         },
         {
           "kind": "video",
@@ -3756,16 +3756,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
+          "src": "https://archive.org/download/gundam-ova/Gundam%20OVA.mp4",
           "start": 0,
-          "duration": 10.88,
-          "title": "Various 1996 Commercials/Promos",
+          "duration": 14.98,
+          "title": "Mobile Suit Gundam: The 08th MS Team OVA (1996) Japanese TV Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996VariousCommercials"
+          "credit": "archive.org/details/gundam-ova"
         },
         {
           "kind": "video",
@@ -3850,16 +3850,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/gundam-ova/Gundam%20OVA.mp4",
+          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
           "start": 0,
-          "duration": 14.98,
-          "title": "Mobile Suit Gundam: The 08th MS Team OVA (1996) Japanese TV Commercial",
+          "duration": 10.88,
+          "title": "Various 1996 Commercials/Promos",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/gundam-ova"
+          "credit": "archive.org/details/1996VariousCommercials"
         },
         {
           "kind": "video",
@@ -3889,16 +3889,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
+          "src": "https://archive.org/download/gundam-ova/Gundam%20OVA.mp4",
           "start": 0,
-          "duration": 10.88,
-          "title": "Various 1996 Commercials/Promos",
+          "duration": 14.98,
+          "title": "Mobile Suit Gundam: The 08th MS Team OVA (1996) Japanese TV Commercial",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996VariousCommercials"
+          "credit": "archive.org/details/gundam-ova"
         },
         {
           "kind": "video",
@@ -3928,7 +3928,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1999,
-      "totalDuration": 5365.001,
+      "totalDuration": 5800.361,
       "items": [
         {
           "kind": "card",
@@ -3961,19 +3961,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
-          "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -3984,6 +3971,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "start": 0,
+          "duration": 10.33,
+          "title": "Digimon Promos",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
@@ -4008,29 +4008,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/yt-5s.com-90s-commercials-1999-480p_20221023/yt5s.com-90s%20Commercials%20(1999)-(480p).mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 177.18,
+          "title": "Kids WB Summer 1999 Commercial Collection",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/yt-5s.com-90s-commercials-1999-480p_20221023"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "src": "https://archive.org/download/whats-in-heidis-head/What's-in-Heidi's-Head-Bugs.mp4",
           "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
+          "duration": 84.59,
+          "title": "What's in Heidi's Head?",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+          "credit": "archive.org/details/whats-in-heidis-head"
         },
         {
           "kind": "video",
@@ -4102,19 +4102,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
-          "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -4125,6 +4112,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "start": 0,
+          "duration": 10.33,
+          "title": "Digimon Promos",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
@@ -4149,29 +4149,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/yt-5s.com-90s-commercials-1999-480p_20221023/yt5s.com-90s%20Commercials%20(1999)-(480p).mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 177.18,
+          "title": "Kids WB Summer 1999 Commercial Collection",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/yt-5s.com-90s-commercials-1999-480p_20221023"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "src": "https://archive.org/download/whats-in-heidis-head/What's-in-Heidi's-Head-Bugs.mp4",
           "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
+          "duration": 84.59,
+          "title": "What's in Heidi's Head?",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+          "credit": "archive.org/details/whats-in-heidis-head"
         },
         {
           "kind": "video",
@@ -4243,19 +4243,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/CNBoyGirlBoyGirl/Boy%20Girl%20Boy%20Girl%20CN.mp4",
-          "start": 0,
-          "duration": 56.53,
-          "title": "\"Boy Girl Boy Girl\" Ed, Edd n Eddy / Powerpuff Girls - Cartoon Network Promo",
-          "year": 1999,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/CNBoyGirlBoyGirl"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/TDKWoman_March99/TDKWoman_March99.mp4",
           "start": 0,
           "duration": 14.88,
@@ -4266,6 +4253,19 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/TDKWoman_March99"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "start": 0,
+          "duration": 10.33,
+          "title": "Digimon Promos",
+          "year": 1999,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
         },
         {
           "kind": "video",
@@ -4282,29 +4282,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/pbs-kids-danimals-bumpers/yt5s.com-PBS%20Kids%20-%20All%20Danimals%20Yogurt%20Bumpers%20for%20Zoboomafoo%20Clifford%20.mp4",
+          "src": "https://archive.org/download/yt-5s.com-90s-commercials-1999-480p_20221023/yt5s.com-90s%20Commercials%20(1999)-(480p).mp4",
           "start": 0,
-          "duration": 60.12,
-          "title": "PBS Kids Danimals Bumpers",
+          "duration": 177.18,
+          "title": "Kids WB Summer 1999 Commercial Collection",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/pbs-kids-danimals-bumpers"
+          "credit": "archive.org/details/yt-5s.com-90s-commercials-1999-480p_20221023"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/digimon-adventure-02-ken-fox-kids-promo/Premiere%20Promo.mp4",
+          "src": "https://archive.org/download/whats-in-heidis-head/What's-in-Heidi's-Head-Bugs.mp4",
           "start": 0,
-          "duration": 10.33,
-          "title": "Digimon Promos",
+          "duration": 84.59,
+          "title": "What's in Heidi's Head?",
           "year": 1999,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/digimon-adventure-02-ken-fox-kids-promo"
+          "credit": "archive.org/details/whats-in-heidis-head"
         },
         {
           "kind": "card",
