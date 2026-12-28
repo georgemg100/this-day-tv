@@ -3,7 +3,7 @@
   "target": "web",
   "date": "12-28",
   "title": "This Day in History — December 28",
-  "publishedAt": "2026-12-27T09:08:38.530Z",
+  "publishedAt": "2026-12-28T09:10:49.045Z",
   "channels": [
     {
       "number": 2,
@@ -838,7 +838,7 @@
       "name": "WHEN",
       "tagline": "Stay tuned",
       "year": 1974,
-      "totalDuration": 772.41,
+      "totalDuration": 677.41,
       "items": [
         {
           "kind": "card",
@@ -863,6 +863,19 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/1974-chevy-laguna-s-3-series-commercial-alexander-scourby-voiceover/1974%20Chevy%20Laguna%20S-3%20Series%20Commercial%20-%20%20Alexander%20Scourby%20Voiceover.mp4",
+          "start": 0,
+          "duration": 29.42,
+          "title": "1974 Chevy Laguna S 3 Series Commercial Alexander Scourby Voiceover",
+          "year": 1974,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1974-chevy-laguna-s-3-series-commercial-alexander-scourby-voiceover"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/1974-commercial-for-gte/1974%20commercial%20for%20GTE.mp4",
           "start": 0,
           "duration": 31.92,
@@ -873,19 +886,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1974-commercial-for-gte"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tom-leahy-2-wichita-commercials/TomLeahy-2WichitaCommercials.mp4",
-          "start": 0,
-          "duration": 124.42,
-          "title": "Leahy Jr., Tom - 2 Wichita TV Commercials, 1974",
-          "year": 1974,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/tom-leahy-2-wichita-commercials"
         },
         {
           "kind": "card",
