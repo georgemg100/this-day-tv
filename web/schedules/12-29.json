@@ -3,14 +3,14 @@
   "target": "web",
   "date": "12-29",
   "title": "This Day in History — December 29",
-  "publishedAt": "2026-12-28T09:12:02.867Z",
+  "publishedAt": "2026-12-29T09:07:56.111Z",
   "channels": [
     {
       "number": 2,
       "name": "WTDI",
       "tagline": "Your window to yesterday",
       "year": 1960,
-      "totalDuration": 3196.44,
+      "totalDuration": 3343.02,
       "items": [
         {
           "kind": "card",
@@ -18,6 +18,14 @@
           "duration": 8,
           "title": "WTDI · CHANNEL 2",
           "text": "Good evening. It's December 29, 1960. Stay tuned.",
+          "year": 1960
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1960",
+          "text": "Died today: Eden Phillpotts, English author and poet (born 1862)",
           "year": 1960
         },
         {
@@ -43,29 +51,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/60seracommercialforcarnationdairyproducts/60's%20Era%20Commercial%20for%20Carnation%20Dairy%20Products.mp4",
+          "src": "https://archive.org/download/1960For1961ChevroletChristmasShopping/1960%20for%201961%20Chevrolet%20-%20Christmas%20shopping.mp4",
           "start": 0,
-          "duration": 18.48,
-          "title": "60's Era Commercial For Carnation Dairy Products",
+          "duration": 121.02,
+          "title": "1960 commercial for 1961 Chevrolet",
           "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/60seracommercialforcarnationdairyproducts"
+          "credit": "archive.org/details/1960For1961ChevroletChristmasShopping"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Ivory_Snow/Ivory_Snow.mp4",
+          "src": "https://archive.org/download/1960CommercialForKodakBrownieStarmiteCamera/kodak1960BrownieStarmite.mp4",
           "start": 0,
-          "duration": 58.03,
-          "title": "Classic Commercial for \"Ivory Snow\" Washing Powder",
+          "duration": 65.82,
+          "title": "1960 commercial for Kodak Brownie Starmite camera",
           "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Ivory_Snow"
+          "credit": "archive.org/details/1960CommercialForKodakBrownieStarmiteCamera"
         },
         {
           "kind": "video",
@@ -90,29 +98,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1960CommercialForkingSizeCoca-cola/coca-cola1960.mp4",
+          "src": "https://archive.org/download/deluxemeninspace/toycomercial001.mp4",
           "start": 0,
-          "duration": 62.9,
-          "title": "1960 commercial for ''King Size'' Coca-Cola",
+          "duration": 49.95,
+          "title": "Deluxe Men in Space - 1960 Toy Commercial",
           "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1960CommercialForkingSizeCoca-cola"
+          "credit": "archive.org/details/deluxemeninspace"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1960MattelChattyCathyDoll/1960%20Mattel%20Chatty%20Cathy%20doll.mp4",
+          "src": "https://archive.org/download/60seracommercialforcarnationdairyproducts/60's%20Era%20Commercial%20for%20Carnation%20Dairy%20Products.mp4",
           "start": 0,
-          "duration": 59.66,
-          "title": "1960 Mattel Chatty Cathy Doll",
+          "duration": 18.48,
+          "title": "60's Era Commercial For Carnation Dairy Products",
           "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1960MattelChattyCathyDoll"
+          "credit": "archive.org/details/60seracommercialforcarnationdairyproducts"
         },
         {
           "kind": "video",
@@ -137,29 +145,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1960CommercialForFlitFlySprayad2/flit1960ad2.mp4",
+          "src": "https://archive.org/download/1960CommercialForoffInsectRepellent/off1960.mp4",
           "start": 0,
-          "duration": 70.58,
-          "title": "1960 commercial for Flit Fly Spray (Ad 2)",
+          "duration": 34.29,
+          "title": "1960 commercial for Off insect repellent",
           "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1960CommercialForFlitFlySprayad2"
+          "credit": "archive.org/details/1960CommercialForoffInsectRepellent"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1960CommercialForMazolaCornOilMazolaMargarine/mazola1960.mp4",
+          "src": "https://archive.org/download/AQuakerOatsCommercialFrom1960/QuakerOats1960_512kb.mp4",
           "start": 0,
-          "duration": 62.32,
-          "title": "1960 commercial for Mazola corn oil & Mazola Margarine",
+          "duration": 68.66,
+          "title": "A Quaker Oats commercial from 1960",
           "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1960CommercialForMazolaCornOilMazolaMargarine"
+          "credit": "archive.org/details/AQuakerOatsCommercialFrom1960"
         },
         {
           "kind": "video",
@@ -176,29 +184,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/60seracommercialforcarnationdairyproducts/60's%20Era%20Commercial%20for%20Carnation%20Dairy%20Products.mp4",
+          "src": "https://archive.org/download/1960For1961ChevroletChristmasShopping/1960%20for%201961%20Chevrolet%20-%20Christmas%20shopping.mp4",
           "start": 0,
-          "duration": 18.48,
-          "title": "60's Era Commercial For Carnation Dairy Products",
+          "duration": 121.02,
+          "title": "1960 commercial for 1961 Chevrolet",
           "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/60seracommercialforcarnationdairyproducts"
+          "credit": "archive.org/details/1960For1961ChevroletChristmasShopping"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/Ivory_Snow/Ivory_Snow.mp4",
+          "src": "https://archive.org/download/1960CommercialForKodakBrownieStarmiteCamera/kodak1960BrownieStarmite.mp4",
           "start": 0,
-          "duration": 58.03,
-          "title": "Classic Commercial for \"Ivory Snow\" Washing Powder",
+          "duration": 65.82,
+          "title": "1960 commercial for Kodak Brownie Starmite camera",
           "year": 1960,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/Ivory_Snow"
+          "credit": "archive.org/details/1960CommercialForKodakBrownieStarmiteCamera"
         },
         {
           "kind": "card",
@@ -215,7 +223,7 @@
       "name": "WKTV",
       "tagline": "Seven on your dial",
       "year": 1966,
-      "totalDuration": 855.9,
+      "totalDuration": 723.62,
       "items": [
         {
           "kind": "card",
@@ -240,29 +248,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/16mm-upgrades-1966-mmms-closing-credits/16mm%201966%20MMMS%20SHOW%20INTRO%20(Re-Mastered)_1.07.mp4",
+          "src": "https://archive.org/download/1966CommercialForMarlboroCigarettes/Marlboro1966commercial.mp4",
           "start": 0,
-          "duration": 67.47,
-          "title": "16mm (upgrades) 1966 MMMS Closing Credits",
+          "duration": 39.57,
+          "title": "1966 commercial for Marlboro cigarettes",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/16mm-upgrades-1966-mmms-closing-credits"
+          "credit": "archive.org/details/1966CommercialForMarlboroCigarettes"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/JerryLeeLewisJrKVTHWichita1966/JerryLeeLewisJr-KVTH-Wichita-1966.mp4",
+          "src": "https://archive.org/download/1966CommercialForWindex/Windex1966commercial.mp4",
           "start": 0,
-          "duration": 135.74,
-          "title": "Parker, Randall - Garry Lewis, KTVH Wichita 1966, 16mm film",
+          "duration": 31.36,
+          "title": "1966 commercial for Windex",
           "year": 1966,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/JerryLeeLewisJrKVTHWichita1966"
+          "credit": "archive.org/details/1966CommercialForWindex"
         },
         {
           "kind": "card",
@@ -279,7 +287,7 @@
       "name": "WNTW",
       "tagline": "The way it was",
       "year": 1968,
-      "totalDuration": 1756.891,
+      "totalDuration": 2371.471,
       "items": [
         {
           "kind": "card",
@@ -288,6 +296,53 @@
           "title": "WNTW · CHANNEL 4",
           "text": "Good evening. It's December 29, 1968. Stay tuned.",
           "year": 1968
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1968",
+          "text": "Died today: Austin Farrer, English theologian and philosopher (born 1904)",
+          "year": 1968
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/match_your_mood/match_your_mood.mp4",
+          "start": 0,
+          "duration": 389.57,
+          "title": "Match Your Mood",
+          "year": 1968,
+          "airDate": "1968-12-29",
+          "category": "program",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/match_your_mood"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/pork-nbeans-simple-pleasures-commercial/PorkNBeans-SimplePleasures-Commercial.mp4",
+          "start": 0,
+          "duration": 163.86,
+          "title": "Pork N’ Beans - Television Commercials, 16mm",
+          "year": 1968,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/pork-nbeans-simple-pleasures-commercial"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor011968-1971/VirginiaSlims_Humor_01.mp4",
+          "start": 0,
+          "duration": 10.92,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 01 / 1968-1971",
+          "year": 1968,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor011968-1971"
         },
         {
           "kind": "video",
@@ -312,29 +367,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial191968-1971/VirginiaSlims_19.mp4",
+          "src": "https://archive.org/download/Election_Ads_03/Commercial-Humphrey1968ElectionAdLaughingatSpiroT.Agnew_512kb.mp4",
           "start": 0,
-          "duration": 60.59,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 19 / 1968-1971",
+          "duration": 19.22,
+          "title": "Presidential Campaign Ads 1968",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial191968-1971"
+          "credit": "archive.org/details/Election_Ads_03"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0219681971/VirginiaSlims_02.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0819681971/VirginiaSlims_08.mp4",
           "start": 0,
-          "duration": 59.92,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 02 / 1968-1971",
+          "duration": 10.2,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 08 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0219681971"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0819681971"
         },
         {
           "kind": "video",
@@ -359,29 +414,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor021968-1971/VirginiaSlims_Humor_02.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial141968-1971/VirginiaSlims_14.mp4",
           "start": 0,
-          "duration": 10.63,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 02 / 1968-1971",
+          "duration": 61,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 14 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor021968-1971"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial141968-1971"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/randalparkershorteststrawouttake02/RandallParker-TheShortestStraw-Outtake.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial181968-1971/VirginiaSlims_18.mp4",
           "start": 0,
-          "duration": 34.47,
-          "title": "Parker, Randall - The Shortest Straw - Outtake 1968, 16mm film",
+          "duration": 61.24,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 18 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/randalparkershorteststrawouttake02"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial181968-1971"
         },
         {
           "kind": "video",
@@ -398,29 +453,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1968TalkingBarbieAndStaceyDolls/1968%20Talking%20Barbie%20and%20Stacey%20Dolls.mp4",
+          "src": "https://archive.org/download/pork-nbeans-simple-pleasures-commercial/PorkNBeans-SimplePleasures-Commercial.mp4",
           "start": 0,
-          "duration": 61.39,
-          "title": "Talking Barbie & Stacey Dolls with Eve Plumb",
+          "duration": 163.86,
+          "title": "Pork N’ Beans - Television Commercials, 16mm",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1968TalkingBarbieAndStaceyDolls"
+          "credit": "archive.org/details/pork-nbeans-simple-pleasures-commercial"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/BorisKarloffRonsonCometLighter1968/Boris%20Karloff%20Ronson%20Comet%20Lighter%201968.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor011968-1971/VirginiaSlims_Humor_01.mp4",
           "start": 0,
-          "duration": 59.21,
-          "title": "Ronson Comet Lighter with Boris Karloff",
+          "duration": 10.92,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 01 / 1968-1971",
           "year": 1968,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/BorisKarloffRonsonCometLighter1968"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor011968-1971"
         },
         {
           "kind": "card",
@@ -437,7 +492,7 @@
       "name": "WYRS",
       "tagline": "Tonight, back then",
       "year": 1971,
-      "totalDuration": 726.85,
+      "totalDuration": 687.11,
       "items": [
         {
           "kind": "card",
@@ -445,6 +500,14 @@
           "duration": 8,
           "title": "WYRS · CHANNEL 5",
           "text": "Good evening. It's December 29, 1971. Stay tuned.",
+          "year": 1971
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1971",
+          "text": "Died today: John Marshall Harlan II, American lawyer and jurist (born 1899)",
           "year": 1971
         },
         {
@@ -462,29 +525,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial181968-1971/VirginiaSlims_18.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor041968-1971/VirginiaSlims_Humor_04.mp4",
           "start": 0,
-          "duration": 61.24,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 18 / 1968-1971",
+          "duration": 10.67,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 04 / 1968-1971",
           "year": 1971,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial181968-1971"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor041968-1971"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0419681971/VirginiaSlims_04.mp4",
+          "src": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial091968-1971/VirginiaSlims_09.mp4",
           "start": 0,
-          "duration": 60.08,
-          "title": "Virginia Slims Cigarettes U.S. Television Commercial 04 / 1968-1971",
+          "duration": 60.91,
+          "title": "Virginia Slims Cigarettes U.S. Television Commercial 09 / 1968-1971",
           "year": 1971,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial0419681971"
+          "credit": "archive.org/details/VirginiaSlimsCigarettesU.s.TelevisionCommercial091968-1971"
         },
         {
           "kind": "card",
@@ -565,7 +628,7 @@
       "name": "WOLD",
       "tagline": "Your evening companion",
       "year": 1977,
-      "totalDuration": 4039.502,
+      "totalDuration": 4045.182,
       "items": [
         {
           "kind": "card",
@@ -598,29 +661,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977ChevroletWithJerryOrbach/1977%20Chevrolet%20with%20Jerry%20Orbach.mp4",
+          "src": "https://archive.org/download/1977PillsburyPlusPuddingCake/1977%20Pillsbury%20Plus%20Pudding%20Cake.mp4",
           "start": 0,
-          "duration": 30.7,
-          "title": "1977 Chevrolet with Jerry Orbach",
+          "duration": 30.67,
+          "title": "Pillsbury Plus Pudding Cake Mix",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977ChevroletWithJerryOrbach"
+          "credit": "archive.org/details/1977PillsburyPlusPuddingCake"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/tod-foster-trident-sugarless-gum-tv-commercial-disco-danny/Tod%20Foster%20-%20Trident%20Sugarless%20Gum%20TV%20Commercial%20-%20Disco%20Danny!.mp4",
+          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
           "start": 0,
-          "duration": 29.19,
-          "title": "Tod Foster Trident Sugarless Gum TV Commercial Disco Danny!",
+          "duration": 30.29,
+          "title": "Have a Pepsi Day",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/tod-foster-trident-sugarless-gum-tv-commercial-disco-danny"
+          "credit": "archive.org/details/1977HaveAPepsiDay"
         },
         {
           "kind": "video",
@@ -645,29 +708,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977PurinaCatChow/1977%20Purina%20Cat%20Chow.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 30.48,
+          "title": "Purina Cat Chow",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977PurinaCatChow"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
+          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
           "start": 0,
-          "duration": 30.29,
-          "title": "Have a Pepsi Day",
+          "duration": 23.18,
+          "title": "The Boy Scouts Of America",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HaveAPepsiDay"
+          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
         },
         {
           "kind": "video",
@@ -692,29 +755,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977GentlemenPreferHanesPantyhose/1977%20Gentlemen%20Prefer%20Hanes%20Pantyhose.mp4",
+          "src": "https://archive.org/download/1977PlaytexSeamlessSupportCanBeBeautifulBra/1977%20Playtex%20Seamless%20Support%20Can%20Be%20Beautiful%20Bra.mp4",
           "start": 0,
-          "duration": 29.62,
-          "title": "Hanes Pantyhose",
+          "duration": 31.2,
+          "title": "Playtex Seamless Support Can Be Beautiful Bra",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977GentlemenPreferHanesPantyhose"
+          "credit": "archive.org/details/1977PlaytexSeamlessSupportCanBeBeautifulBra"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
+          "src": "https://archive.org/download/1977BlanskysBeautiesFishStarskyHutch/1977%20Blansky's%20Beauties%20Fish%20Starsky%20Hutch.mp4",
           "start": 0,
-          "duration": 23.18,
-          "title": "The Boy Scouts Of America",
+          "duration": 31.15,
+          "title": "Blansky's Beauties/Fish/Starsky & Hutch promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
+          "credit": "archive.org/details/1977BlanskysBeautiesFishStarskyHutch"
         },
         {
           "kind": "video",
@@ -739,29 +802,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977ChevroletWithJerryOrbach/1977%20Chevrolet%20with%20Jerry%20Orbach.mp4",
+          "src": "https://archive.org/download/1977PillsburyPlusPuddingCake/1977%20Pillsbury%20Plus%20Pudding%20Cake.mp4",
           "start": 0,
-          "duration": 30.7,
-          "title": "1977 Chevrolet with Jerry Orbach",
+          "duration": 30.67,
+          "title": "Pillsbury Plus Pudding Cake Mix",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977ChevroletWithJerryOrbach"
+          "credit": "archive.org/details/1977PillsburyPlusPuddingCake"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/tod-foster-trident-sugarless-gum-tv-commercial-disco-danny/Tod%20Foster%20-%20Trident%20Sugarless%20Gum%20TV%20Commercial%20-%20Disco%20Danny!.mp4",
+          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
           "start": 0,
-          "duration": 29.19,
-          "title": "Tod Foster Trident Sugarless Gum TV Commercial Disco Danny!",
+          "duration": 30.29,
+          "title": "Have a Pepsi Day",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/tod-foster-trident-sugarless-gum-tv-commercial-disco-danny"
+          "credit": "archive.org/details/1977HaveAPepsiDay"
         },
         {
           "kind": "video",
@@ -786,29 +849,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977PurinaPuppyChowWithSterlingHolloway/1977%20Purina%20Puppy%20Chow%20with%20Sterling%20Holloway.mp4",
+          "src": "https://archive.org/download/1977PurinaCatChow/1977%20Purina%20Cat%20Chow.mp4",
           "start": 0,
-          "duration": 31.15,
-          "title": "Purina Puppy Chow with Sterling Holloway",
+          "duration": 30.48,
+          "title": "Purina Cat Chow",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977PurinaPuppyChowWithSterlingHolloway"
+          "credit": "archive.org/details/1977PurinaCatChow"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977HaveAPepsiDay/1977%20Have%20a%20Pepsi%20Day.mp4",
+          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
           "start": 0,
-          "duration": 30.29,
-          "title": "Have a Pepsi Day",
+          "duration": 23.18,
+          "title": "The Boy Scouts Of America",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977HaveAPepsiDay"
+          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
         },
         {
           "kind": "video",
@@ -825,29 +888,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977GentlemenPreferHanesPantyhose/1977%20Gentlemen%20Prefer%20Hanes%20Pantyhose.mp4",
+          "src": "https://archive.org/download/1977PlaytexSeamlessSupportCanBeBeautifulBra/1977%20Playtex%20Seamless%20Support%20Can%20Be%20Beautiful%20Bra.mp4",
           "start": 0,
-          "duration": 29.62,
-          "title": "Hanes Pantyhose",
+          "duration": 31.2,
+          "title": "Playtex Seamless Support Can Be Beautiful Bra",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977GentlemenPreferHanesPantyhose"
+          "credit": "archive.org/details/1977PlaytexSeamlessSupportCanBeBeautifulBra"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1977BoyScoutsOfAmerica/1977%20Boy%20Scouts%20of%20America.mp4",
+          "src": "https://archive.org/download/1977BlanskysBeautiesFishStarskyHutch/1977%20Blansky's%20Beauties%20Fish%20Starsky%20Hutch.mp4",
           "start": 0,
-          "duration": 23.18,
-          "title": "The Boy Scouts Of America",
+          "duration": 31.15,
+          "title": "Blansky's Beauties/Fish/Starsky & Hutch promo",
           "year": 1977,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1977BoyScoutsOfAmerica"
+          "credit": "archive.org/details/1977BlanskysBeautiesFishStarskyHutch"
         },
         {
           "kind": "card",
@@ -864,7 +927,7 @@
       "name": "WPST",
       "tagline": "Your window to yesterday",
       "year": 1984,
-      "totalDuration": 8725.3,
+      "totalDuration": 8760.3,
       "items": [
         {
           "kind": "card",
@@ -872,6 +935,14 @@
           "duration": 8,
           "title": "WPST · CHANNEL 8",
           "text": "Good evening. It's December 29, 1984. Stay tuned.",
+          "year": 1984
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1984",
+          "text": "Died today: Indus Arthur, American actress and singer (born 1941)",
           "year": 1984
         },
         {
@@ -912,6 +983,14 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/Roadshow84"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1984",
+          "text": "Died today: P. H. Polk, American photographer (born 1898)",
+          "year": 1984
         },
         {
           "kind": "video",
@@ -1377,6 +1456,22 @@
         },
         {
           "kind": "card",
+          "style": "custom",
+          "duration": 5,
+          "title": "News Roundup",
+          "text": "More of the news on December 29, 1984…",
+          "year": 1984
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1984",
+          "text": "Died today: Leo Robin, American composer, lyricist and songwriter (born 1900)",
+          "year": 1984
+        },
+        {
+          "kind": "card",
           "style": "sign-off",
           "duration": 8,
           "title": "That concludes our broadcast day",
@@ -1390,7 +1485,7 @@
       "name": "WDAY",
       "tagline": "Seven on your dial",
       "year": 1987,
-      "totalDuration": 8729.7,
+      "totalDuration": 8141.01,
       "items": [
         {
           "kind": "card",
@@ -1398,6 +1493,14 @@
           "duration": 8,
           "title": "WDAY · CHANNEL 9",
           "text": "Good evening. It's December 29, 1987. Stay tuned.",
+          "year": 1987
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1987",
+          "text": "Died today: Jun Ishikawa, Japanese author (born 1899)",
           "year": 1987
         },
         {
@@ -1415,29 +1518,37 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
+          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
           "start": 0,
-          "duration": 78.96,
-          "title": "Sept 30 1987 commercials from The Equalizer",
+          "duration": 30.26,
+          "title": "Conair Hot Sticks Curlers",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/the-equalizer-commercial-block-4"
+          "credit": "archive.org/details/1987ConairHotStickCurlers"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/magnum-pi-1987-commercial-block/magnum-pi-1987-commercial-block2.mp4",
+          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
           "start": 0,
-          "duration": 122.3,
-          "title": "Magnum PI commercial block",
+          "duration": 15.58,
+          "title": "Flintstones Commercials (1987-2022)",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/magnum-pi-1987-commercial-block"
+          "credit": "archive.org/details/flintstones_commercials_1987-2002"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1987",
+          "text": "Died today: Wilbert E. Moore, American sociologist (born 1914)",
+          "year": 1987
         },
         {
           "kind": "video",
@@ -1462,16 +1573,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
+          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
           "start": 0,
-          "duration": 15.83,
-          "title": "Future Floor Shine Cleaner",
+          "duration": 29.9,
+          "title": "Southern Comfort",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987FutureFloorShineCleaner"
+          "credit": "archive.org/details/SouthernComfort_6-1-87"
         },
         {
           "kind": "video",
@@ -1509,16 +1620,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
+          "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
           "start": 0,
-          "duration": 30.26,
-          "title": "Conair Hot Sticks Curlers",
+          "duration": 15.83,
+          "title": "Future Floor Shine Cleaner",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987ConairHotStickCurlers"
+          "credit": "archive.org/details/1987FutureFloorShineCleaner"
         },
         {
           "kind": "video",
@@ -1556,29 +1667,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
+          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
           "start": 0,
-          "duration": 78.96,
-          "title": "Sept 30 1987 commercials from The Equalizer",
+          "duration": 30.26,
+          "title": "Conair Hot Sticks Curlers",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/the-equalizer-commercial-block-4"
+          "credit": "archive.org/details/1987ConairHotStickCurlers"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/magnum-pi-1987-commercial-block/magnum-pi-1987-commercial-block2.mp4",
+          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
           "start": 0,
-          "duration": 122.3,
-          "title": "Magnum PI commercial block",
+          "duration": 15.58,
+          "title": "Flintstones Commercials (1987-2022)",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/magnum-pi-1987-commercial-block"
+          "credit": "archive.org/details/flintstones_commercials_1987-2002"
         },
         {
           "kind": "video",
@@ -1603,16 +1714,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
+          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
           "start": 0,
-          "duration": 15.83,
-          "title": "Future Floor Shine Cleaner",
+          "duration": 29.9,
+          "title": "Southern Comfort",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987FutureFloorShineCleaner"
+          "credit": "archive.org/details/SouthernComfort_6-1-87"
         },
         {
           "kind": "video",
@@ -1650,16 +1761,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
+          "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
           "start": 0,
-          "duration": 30.26,
-          "title": "Conair Hot Sticks Curlers",
+          "duration": 15.83,
+          "title": "Future Floor Shine Cleaner",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987ConairHotStickCurlers"
+          "credit": "archive.org/details/1987FutureFloorShineCleaner"
         },
         {
           "kind": "video",
@@ -1697,29 +1808,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
+          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
           "start": 0,
-          "duration": 78.96,
-          "title": "Sept 30 1987 commercials from The Equalizer",
+          "duration": 30.26,
+          "title": "Conair Hot Sticks Curlers",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/the-equalizer-commercial-block-4"
+          "credit": "archive.org/details/1987ConairHotStickCurlers"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/magnum-pi-1987-commercial-block/magnum-pi-1987-commercial-block2.mp4",
+          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
           "start": 0,
-          "duration": 122.3,
-          "title": "Magnum PI commercial block",
+          "duration": 15.58,
+          "title": "Flintstones Commercials (1987-2022)",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/magnum-pi-1987-commercial-block"
+          "credit": "archive.org/details/flintstones_commercials_1987-2002"
         },
         {
           "kind": "video",
@@ -1744,16 +1855,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
+          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
           "start": 0,
-          "duration": 15.83,
-          "title": "Future Floor Shine Cleaner",
+          "duration": 29.9,
+          "title": "Southern Comfort",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987FutureFloorShineCleaner"
+          "credit": "archive.org/details/SouthernComfort_6-1-87"
         },
         {
           "kind": "video",
@@ -1791,16 +1902,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
+          "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
           "start": 0,
-          "duration": 30.26,
-          "title": "Conair Hot Sticks Curlers",
+          "duration": 15.83,
+          "title": "Future Floor Shine Cleaner",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987ConairHotStickCurlers"
+          "credit": "archive.org/details/1987FutureFloorShineCleaner"
         },
         {
           "kind": "video",
@@ -1838,29 +1949,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/the-equalizer-commercial-block-4/The-Equalizer-commercial-block2.mp4",
+          "src": "https://archive.org/download/1987ConairHotStickCurlers/1987ConairHotSticksCurlersCommercial.mp4",
           "start": 0,
-          "duration": 78.96,
-          "title": "Sept 30 1987 commercials from The Equalizer",
+          "duration": 30.26,
+          "title": "Conair Hot Sticks Curlers",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/the-equalizer-commercial-block-4"
+          "credit": "archive.org/details/1987ConairHotStickCurlers"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/magnum-pi-1987-commercial-block/magnum-pi-1987-commercial-block2.mp4",
+          "src": "https://archive.org/download/flintstones_commercials_1987-2002/2010's%20-%20Treats%20Screaming%20Good%20Commercial%20Post%20Cereal%20Fruity%20and%20Cocoa%20Pebbles.mp4",
           "start": 0,
-          "duration": 122.3,
-          "title": "Magnum PI commercial block",
+          "duration": 15.58,
+          "title": "Flintstones Commercials (1987-2022)",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/magnum-pi-1987-commercial-block"
+          "credit": "archive.org/details/flintstones_commercials_1987-2002"
         },
         {
           "kind": "video",
@@ -1877,16 +1988,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1987FutureFloorShineCleaner/1987%20Future%20Floor%20Shine%20%20Cleaner.mp4",
+          "src": "https://archive.org/download/SouthernComfort_6-1-87/SouthernComfort_6-1-87.mp4",
           "start": 0,
-          "duration": 15.83,
-          "title": "Future Floor Shine Cleaner",
+          "duration": 29.9,
+          "title": "Southern Comfort",
           "year": 1987,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1987FutureFloorShineCleaner"
+          "credit": "archive.org/details/SouthernComfort_6-1-87"
         },
         {
           "kind": "video",
@@ -1916,7 +2027,7 @@
       "name": "WNOW",
       "tagline": "The way it was",
       "year": 1989,
-      "totalDuration": 6708.969,
+      "totalDuration": 6738.969,
       "items": [
         {
           "kind": "card",
@@ -1924,6 +2035,14 @@
           "duration": 8,
           "title": "WNOW · CHANNEL 10",
           "text": "Good evening. It's December 29, 1989. Stay tuned.",
+          "year": 1989
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1989",
+          "text": "The Nikkei 225 for the Tokyo Stock Exchange hits its all-time intra-day high of 38,957.44 and closing high at 38,915.87, serving as the apex of the Japanese asset price bubble.",
           "year": 1989
         },
         {
@@ -2011,6 +2130,14 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/1989-commercial-for-sony-trinitron"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1989",
+          "text": "Czech writer, philosopher and dissident Václav Havel is elected the first post-communist President of Czechoslovakia.",
+          "year": 1989
         },
         {
           "kind": "video",
@@ -2193,6 +2320,14 @@
           "credit": "archive.org/details/pixar-commercials-1989-1996"
         },
         {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1989",
+          "text": "Died today: Süreyya Ağaoğlu, Azerbaijani-Turkish lawyer and jurist (born 1903)",
+          "year": 1989
+        },
+        {
           "kind": "video",
           "src": "https://archive.org/download/the-oprah-winfrey-show-december-29-1989-partial/The%20Oprah%20Winfrey%20Show-%20December%2029%2C%201989%20(partial).mp4",
           "start": 0,
@@ -2340,7 +2475,7 @@
       "name": "WTHN",
       "tagline": "Tonight, back then",
       "year": 1993,
-      "totalDuration": 3976.281,
+      "totalDuration": 3986.281,
       "items": [
         {
           "kind": "card",
@@ -2348,6 +2483,14 @@
           "duration": 8,
           "title": "WTHN · CHANNEL 11",
           "text": "Good evening. It's December 29, 1993. Stay tuned.",
+          "year": 1993
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1993",
+          "text": "Died today: Frunzik Mkrtchyan, Armenian actor (born 1930)",
           "year": 1993
         },
         {
@@ -2623,7 +2766,7 @@
       "name": "WAGO",
       "tagline": "Stay tuned",
       "year": 1994,
-      "totalDuration": 12236.975,
+      "totalDuration": 12256.975,
       "items": [
         {
           "kind": "card",
@@ -2631,6 +2774,14 @@
           "duration": 8,
           "title": "WAGO · CHANNEL 12",
           "text": "Good evening. It's December 29, 1994. Stay tuned.",
+          "year": 1994
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1994",
+          "text": "Turkish Airlines Flight 278 (a Boeing 737-400) crashes on approach to Van Ferit Melen Airport in Van, Turkey, killing 57 of the 76 people on board.",
           "year": 1994
         },
         {
@@ -2671,6 +2822,14 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/yt-5s.com-90s-commercials-1994-480p_20221016"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1994",
+          "text": "Died today: Frank Thring, Australian actor (born 1926)",
+          "year": 1994
         },
         {
           "kind": "video",
@@ -3360,7 +3519,7 @@
       "name": "WERA",
       "tagline": "Your evening companion",
       "year": 1996,
-      "totalDuration": 7760.112,
+      "totalDuration": 8104.552,
       "items": [
         {
           "kind": "card",
@@ -3368,6 +3527,14 @@
           "duration": 8,
           "title": "WERA · CHANNEL 13",
           "text": "Good evening. It's December 29, 1996. Stay tuned.",
+          "year": 1996
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1996",
+          "text": "Guatemala and leaders of Guatemalan National Revolutionary Unity sign a peace accord ending a 36-year civil war.",
           "year": 1996
         },
         {
@@ -3393,45 +3560,6 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/disney-channel-advert/Disney%20Channel%20Advert.mp4",
-          "start": 0,
-          "duration": 32.07,
-          "title": "Disney Channel Advert",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/disney-channel-advert"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
-          "start": 0,
-          "duration": 10.88,
-          "title": "Various 1996 Commercials/Promos",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1996VariousCommercials"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1996-12-29/tagesschau-20-clock-evening-news-1996-12-29.mp4",
-          "start": 471.23,
-          "duration": 471.23,
-          "title": "Tagesschau 20-clock Evening News",
-          "year": 1996,
-          "airDate": "1996-12-29",
-          "category": "news",
-          "part": 2,
-          "parts": 2,
-          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1996-12-29"
-        },
-        {
-          "kind": "video",
           "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
           "start": 0,
           "duration": 13.62,
@@ -3442,32 +3570,6 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/0124-144046"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
-          "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
-          "year": 1996,
-          "airDate": null,
-          "category": "commercial",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
-        },
-        {
-          "kind": "video",
-          "src": "https://archive.org/download/wews-newschannel-5-news-brief-12-29-1996/WEWS%20NewsChannel%205%20NewsBrief%2012_29_1996.mp4",
-          "start": 0,
-          "duration": 45,
-          "title": "WEWS NewsChannel 5 NewsBrief 12/29/1996",
-          "year": 1996,
-          "airDate": "1996-12-29",
-          "category": "program",
-          "part": 1,
-          "parts": 1,
-          "credit": "archive.org/details/wews-newschannel-5-news-brief-12-29-1996"
         },
         {
           "kind": "video",
@@ -3484,6 +3586,79 @@
         },
         {
           "kind": "video",
+          "src": "https://archive.org/download/tagesschau-20-clock-evening-news-1996-12-29/tagesschau-20-clock-evening-news-1996-12-29.mp4",
+          "start": 471.23,
+          "duration": 471.23,
+          "title": "Tagesschau 20-clock Evening News",
+          "year": 1996,
+          "airDate": "1996-12-29",
+          "category": "news",
+          "part": 2,
+          "parts": 2,
+          "credit": "archive.org/details/tagesschau-20-clock-evening-news-1996-12-29"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
+          "start": 0,
+          "duration": 10.88,
+          "title": "Various 1996 Commercials/Promos",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/1996VariousCommercials"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/disney-channel-advert/Disney%20Channel%20Advert.mp4",
+          "start": 0,
+          "duration": 32.07,
+          "title": "Disney Channel Advert",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/disney-channel-advert"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1996",
+          "text": "Died today: Pennar Davies, Welsh clergyman and author (born 1911)",
+          "year": 1996
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/wews-newschannel-5-news-brief-12-29-1996/WEWS%20NewsChannel%205%20NewsBrief%2012_29_1996.mp4",
+          "start": 0,
+          "duration": 45,
+          "title": "WEWS NewsChannel 5 NewsBrief 12/29/1996",
+          "year": 1996,
+          "airDate": "1996-12-29",
+          "category": "program",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/wews-newschannel-5-news-brief-12-29-1996"
+        },
+        {
+          "kind": "video",
+          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
+          "start": 0,
+          "duration": 91.07,
+          "title": "Commercials from an Outer Limits VHS broadcast recording",
+          "year": 1996,
+          "airDate": null,
+          "category": "commercial",
+          "part": 1,
+          "parts": 1,
+          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
+        },
+        {
+          "kind": "video",
           "src": "https://archive.org/download/commercials-nick-jr-1996/commercials%20-%20Nick%20Jr%20-%201996.mp4",
           "start": 0,
           "duration": 95.12,
@@ -3494,6 +3669,14 @@
           "part": 1,
           "parts": 1,
           "credit": "archive.org/details/commercials-nick-jr-1996"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1996",
+          "text": "Died today: Mireille Hartuch, French singer-songwriter and actress (born 1906)",
+          "year": 1996
         },
         {
           "kind": "video",
@@ -3518,29 +3701,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/disney-channel-advert/Disney%20Channel%20Advert.mp4",
+          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
           "start": 0,
-          "duration": 32.07,
-          "title": "Disney Channel Advert",
+          "duration": 13.62,
+          "title": "1996 japanese toy commercials",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/disney-channel-advert"
+          "credit": "archive.org/details/0124-144046"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
           "start": 0,
-          "duration": 10.88,
-          "title": "Various 1996 Commercials/Promos",
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996VariousCommercials"
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
         },
         {
           "kind": "video",
@@ -3557,29 +3740,37 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
+          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
           "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
+          "duration": 10.88,
+          "title": "Various 1996 Commercials/Promos",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0124-144046"
+          "credit": "archive.org/details/1996VariousCommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "src": "https://archive.org/download/disney-channel-advert/Disney%20Channel%20Advert.mp4",
           "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
+          "duration": 32.07,
+          "title": "Disney Channel Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+          "credit": "archive.org/details/disney-channel-advert"
+        },
+        {
+          "kind": "card",
+          "style": "headline",
+          "duration": 10,
+          "title": "December 29, 1996",
+          "text": "Died today: Peggy Herbison, Scottish politician (born 1907)",
+          "year": 1996
         },
         {
           "kind": "video",
@@ -3604,16 +3795,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
           "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "duration": 91.07,
+          "title": "Commercials from an Outer Limits VHS broadcast recording",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -3651,29 +3842,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/disney-channel-advert/Disney%20Channel%20Advert.mp4",
+          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
           "start": 0,
-          "duration": 32.07,
-          "title": "Disney Channel Advert",
+          "duration": 13.62,
+          "title": "1996 japanese toy commercials",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/disney-channel-advert"
+          "credit": "archive.org/details/0124-144046"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
           "start": 0,
-          "duration": 10.88,
-          "title": "Various 1996 Commercials/Promos",
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996VariousCommercials"
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
         },
         {
           "kind": "video",
@@ -3698,29 +3889,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
+          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
           "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
+          "duration": 10.88,
+          "title": "Various 1996 Commercials/Promos",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0124-144046"
+          "credit": "archive.org/details/1996VariousCommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "src": "https://archive.org/download/disney-channel-advert/Disney%20Channel%20Advert.mp4",
           "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
+          "duration": 32.07,
+          "title": "Disney Channel Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+          "credit": "archive.org/details/disney-channel-advert"
         },
         {
           "kind": "video",
@@ -3745,16 +3936,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
           "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "duration": 91.07,
+          "title": "Commercials from an Outer Limits VHS broadcast recording",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
@@ -3792,29 +3983,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/disney-channel-advert/Disney%20Channel%20Advert.mp4",
+          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
           "start": 0,
-          "duration": 32.07,
-          "title": "Disney Channel Advert",
+          "duration": 13.62,
+          "title": "1996 japanese toy commercials",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/disney-channel-advert"
+          "credit": "archive.org/details/0124-144046"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
+          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
           "start": 0,
-          "duration": 10.88,
-          "title": "Various 1996 Commercials/Promos",
+          "duration": 59.98,
+          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996VariousCommercials"
+          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
         },
         {
           "kind": "video",
@@ -3839,29 +4030,29 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/0124-144046/0124_144157.mp4",
+          "src": "https://archive.org/download/1996VariousCommercials/1996%20Discovery%20Channel%20Promo%20Commercial.mp4",
           "start": 0,
-          "duration": 13.62,
-          "title": "1996 japanese toy commercials",
+          "duration": 10.88,
+          "title": "Various 1996 Commercials/Promos",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/0124-144046"
+          "credit": "archive.org/details/1996VariousCommercials"
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/1996-commercial-for-athletes-foot/1996%20commercial%20for%20Athlete's%20Foot.mp4",
+          "src": "https://archive.org/download/disney-channel-advert/Disney%20Channel%20Advert.mp4",
           "start": 0,
-          "duration": 14.96,
-          "title": "1996 commercial for Athlete's Foot",
+          "duration": 32.07,
+          "title": "Disney Channel Advert",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/1996-commercial-for-athletes-foot"
+          "credit": "archive.org/details/disney-channel-advert"
         },
         {
           "kind": "video",
@@ -3878,16 +4069,16 @@
         },
         {
           "kind": "video",
-          "src": "https://archive.org/download/MaxTheCatOpeningEndingCredits1996/'Max%20the%20Cat'%20Opening%20%26%20Ending%20Credits%20(1996).mp4",
+          "src": "https://archive.org/download/the-outer-limits-tape-1-commercials_202211/The-Outer-Limits-tape1-commercial-21.mp4",
           "start": 0,
-          "duration": 59.98,
-          "title": "' Max The Cat' Opening & Ending Credits ( 1996)",
+          "duration": 91.07,
+          "title": "Commercials from an Outer Limits VHS broadcast recording",
           "year": 1996,
           "airDate": null,
           "category": "commercial",
           "part": 1,
           "parts": 1,
-          "credit": "archive.org/details/MaxTheCatOpeningEndingCredits1996"
+          "credit": "archive.org/details/the-outer-limits-tape-1-commercials_202211"
         },
         {
           "kind": "video",
